@@ -1,0 +1,524 @@
+{
+ "date": "2026-11-29",
+ "meta": {
+  "stand": "Stand: Sonntagmorgen (MEZ)",
+  "note": "Sonntag: kein Börsenhandel. Mehrere Seiten (u. a. Tagesschau, Reuters, heise) waren nicht abrufbar; einige Meldungen beruhen auf dpa-, AP- und Reuters-Texten bei anderen Portalen. MSCI-World-Wert nicht ermittelbar. Keine Anlageberatung.",
+  "generated": "2026-11-29T06:56+01:00"
+ },
+ "glance": [
+  {
+   "text": "Spanien wählt heute ein neues Parlament; Umfragen sehen ein Bündnis aus konservativer PP und rechter Vox klar vor dem Lager von Premier Sánchez.",
+   "story": "s1"
+  },
+  {
+   "text": "Die USA haben einen Frachter beim Verlassen Irans mit Präzisionsmunition gestoppt; Teheran will Hormus weder öffnen noch die Blockade hinnehmen.",
+   "story": "s2"
+  },
+  {
+   "text": "Russland hat mit Drohnen Energieanlagen in Kiew getroffen, mindestens zehn Menschen starben; Kiew wartet auf Antwort zu einer Waffenruhe im Schwarzen Meer.",
+   "story": "s3"
+  },
+  {
+   "text": "Netanjahu bietet Eisenkot an, in einer Einheitsregierung zuerst Regierungschef zu werden; beide treffen sich heute, die Frist läuft am 6. Dezember ab.",
+   "story": "s4"
+  },
+  {
+   "text": "Union und SPD streiten weiter über die Rentenreform; der Entwurf von Arbeitsminister Schweitzer koppelt das Rentenalter an die Lebenserwartung.",
+   "story": "s6"
+  },
+  {
+   "text": "Das BSW erlaubt seiner Fraktion in Sachsen-Anhalt die Zusammenarbeit mit der AfD in Sachfragen; mehr als 30 Mitglieder verlassen die Partei.",
+   "story": "s7"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Spanien",
+   "title": "Spanien wählt neues Parlament – Sánchez droht die Abwahl",
+   "summary": "Mehr als 38,7 Mio. Spanier wählen heute vorzeitig ein neues Parlament. Umfragen zufolge können die konservative PP und die rechte Vox zusammen auf bis zu 200 der 350 Sitze hoffen, das linke Lager um Premier Pedro Sánchez auf höchstens 150.",
+   "details": [
+    "Sánchez (Sozialisten, PSOE) regiert seit fast achteinhalb Jahren. Seine Minderheitsregierung mit dem Linksbündnis Sumar hat keine stabile Mehrheit mehr, seit die katalanische Partei Junts von Carles Puigdemont vor rund einem Jahr ihre Unterstützung aufkündigte. Im Oktober scheiterten zwei Dekrete zum Mieterschutz im Parlament, daraufhin zog Sánchez die Wahl vor.",
+    "Spitzenkandidaten sind Sánchez, Alberto Núñez Feijóo (PP) und Santiago Abascal (Vox). Anders als 2023 schließt die PP eine Zusammenarbeit mit Vox nicht mehr aus. Für die absolute Mehrheit sind 176 Sitze nötig. Belastet haben Sánchez Korruptionsaffären, zwei Zugunglücke mit zusammen 115 Toten sowie hohe Wohnkosten und stagnierende Reallöhne, obwohl die Wirtschaft schneller wächst als der EU-Schnitt.",
+    "Erste Ergebnisse werden am späten Abend erwartet."
+   ],
+   "why": "Käme Vox in die Regierung, wäre die extreme Rechte erstmals seit dem Ende der Franco-Diktatur an der Macht in Madrid. Spanien ist die viertgrößte Volkswirtschaft der Eurozone; ein Machtwechsel würde auch die Mehrheiten in der EU verschieben.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/international/parlamentswahl-rechtsruck-in-spanien-sanchez-droht-die-abwahl/100273494.html"
+    },
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/international/spanien-vor-der-wahl-steht-die-aera-sanchez-vor-dem-ende"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Golf-Konflikt",
+   "title": "USA stoppen Frachter aus Iran – Teheran will Hormus geschlossen halten",
+   "summary": "US-Kampfflugzeuge haben einen Frachter unter der Flagge Palaus nach dem Auslaufen aus dem iranischen Hafen Bandar Abbas mit Präzisionsmunition manövrierunfähig gemacht. Iran kündigte an, die Straße von Hormus weder zu öffnen noch die US-Seeblockade hinzunehmen.",
+   "details": [
+    "Nach Angaben des US-Zentralkommandos wurde die „Pacific Archer“ am Donnerstag im Golf von Oman am Heck getroffen; der Antrieb fiel aus, die Besatzung blieb unverletzt. Seit dem Sommer haben die USA nach eigenen Angaben 158 Handelsschiffe umgeleitet und weitere sechs durch Beschuss gestoppt. Die Seeblockade iranischer Häfen gilt seit Juli wieder.",
+    "Mohammad Mokhber, Berater von Revolutionsführer Mojtaba Khamenei, sagte am Samstag, die Meerenge werde nicht geöffnet. Marinechef Shahram Irani sprach von Geleitschutz für Schiffe, nannte aber keine Einzelheiten. Iranische Meldungen über Minentreffer der vergangenen Tage sind weiter nicht unabhängig bestätigt.",
+    "In Kuwait wurden bei einem Drohnenangriff am Donnerstag nach italienischen Angaben zwei Italiener getötet, die für einen Zulieferer von Rheinmetall arbeiteten. Kuwait bestellte den iranischen Botschafter ein; Iran bestreitet die Verantwortung."
+   ],
+   "why": "Eine Öffnung der Meerenge ist damit nicht in Sicht. Das hält den Ölpreis hoch und damit den Inflationsdruck, der Notenbanken zu höheren Zinsen drängt.",
+   "sources": [
+    {
+     "name": "gCaptain/Reuters",
+     "url": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/"
+    },
+    {
+     "name": "L'essentiel",
+     "url": "https://www.lessentiel.lu/de/story/iran-krieg-iran-meldet-neue-zwischenfaelle-in-der-strasse-von-hormus-103482191"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Drohnenangriffe auf Kiews Stromversorgung – mindestens zehn Tote",
+   "summary": "Russland hat in der Nacht zum Samstag mit Drohnen ein Umspannwerk in Kiew und ein Wärmekraftwerk in der Region getroffen; in der Ukraine wurden mindestens zehn Zivilisten getötet. Die Ukraine griff ihrerseits Raffinerien und Pumpstationen in Russland an.",
+   "details": [
+    "Am Freitag hatte Präsident Selenskyj vor einem russischen Großangriff auf das Stromnetz gewarnt. Kiews Bürgermeister Vitali Klitschko kündigte nun mögliche Strom- und Wasserausfälle an. In Nischyn im Gebiet Tschernihiw starben bei einem Angriff auf einen Betrieb sieben Menschen.",
+    "Russland meldete den Abschuss von 1.246 ukrainischen Drohnen in einer Nacht, nahe am Rekord; allein auf den Großraum Moskau sollen über 400 Drohnen zugeflogen sein. Getroffen wurde unter anderem erneut die Raffinerie Nowoschachtinsk im Gebiet Rostow.",
+    "Kiew hat eine Waffenruhe im Schwarzen Meer vorgeschlagen, um Getreideexporte zu schützen, und wartet auf Moskaus Antwort. Russland verlangt laut ukrainischen Angaben, dass die Ukraine ihre Angriffe auf den russischen Ölsektor einstellt; Außenminister Andrij Sybiha nennt das unrealistisch."
+   ],
+   "why": "Vor dem Winter zielen beide Seiten auf die Energieversorgung des Gegners. Eine Einigung für das Schwarze Meer würde die Getreideexporte sichern; bisher hat die US-Vermittlung außer Gefangenenaustauschen kein Abkommen gebracht.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
+    },
+    {
+     "name": "RFE/RL",
+     "url": "https://www.rferl.org/a/ukraine-black-sea-ceasefire-russia-shipping-exports/33907217.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s4",
+   "section": "welt",
+   "kicker": "Israel",
+   "title": "Netanjahu bietet Eisenkot Rotation an – Treffen heute in Herzlija",
+   "summary": "Israels Regierungschef Benjamin Netanjahu hat Wahlsieger Gadi Eisenkot eine Einheitsregierung angeboten, in der Eisenkot zuerst Regierungschef würde und die beiden sich später abwechseln. Heute um 9 Uhr MEZ wollen sie sich treffen.",
+   "details": [
+    "Neu seit gestern: Nachdem Eisenkot dem Likud Verschleppung vorgeworfen hatte, legte Netanjahu das Rotationsangebot vor. Er begründete es damit, eine Regierung mit Unterstützung arabischer Parteien verhindern zu wollen. Eisenkot will binnen 24 Stunden prüfen, ob das Angebot ernst gemeint ist; Oppositionsparteien sprechen von einem Täuschungsmanöver.",
+    "Eisenkot (Partei Jaschar) hat bisher Koalitionsverträge mit Avigdor Liebermans Israel Beitenu und den linksliberalen Demokraten unterzeichnet; für eine Mehrheit in der Knesset mit 120 Sitzen reicht das nicht. Seine Frist zur Regierungsbildung läuft am 6. Dezember ab und könnte um 14 Tage verlängert werden."
+   ],
+   "why": "Eine Einheitsregierung würde eine Neuwahl verhindern, Netanjahu aber an der Macht beteiligen. Scheitern alle Optionen, droht Israel inmitten des Golf-Konflikts eine weitere Wahl.",
+   "sources": [
+    {
+     "name": "Tagesspiegel",
+     "url": "https://www.tagesspiegel.de/internationales/dpa-regierungsbildung-in-israel-netanjahu-eisenkot-konnte-zunachst-regierungschef-werden-16340338.html"
+    },
+    {
+     "name": "t-online",
+     "url": "https://www.t-online.de/nachrichten/ausland/id_101550278/eisenkot-koalitionsgespraeche-mit-likud-kommen-nicht-voran.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s5",
+   "section": "welt",
+   "kicker": "Taiwan",
+   "title": "Taiwan: Regierungspartei gewinnt bei Kommunalwahlen dazu, verliert Taipeh",
+   "summary": "Bei den Kommunalwahlen in Taiwan hat die regierende DPP mindestens 9 der 22 Lokalregierungen gewonnen, vier mehr als 2022. Die China-freundlichere Opposition KMT stellt mit mindestens 11 weiter die Mehrheit und behält die Hauptstadt Taipeh.",
+   "details": [
+    "In Taipeh setzte sich Amtsinhaber Chiang Wan-an (KMT) mit gut 50 % gegen Puma Shen (DPP) durch, den Peking 2024 mit Sanktionen belegt hatte. Die KMT regiert die Hauptstadt seit fast 30 Jahren. Vergeben wurden rund 11.000 Posten; im Wahlkampf ging es vor allem um Verkehr und Kinderbetreuung.",
+    "Zugleich stimmten rund 7,4 Mio. Wähler gegen knapp 4,6 Mio. dafür, das Ziel eines atomkraftfreien Taiwans aufzugeben. Die Regierung muss nun reagieren; eine sofortige Wiederinbetriebnahme von Reaktoren ist aber nicht möglich. Die DPP-Regierung wirft Peking Einflussnahme auf die Wahl vor."
+   ],
+   "why": "Die Wahl gilt als Stimmungstest vor der Präsidenten- und Parlamentswahl 2028. Taiwan ist als größter Chiphersteller der Welt zentral für die KI-Branche.",
+   "sources": [
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/international/kommunalwahlen-in-taiwan-china-kritischer-kandidat-verliert-buergermeisterwahl-in-taipeh"
+    },
+    {
+     "name": "SN",
+     "url": "https://www.sn.at/politik/weltpolitik/kommunalwahlen-in-taiwan-regierungspartei-gewinnt-dazu-art-686614"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s6",
+   "section": "deutschland",
+   "kicker": "Rente",
+   "title": "Rentenreform: Kein Kompromiss zwischen Union und SPD in Sicht",
+   "summary": "Union und SPD haben sich nicht auf die Rentenreform geeinigt. Ein noch nicht abgestimmter Entwurf von Arbeitsminister Alexander Schweitzer (SPD) koppelt das Rentenalter an die Lebenserwartung und schränkt die abschlagsfreie Rente nach 45 Beitragsjahren ein.",
+   "details": [
+    "Nach dem Entwurf steigen die Altersgrenzen um ein halbes Jahr pro gewonnenem Lebensjahr. Für die Rente nach 45 Jahren zählen Zeiten mit Arbeitslosen- oder Krankengeld und Minijobs nicht mehr. Die Frührente mit Abschlägen nach 35 Jahren gibt es erst ab 64 statt 63, der Abschlag steigt auf 0,4 % pro Monat. Ab 2028 sollen Minijobs und neue Selbstständige rentenversicherungspflichtig werden; zudem ist eine Kapitalrente mit zunächst 0,5 % des Bruttolohns vorgesehen.",
+    "Kanzleramtschefin Nina Warken (CDU) sagte, eine Verständigung gebe es nicht. Dem Wirtschaftsflügel der Union gehen die Pläne nicht weit genug; Gewerkschaften kritisieren die Kopplung an die Lebenserwartung, Sozialverbände lehnen den Entwurf ab. Kanzler Merz will die Reform in wesentlichen Teilen noch vor Weihnachten im Kabinett beschließen."
+   ],
+   "why": "Die Reform würde für viele Beschäftigte den Rentenbeginn und für Minijobber und Selbstständige die Abgaben verändern. Gelingt keine Einigung, wächst der Druck auf die Rentenkasse und den Bundeshaushalt weiter.",
+   "sources": [
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.onvista.de/news/2026/11-28-roundup-kein-reformkompromiss-in-sicht-ringen-um-rente-geht-weiter-0-10-26581986"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "deutschland",
+   "kicker": "Parteien",
+   "title": "BSW erlaubt Zusammenarbeit mit AfD – mehr als 30 Mitglieder treten aus",
+   "summary": "Der Parteitag des Bündnisses Sahra Wagenknecht hat in Dresden den „Magdeburger Weg“ gebilligt: Die BSW-Fraktion in Sachsen-Anhalt darf mit der AfD in Sachfragen zusammenarbeiten, aber weder koalieren noch eine AfD-Regierung tolerieren. Mehr als 30 Mitglieder kündigten daraufhin ihren Austritt an.",
+   "details": [
+    "Die Mehrheit der rund 600 Delegierten lehnte einen Antrag auf schärfere Abgrenzung von der AfD ab. Erlaubt sind nun etwa gemeinsame Anträge und Abstimmungen im Landtag. Zu den Austretenden gehören Mitgründer Klaus Ernst, die Berliner Co-Landesvorsitzende Josephine Thyrêt und der sächsische Landtagsabgeordnete Bernd Rudolph; in einer Erklärung heißt es, das BSW zerstöre sich selbst.",
+    "Parteigründerin Wagenknecht nimmt den Mitgliederverlust bewusst in Kauf. Kritisiert wurden zuvor unter anderem ein Abendessen von BSW-Politikern mit AfD-Mitgliedern beim Magazin Compact und ein Ausschussvorsitz, den die AfD dem BSW in Magdeburg überließ."
+   ],
+   "why": "Mit dem Beschluss rückt das BSW von der bisherigen Abgrenzung der übrigen Parteien zur AfD ab; das kann Mehrheiten im Magdeburger Landtag verändern und kostet die Partei zugleich prominente Mitglieder.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/bsw-afd-sachsen-anhalt-100.html"
+    },
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/deutschland/bsw-sahra-wagenknecht-mitgliederaustritt-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s8",
+   "section": "hessen",
+   "kicker": "Landespolitik",
+   "title": "Schwenke will SPD-Spitzenkandidat werden und Rhein herausfordern",
+   "summary": "Offenbachs Oberbürgermeister Felix Schwenke (SPD) hat bestätigt, dass er die Hessen-SPD in die Landtagswahl 2028 führen und Ministerpräsident Boris Rhein (CDU) herausfordern will. Sein Rivale ist Wirtschaftsminister Kaweh Mansoori.",
+   "details": [
+    "Neu: Schwenke hat sich damit erstmals selbst erklärt, nachdem sich mehr als 100 Kommunalpolitiker hinter ihn gestellt hatten. Über die Spitzenkandidatur soll eine Urwahl der Mitglieder entscheiden, voraussichtlich im Herbst 2027. Schon im April 2027 will Schwenke Mansoori den Vorsitz des SPD-Bezirks Hessen-Süd abnehmen.",
+    "Mansoori, Vize-Regierungschef in der schwarz-roten Landesregierung, hält sich zu eigenen Ambitionen bedeckt. Generalsekretärin Josefine Koebe, seine Lebensgefährtin, tritt zum Jahresende zurück. Schwenke ist seit 2017 OB in Offenbach und will das bis 2028 bleiben."
+   ],
+   "why": "Der offene Machtkampf belastet die SPD als Juniorpartner der CDU; ein Politikwissenschaftler hält den Ausgang für offen.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/politik/felix-schwenke-der-mann-hinter-offenbachs-aufschwung-v1,spd-schwenke-104.html"
+    },
+    {
+     "name": "dpa",
+     "url": "https://www.wnoz.de/nachrichten/baden-wuerttemberg-und-hessen/machtkampf-um-spd-spitzenkandidatur-mit-offenem-ausgang-1197263.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s9",
+   "section": "hessen",
+   "kicker": "Sicherheit",
+   "title": "Polizei sichert Gelände von Drohnenbauer Wingcopter in Weiterstadt",
+   "summary": "In der Nacht zum Samstag hat die Polizei das Firmengelände des Drohnenherstellers Wingcopter in Weiterstadt (Kreis Darmstadt-Dieburg) mit mehreren Streifenwagen gesichert und ausgeleuchtet. Das Polizeipräsidium Südhessen sprach von Schutzmaßnahmen, nannte aber keine Gründe.",
+   "details": [
+    "Wenige Tage zuvor hatte Verteidigungsminister Boris Pistorius angekündigt, dass Wingcopter mit der ukrainischen Firma Shadow Flytech ein Gemeinschaftsunternehmen für die Aufklärungsdrohne „Babka“ gründet. Die Produktion in Deutschland wird mit 34 Mio. € gefördert; der Standort steht noch nicht fest.",
+    "Ob es um Hinweise auf Sabotage oder Spionage ging, ist offen. Wingcopter wurde 2017 gegründet und baute zunächst Drohnen für den Transport medizinischer Güter."
+   ],
+   "why": "Rüstungsfirmen mit Ukraine-Bezug gelten als mögliche Ziele russischer Sabotage; der Einsatz zeigt, dass das auch Betriebe in Südhessen betrifft.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/panorama/wenige-tage-nach-ukraine-deal-polizei-einsatz-auf-firmengelaende-von-drohnenbauer-wingcopter-v2,wingcopter-114.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s10",
+   "section": "wirtschaft",
+   "kicker": "Öl",
+   "title": "Opec+ entscheidet heute – Förderziele dürften unverändert bleiben",
+   "summary": "Das Ölkartell Opec+ legt heute seine Förderziele für das erste Quartal 2027 fest; nach Angaben von Delegierten gibt es bereits eine grundsätzliche Einigung, sie unverändert zu lassen. Brent kostete zum Wochenschluss gut 90 $ je Barrel.",
+   "details": [
+    "Neu: Die Entscheidung für Anfang 2027 gilt als weitgehend abgestimmt. Strittig ist eine erstmalige Prüfung der Förderkapazitäten, die die Quoten danach bestimmen soll. Der Irak ist mit seiner vorläufigen Schätzung von 4,9 Mio. Barrel pro Tag unzufrieden und hat mit dem Austritt gedroht; auch Kasachstan verlangt mehr. Die Prüfung soll bis Jahresende abgeschlossen sein.",
+    "Die Vereinigten Arabischen Emirate haben Opec und Opec+ vor Monaten verlassen. Das Beratungsunternehmen Rystad erwartet für 2027 ein weltweites Überangebot von rund 5 Mio. Barrel pro Tag, etwa 5 % der Nachfrage; der Iran-Krieg macht die Lage aber unsicher."
+   ],
+   "why": "Ohne Kürzungen dürfte die Opec+ den Ölpreis nicht zusätzlich treiben; entscheidend für Preis und Inflation bleibt die Lage in der Straße von Hormus.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.brecorder.com/news/40451105/opec-set-to-keep-oil-production-targets-steady"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s11",
+   "section": "wirtschaft",
+   "kicker": "Asien",
+   "title": "KI-Boom: Taiwan erwartet 13,3 % Wachstum – das meiste seit 1978",
+   "summary": "Taiwans Statistikamt hat seine Wachstumsprognose für 2026 von 11,05 % auf 13,28 % angehoben. Das wäre das stärkste Wachstum seit fast 50 Jahren, getrieben von der Nachfrage nach KI-Chips.",
+   "details": [
+    "Die Exporte sollen 2026 um 46,7 % zulegen. Größte Abnehmer sind Konzerne wie Nvidia und Apple, die ihre Chips bei TSMC fertigen lassen. Für 2027 erwartet die Behörde ein Wachstum von 6,5 %.",
+    "Höher lag das Wachstum zuletzt 1978 mit 13,6 %."
+   ],
+   "why": "Die Zahlen zeigen, wie stark die Investitionen in KI-Rechenzentren weiterlaufen – das stützt die großen Tech-Werte, die einen großen Teil von Welt-ETFs ausmachen.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/asia-pacific/taiwans-economy-expected-grow-its-fastest-rate-nearly-50-years-due-ai-demand-2026-11-27/"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s12",
+   "section": "tech",
+   "kicker": "KI-Firmen",
+   "title": "OpenAI verklagt Apple wegen Geschäftsgeheimnissen",
+   "summary": "OpenAI hat vor einem Bundesgericht in Kalifornien Gegenklage gegen Apple eingereicht. Der ChatGPT-Entwickler wirft Apple vor, Geschäftsgeheimnisse gestohlen und Zulieferer unter Druck gesetzt zu haben, nicht für OpenAIs geplante Geräte zu arbeiten.",
+   "details": [
+    "Auslöser ist eine Klage Apples vom Juli: Apple wirft OpenAI und zwei früheren Apple-Mitarbeitern vor, vertrauliches Wissen zur Hardware-Entwicklung mitgenommen zu haben. OpenAI verweist darauf, dass rund 400 Apple-Beschäftigte zu OpenAI gewechselt seien. Apple bestreitet die Vorwürfe; gerichtlich geklärt ist nichts.",
+    "Hintergrund ist OpenAIs Plan, eigene KI-Geräte zu bauen, und damit in Apples Kerngeschäft vorzudringen."
+   ],
+   "why": "Der Streit zeigt, dass der Wettbewerb um KI-Geräte zunehmend vor Gericht ausgetragen wird; für Nutzer ändert sich vorerst nichts.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Schweiz: Die Stimmberechtigten entscheiden heute unter anderem über eine höhere Mehrwertsteuer für die 13. AHV-Rente, ein Verbot lauter Feuerwerkskörper (Umfrage: 63 % Ja) und Lockerungen bei Waffenexporten.",
+   "sources": [
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/schweiz/abstimmungen-und-wahlen-darueber-wird-am-29-november-entschieden"
+    },
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/zweite-srg-umfrage-feuerwerksinitiative-ja-anteil-schrumpft-erfolgschancen-nicht"
+    }
+   ]
+  },
+  {
+   "text": "Albanien: Bei Protesten gegen Ministerpräsident Edi Rama ist es zu gewaltsamen Ausschreitungen gekommen.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/ausland/albanien-gewalt-regierungskritische-proteste-100.html"
+    }
+   ]
+  },
+  {
+   "text": "KI-Sicherheit: Laut einem Sicherheitsforscher wurden Links aus Anfragen an den chinesischen KI-Anbieter MiniMax Tage später von Unbekannten geöffnet; der Vermittler OpenRouter hat drei Anbieter entfernt.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/data-chinese-ai-firm-minimax-accessed-by-unidentified-parties-researcher-says-2026-11-26/"
+    }
+   ]
+  },
+  {
+   "text": "Alsfeld: Ein Großbrand bei einem Hersteller von Grillanzündern hat einen Schaden von mehreren Millionen Euro verursacht.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/panorama/mehrere-millionen-euro-schaden-nach-grossbrand-bei-grillanzuender-hersteller-v8,grossbrand-alsfeld-100.html"
+    }
+   ]
+  },
+  {
+   "text": "Medien: Nach dem angekündigten Ende des Nius-Drucks lehnt die Verlagsgruppe VRM auch den Druck der linken Tageszeitung Junge Welt ab.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/gesellschaft/nach-ende-fuer-nius-zeitung-verlagsgruppe-vrm-lehnt-druck-von-junger-welt-ab-v1,vrm-junge-welt-100.html"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neu",
+    "label": "Kein Handel",
+    "text": "Sonntag: Die Börsen sind geschlossen; die Opec+-Entscheidung und das Wahlergebnis in Spanien bilden zusammen mit der starken Vorwoche die Ausgangslage für Montag.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Nach der besten Woche seit April 2025 entscheiden Euro-Inflation am Dienstag und US-Arbeitsmarktbericht am Freitag, ob die Erholung trägt; steigende US-Renditen bremsen.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "pos",
+   "label": "Kräftige Erholung",
+   "text": "Nach dem KI-Ausverkauf der Vorwoche stiegen in dieser Woche der S&P 500 um 5,6 %, der Nasdaq um 6,7 % und der DAX um 2,6 % auf 25.441 Punkte. Gekauft wurden vor allem zuvor stark gefallene Tech- und Chipwerte.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.post-gazette.com/business/personal-finance/stock-markets-today-november-27-2026-2KMWD23HNN7BAM2FQEDY3KOQKU/"
+    },
+    {
+     "name": "dpa-AFX",
+     "url": "https://aktiencheck.de/artikel/dax-wochenbilanz-25441-punkte-plus-26-prozent-rente-zoelle-eu-gipfel-und-fed"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Für den 9. Dezember wird eine Zinserhöhung der Fed erwartet; die Rendite zehnjähriger US-Anleihen stieg zuletzt auf 4,94 %, dazu kommen neue US-Zollpläne.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Ob die KI-Investitionen die hohen Bewertungen rechtfertigen und wie sich Golf-Konflikt und Ölpreis entwickeln, ist offen; Daten wie aus Taiwan zeigen eine weiter starke Chip-Nachfrage.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Tech- und Chipwerte haben sich nach dem Einbruch deutlich erholt; am Freitag führten sie den Markt erneut an. Das stützt den hohen US-Tech-Anteil im Portfolio.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.post-gazette.com/business/personal-finance/stock-markets-today-november-27-2026-2KMWD23HNN7BAM2FQEDY3KOQKU/"
+     }
+    ]
+   },
+   {
+    "text": "Taiwan hebt seine Wachstumsprognose wegen der KI-Nachfrage auf 13,3 % – ein Zeichen, dass die Investitionen in Rechenzentren weiterlaufen.",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/taiwans-economy-expected-grow-its-fastest-rate-nearly-50-years-due-ai-demand-2026-11-27/"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Die Rendite zehnjähriger US-Staatsanleihen ist auf 4,94 % gestiegen; höhere Zinsen machen Aktien, vor allem hoch bewertete Tech-Werte, relativ unattraktiver.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.post-gazette.com/business/personal-finance/stock-markets-today-november-27-2026-2KMWD23HNN7BAM2FQEDY3KOQKU/"
+     }
+    ]
+   },
+   {
+    "text": "Die Straße von Hormus bleibt praktisch geschlossen, Iran lehnt eine Öffnung ab – das hält Ölpreis und Inflation hoch.",
+    "sources": [
+     {
+      "name": "gCaptain/Reuters",
+      "url": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "+1,6 %",
+    "tone": "pos",
+    "note": "Fr., Woche +5,6 %"
+   },
+   {
+    "label": "DAX",
+    "value": "+0,9 %",
+    "tone": "pos",
+    "note": "Fr., 25.441 Punkte"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,50 %",
+    "note": "Sitzung 17.12."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "3,75–4,00 %",
+    "note": "Sitzung 9.12."
+   },
+   {
+    "label": "Nasdaq",
+    "value": "+6,7 %",
+    "tone": "pos",
+    "note": "Woche"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "Wahl in Spanien; Opec+-Entscheidung; Volksabstimmungen in der Schweiz; Treffen Netanjahu–Eisenkot"
+   },
+   {
+    "when": "1. Dez.",
+    "text": "Inflation im Euroraum, Schnellschätzung für November (erwartet 3,9 % nach 4,0 %)"
+   },
+   {
+    "when": "1.–3. Dez.",
+    "text": "Nvidia-Chef Huang im US-Kongress zu Exportkontrollen"
+   },
+   {
+    "when": "4. Dez.",
+    "text": "US-Arbeitsmarktbericht für November"
+   },
+   {
+    "when": "6. Dez.",
+    "text": "Frist für Eisenkots Regierungsbildung in Israel"
+   },
+   {
+    "when": "9. Dez.",
+    "text": "Zinsentscheid der Fed – Erhöhung erwartet"
+   },
+   {
+    "when": "17. Dez.",
+    "text": "Zinsentscheid der EZB; EU-Gipfel mit neuem Anlauf zum Haushalt"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
