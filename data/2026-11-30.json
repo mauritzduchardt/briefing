@@ -1,0 +1,502 @@
+{
+ "date": "2026-11-30",
+ "meta": {
+  "stand": "Stand: Montagmorgen (MEZ)",
+  "note": "Mehrere Leitmedien und einige Hessenschau-Artikel waren nicht abrufbar; einige Meldungen beruhen auf dpa-, AFP- und AP-Texten bei anderen Portalen. MSCI-World-Wert nicht ermittelbar. Keine Anlageberatung.",
+  "generated": "2026-11-30T06:55+01:00"
+ },
+ "glance": [
+  {
+   "text": "Spanien rückt nach rechts: PP und Vox kommen zusammen auf 184 der 350 Sitze, Premier Sánchez hat seine Niederlage eingeräumt.",
+   "story": "s1"
+  },
+  {
+   "text": "Iran meldet drei weitere Tanker, die vor Hormus auf Minen gelaufen sind; die USA zerstörten ein iranisches Boot, das Minen legen sollte.",
+   "story": "s2"
+  },
+  {
+   "text": "Das Treffen von Netanjahu und Eisenkot über eine Einheitsregierung blieb ohne Einigung; die Frist zur Regierungsbildung läuft am Sonntag ab.",
+   "story": "s3"
+  },
+  {
+   "text": "Union lehnt den Rentenentwurf von Arbeitsminister Schweitzer als „nicht akzeptabel“ ab, SPD-Chef Klingbeil nennt ihn einen klugen Kompromiss.",
+   "story": "s5"
+  },
+  {
+   "text": "Asiens Börsen legen kräftig zu, US-Futures steigen; diese Woche entscheiden Euro-Inflation, Huangs Anhörung und US-Arbeitsmarktdaten über den Kurs.",
+   "story": "s9"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Spanien",
+   "title": "Rechtes Bündnis gewinnt Spanien-Wahl – Sánchez räumt Niederlage ein",
+   "summary": "Bei der vorgezogenen Parlamentswahl in Spanien haben die konservative PP (132 Sitze) und die rechte Vox (52) zusammen die absolute Mehrheit von 176 der 350 Sitze klar übertroffen. Die Sozialisten von Premier Pedro Sánchez kommen auf 116 Sitze.",
+   "details": [
+    "Nach Auszählung fast aller Stimmen hat Vox ihr Ergebnis von 33 auf 52 Sitze gesteigert. Die Wahlbeteiligung lag bei rund 79 Prozent, rund 13 Punkte über der Wahl 2023 und nahe dem Rekord von 1982. Sánchez sprach von einem traurigen Tag für das Land.",
+    "Regulär wäre erst im Sommer 2027 gewählt worden. Sánchez hatte die Neuwahl ausgerufen, nachdem zwei Dekrete zum Mieterschutz im Parlament gescheitert waren. PP und Vox regieren bereits in mehreren Regionen gemeinsam.",
+    "PP-Chef Alberto Núñez Feijóo muss die Zusammenarbeit mit Vox-Chef Santiago Abascal noch im Einzelnen vereinbaren, bevor das Parlament ihn zum Regierungschef wählen kann. Vox wäre erstmals seit dem Ende der Franco-Diktatur an einer Zentralregierung beteiligt. US-Präsident Trump begrüßte den Ausgang, Italiens Premierministerin Meloni gratulierte, Frankreichs Präsident Macron bot Zusammenarbeit an."
+   ],
+   "why": "Mit Spanien wechselt die viertgrößte Volkswirtschaft der Eurozone nach rechts; das dürfte die Mehrheiten in der EU etwa bei Migration und Klimapolitik verschieben.",
+   "sources": [
+    {
+     "name": "Berliner Zeitung/AFP",
+     "url": "https://www.berliner-zeitung.de/article/spanien-rechtes-lager-erreicht-absolute-mehrheit-sanchez-raeumt-niederlage-ein-10649136"
+    },
+    {
+     "name": "Tagesspiegel/dpa",
+     "url": "https://www.tagesspiegel.de/internationales/dpa-premier-sanchez-raumt-niederlage-einrechtes-bundnis-gewinnt-parlamentswahl-in-spanien-16341708.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Iran",
+   "title": "Hormus: Iran meldet drei Minentreffer, USA zerstören Minenleger-Boot",
+   "summary": "Nach Angaben der iranischen Revolutionsgarden sind am Sonntag drei Öltanker in der Straße von Hormus auf Seeminen gelaufen und explodiert. Das US-Militär meldet, es habe am Montag ein unbemanntes iranisches Boot zerstört, das Minen gelegt habe.",
+   "details": [
+    "Zwei Tanker sollen am Morgen getroffen worden sein, der dritte rund 2 km vor der Insel Ghanam; er wurde aufgegeben. Iran macht „nicht genehmigte“ Routen und irreführende Zusicherungen des US-Zentralkommandos Centcom verantwortlich. Unabhängig bestätigt sind die Treffer nicht.",
+    "Centcom erklärt dagegen, die Hauptschifffahrtswege seien minenfrei; in den vergangenen Monaten hätten mehr als 4.000 Handelsschiffe die Meerenge unter US-Schutz passiert. Die USA setzen seit Juli eine Seeblockade gegen Iran durch; der Verkehr liegt laut dem Lagezentrum JMIC weiter unter dem Niveau von 2025.",
+    "Außenminister Abbas Araghchi sagte, Irans Vorschlag, die Meerenge binnen zwei Tagen zu öffnen, gelte weiter, wenn die USA Teherans Forderungen erfüllen; neue Gespräche gebe es nicht. Washington verhängte vergangene Woche weitere Sanktionen gegen Wechselstuben und Tarnfirmen."
+   ],
+   "why": "Solange Hormus nur eingeschränkt passierbar ist, bleiben Ölpreis, Frachtkosten und Inflation hoch – das belastet Konjunktur und Zinserwartungen auch in Europa.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+    },
+    {
+     "name": "Jerusalem Post",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-916548"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Israel",
+   "title": "Netanjahu und Eisenkot ohne Einigung – kein neues Treffen geplant",
+   "summary": "Das rund zweistündige Treffen von Regierungschef Benjamin Netanjahu und Wahlsieger Gadi Eisenkot über eine Einheitsregierung ist am Sonntag ohne Einigung zu Ende gegangen. Eisenkot hat noch bis kommenden Sonntag Zeit, eine Regierung zu bilden.",
+   "details": [
+    "Netanjahu hatte am Samstag eine Rotation angeboten, bei der Eisenkot zuerst Regierungschef würde. Eisenkot erklärte, er lasse seine Partner aus dem Oppositionslager nicht fallen, und lud den Likud ein, sich einer Regierung zu seinen Bedingungen anzuschließen. Beide Seiten nannten das Gespräch sachlich, die Differenzen aber tief.",
+    "Nach israelischen Medienberichten ist kein weiteres Treffen angesetzt. Präsident Herzog könnte die Frist um 14 Tage verlängern; Eisenkot hatte angekündigt, darauf zu verzichten. Im Parlament mit 120 Sitzen kommt sein Lager auf 48, Netanjahus Lager auf 53; für eine Mehrheit sind 61 nötig."
+   ],
+   "why": "Scheitert die Regierungsbildung, droht Israel nach Einschätzung von Beobachtern eine weitere Neuwahl – mitten im Konflikt mit Iran.",
+   "sources": [
+    {
+     "name": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/israel-regierung-netanjahu-eisenkot-koalition-suche-100.html"
+    },
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ad-hoc-news.de/wirtschaft/wdh-roundup-2-keine-einigung-zwischen-eisenkot-und-netanjahu/70567602"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s4",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Selenskyj: Mehr als 3.500 russische Drohnen, Bomben und Raketen in einer Woche",
+   "summary": "Russland hat die Ukraine nach Angaben von Präsident Selenskyj in der vergangenen Woche mit mehr als 1.960 Kampfdrohnen, 1.600 Gleitbomben und 8 Raketen angegriffen. In der Nacht zum Sonntag wurden mindestens drei Menschen getötet und 25 verletzt.",
+   "details": [
+    "Ziel waren erneut Umspannwerke, unter anderem in den Regionen Winnyzja, Kirowohrad, Riwne, Charkiw und Odessa. Seit September zählt ein ukrainisches Institut mehr als 1.000 Angriffe auf die Energieversorgung; vielerorts fallen Strom und Wasser aus. Seit dem 22. November exportiert die Ukraine keinen Strom mehr.",
+    "Selenskyj verwies auf Erkenntnisse des Militärgeheimdienstes, wonach Russland weitere Raketenangriffe vorbereitet und Raketen hortet. Er bat die Partner um verbindliche Liefertermine für Abfangraketen und bekräftigte die Bereitschaft zu einem Waffenstillstand entlang der aktuellen Frontlinie."
+   ],
+   "why": "Die Angriffe auf das Stromnetz zu Winterbeginn erhöhen den Druck auf Kiew und den Bedarf an Luftabwehr aus Europa, auch aus Deutschland.",
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-attacked-ukraine-with-over-3-500-drones-bombs-missiles-in-past-week-zelensky-says/"
+    },
+    {
+     "name": "UA.News",
+     "url": "https://ua.news/en/ukraine/zelenskii-zaiaviv-pro-pidgotovku-rosiieiu-novikh-raketnikh-udariv-po-ukrayini"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Rente",
+   "title": "Rentenentwurf: Union „nicht akzeptabel“, Klingbeil „kluger Kompromiss“",
+   "summary": "Der Rentenentwurf von Arbeitsminister Alexander Schweitzer (SPD) spaltet die Koalition: Unionsfraktionschef Thorsten Frei nennt ihn „nicht akzeptabel“, SPD-Chef Lars Klingbeil einen klugen Kompromiss. Kanzleramtschefin Nina Warken betont, eine Einigung gebe es nicht.",
+   "details": [
+    "Der Entwurf behält die abschlagsfreie Rente nach 45 Beitragsjahren im Kern bei, Zeiten mit Arbeitslosengeld oder Minijobs sollen aber nicht mehr zählen. Nach 35 Beitragsjahren soll man erst mit 64 statt 63 in Rente gehen können; der Abschlag steigt von 0,3 auf 0,4 Prozent pro Monat. Ab 2028 sollen 0,5 Prozent des Bruttolohns, später 2 Prozent, in eine kapitalgedeckte Vorsorge fließen.",
+    "Zudem sollen Minijobber sich ab 2028 nicht mehr von der Rentenversicherung befreien lassen können, neue Selbstständige werden versicherungspflichtig. Frei kritisiert, Finanzierungsfragen seien verschoben oder gestrichen worden; CSU-Landesgruppenchef Hoffmann fordert einen ernsthaften Finanzierungsvorschlag, der Arbeitgeberverband BDA spricht von einem „vermurksten Versuch“.",
+    "Kanzler Friedrich Merz will die Reform weitgehend noch vor Weihnachten durchs Kabinett bringen. Schweitzer kündigte Gespräche in den nächsten Tagen an."
+   ],
+   "why": "Die Reform entscheidet, wann und mit welchen Abschlägen heutige Beschäftigte in Rente gehen können und wie hoch die Beiträge steigen; der Streit gilt als Belastungsprobe für die Koalition.",
+   "sources": [
+    {
+     "name": "Tagesspiegel/dpa",
+     "url": "https://www.tagesspiegel.de/politik/dpa-altersversorgung-spd-sieht-kompromiss-fur-rente-union-nicht-akzeptabel-16342764.html"
+    },
+    {
+     "name": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/rente-schweitzer-vorschlag-reaktionen-100.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s6",
+   "section": "deutschland",
+   "kicker": "Sicherheit",
+   "title": "Dobrindt: 285 Spionage- und 216 Sabotagefälle in diesem Jahr",
+   "summary": "Bundesinnenminister Alexander Dobrindt (CSU) warnt vor einer „Schattenfront“ gegen Deutschland. Nach Zahlen seines Ministeriums wurden in diesem Jahr bisher 285 Spionagedelikte und 216 Sabotagefälle gegen Verkehrsinfrastruktur registriert.",
+   "details": [
+    "Betroffen sind vor allem die Bahn und die Energieversorgung. Deutschland werde „Tag und Nacht“ angegriffen, sagte Dobrindt der Bild am Sonntag. Ziel der Angreifer sei es, Infrastruktur zu schädigen, die Gesellschaft zu spalten und das Vertrauen in den Staat zu zerstören.",
+    "Dobrindt verweist auf verstärkte Abwehrmaßnahmen, nennt aber keine neuen Gesetze oder Termine. Der Bundesnachrichtendienst hatte im Oktober von einem „Schattenkrieg“ Russlands gegen Deutschland gesprochen."
+   ],
+   "why": "Sabotage an Bahn und Energienetz trifft Pendler und Versorgung direkt; die Zahlen dürften die Debatte über den Schutz kritischer Infrastruktur verstärken.",
+   "sources": [
+    {
+     "name": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/dobrindt-spionage-sabotage-infrastruktur-warnung-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "hessen",
+   "kicker": "Frankfurt",
+   "title": "Großkontrolle im Bahnhofsviertel, Steinwürfe auf S-Bahn in Rödelheim",
+   "summary": "Bei einer gemeinsamen Großkontrolle von Landes-, Bundes- und Stadtpolizei im Frankfurter Bahnhofsviertel und in der Innenstadt wurden mehr als 400 Menschen überprüft und sechs offene Haftbefehle vollstreckt. In Rödelheim sollen in der Nacht zum Samstag Steine auf eine S-Bahn geworfen worden sein.",
+   "details": [
+    "Bei der Kontrolle am Mittwoch fertigten die Beamten 20 Strafanzeigen; in zwölf Gaststätten stellten sie mehr als 60 Ordnungswidrigkeiten fest. Auf der Zeil wurden 29 Verstöße gegen das E-Scooter-Verbot in der Fußgängerzone erfasst.",
+    "Am Rödelheimer Bahnweg soll ein Paar gegen 3.50 Uhr Steine auf eine S-Bahn geworfen haben. Bei der Festnahme leisteten die 39-jährige Frau und ihr 33-jähriger Partner laut Polizei Widerstand. Ermittelt wird unter anderem wegen gefährlichen Eingriffs in den Bahnverkehr."
+   ],
+   "why": "Laut Polizei war es bereits die 66. Großkontrolle dieser Art; Bahnhofsviertel und Zeil bleiben Schwerpunkte der Sicherheitspolitik in der Stadt.",
+   "sources": [
+    {
+     "name": "Radio Frankfurt",
+     "url": "https://radiofrankfurt.de/grosskontrolle-steinwurf-auf-die-s-bahn-und-adventszauber-das-bewegt-frankfurt/"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s8",
+   "section": "wirtschaft",
+   "kicker": "Öl",
+   "title": "Opec+ lässt Förderziele unverändert – Streit um Quoten für 2027 vertagt",
+   "summary": "Das Ölkartell Opec+ hat seine Förderziele für das erste Quartal 2027 nicht verändert. Über die Quoten für den Rest des Jahres konnte es sich nicht einigen, weil Irak und Kasachstan die Schätzungen ihrer Förderkapazität für zu niedrig halten.",
+   "details": [
+    "Die Kapazitätsprüfung, die Grundlage der Quoten für 2027 sein soll, wurde bis Ende März verlängert; entschieden werden soll beim Ministertreffen im Juni. Irak beansprucht eine Kapazität von 6 Mio. Barrel pro Tag, ein Gutachten setzt sie bei 4,9 Mio. an.",
+    "Die Förderung der Gruppe stieg im Oktober um 2,04 Mio. auf 41,23 Mio. Barrel pro Tag, nachdem sie wegen des Golfkonflikts eingebrochen war. Sieben Kernmitglieder warnten vor Angriffen auf Energieanlagen; Versicherung und Transport kosten inzwischen mehr als ein Drittel des Warenwerts. Brent kostete am Freitag 95,44 $ je Barrel."
+   ],
+   "why": "Ein unverändertes Angebot nimmt eine Unsicherheit aus dem Markt; den Ölpreis bestimmt aber weiter vor allem die Lage in der Straße von Hormus.",
+   "sources": [
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s9",
+   "section": "wirtschaft",
+   "kicker": "Börsen",
+   "title": "Asiens Börsen setzen Erholung fort – Woche der Zins- und Arbeitsmarktdaten",
+   "summary": "Nach der stärksten Woche des Jahres an der Wall Street steigen Asiens Börsen am Montag: Der südkoreanische Kospi legt um 3,6 % zu, der Nikkei um 1,3 %, Taiwan um 2,4 %. Auch die US-Futures notieren im Plus.",
+   "details": [
+    "Der S&P 500 hatte vergangene Woche 5,6 % gewonnen, getragen von Tech- und Chipwerten. Für die Fed-Sitzung am 9. Dezember preisen Anleger eine Zinserhöhung auf 4,00 bis 4,25 % fast vollständig ein; die Rendite zehnjähriger US-Anleihen liegt bei rund 4,95 %.",
+    "Heute veröffentlicht das Statistische Bundesamt die vorläufige Inflationsrate für November (Oktober: 2,8 %). Am Dienstag folgt die Euro-Inflation, erwartet werden 3,9 % nach 4,0 %. Am Freitag kommen die US-Arbeitsmarktdaten; erwartet werden 90.000 neue Stellen nach 165.000."
+   ],
+   "why": "Die Daten der Woche entscheiden mit, ob die Erholung trägt oder hohe Zinsen die Aktienkurse wieder drücken – für ein Welt-ETF-Portfolio mit hohem US-Anteil zählt vor allem die Fed.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.audacy.com/krld/news/business/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
+    },
+    {
+     "name": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/boersentermine-der-woche-euro-inflation-ism-salesforce-und-us-jobs-der-komplette"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s10",
+   "section": "tech",
+   "kicker": "Nvidia",
+   "title": "Nvidia-Chef Huang muss diese Woche vor den US-Kongress",
+   "summary": "Nvidia-Chef Jensen Huang wird ab Dienstag von drei Ausschüssen des Repräsentantenhauses befragt und sagt am Donnerstag öffentlich vor dem Bankenausschuss des Senats aus. Es geht um mögliche Lieferungen von Nvidia-Chips nach China trotz US-Exportverboten.",
+   "details": [
+    "Huang war am 12. November überraschend als Chef zurückgetreten und elf Tage später vom Verwaltungsrat wieder eingesetzt worden; der Rat verwies auf Zusicherungen hoher US-Regierungsvertreter. Eine interne Untersuchung, ob Huang Ziel ausländischer Geheimdienste war, läuft mit externen Anwälten weiter.",
+    "Abgeordnete wollen wissen, was Nvidia über eine mögliche Umleitung von Chips nach China wusste. Bloomberg berichtete über Nvidia-Hardware in einem Rechenzentrum in Shanghai, das mit der Firma Megaspeed in Verbindung steht. Auch die Börsenaufsicht SEC und Kaliforniens Generalstaatsanwalt prüfen."
+   ],
+   "why": "Nvidia ist einer der größten Werte in Welt-ETFs; die Aktie verlor im November rund ein Viertel. Der Auftritt dürfte Kurs und Stimmung im Tech-Sektor bewegen.",
+   "sources": [
+    {
+     "name": "Newsweek",
+     "url": "https://www.newsweek.com/nvidia-jensen-huang-senate-testimony-ai-investigation-12776264"
+    },
+    {
+     "name": "AP",
+     "url": "https://www.audacy.com/krld/news/business/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Schweiz: Die Stimmberechtigten lehnten eine höhere Mehrwertsteuer für die 13. AHV-Rente ab (55,2 % Nein) und nahmen ein Verbot lauter Feuerwerkskörper (59,8 % Ja) sowie gelockerte Regeln für Waffenexporte (54,3 % Ja) an.",
+   "sources": [
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/schweiz/abstimmungen-29-november-das-war-der-abstimmungssonntag"
+    }
+   ]
+  },
+  {
+   "text": "Konjunktur: Das Statistische Bundesamt veröffentlicht heute um 14 Uhr die vorläufige Inflationsrate für November; im Oktober lag sie bei 2,8 %.",
+   "sources": [
+    {
+     "name": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/boersentermine-der-woche-euro-inflation-ism-salesforce-und-us-jobs-der-komplette"
+    }
+   ]
+  },
+  {
+   "text": "KI-Börsengang: Die Aktie von Anthropic stieg am Freitag um 11 % auf 91,88 $ und liegt damit über dem Ausgabepreis von 83 $.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.audacy.com/krld/news/business/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
+    }
+   ]
+  },
+  {
+   "text": "Kirche: Die Evangelische Kirche in Hessen und Nassau hat weitere Einsparungen von 85 Mio. € pro Jahr beschlossen.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/gesellschaft/evangelische-kirche-in-hessen-und-nassau-beschliesst-weitere-kuerzungen-um-85-millionen-euro-jaehrlich-v1,ekhn-kirche-einsparungen-millionen-100.html"
+    }
+   ]
+  },
+  {
+   "text": "Nordhessen: Im Schwalm-Eder-Kreis hat Luca Fritsch die Stichwahl um das Amt des Landrats gewonnen.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/politik/stichwahl-neuer-landrat-im-schwalm-eder-kreis-wird-luca-fritsch-v6,stichwahl-schwalm-eder-100.html"
+    }
+   ]
+  },
+  {
+   "text": "SPD: Die Jusos fordern auf ihrem Bundeskongress eine Frau an der Parteispitze und eine Abkehr von der Doppelspitze.",
+   "sources": [
+    {
+     "name": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/jusos-bundeskongress-spd-vorsitzende-100.html"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "pos",
+    "label": "Leicht freundlich",
+    "text": "Asien legt deutlich zu, die US-Futures notieren 0,5 bis 1 % höher; im Blick stehen die deutschen Inflationsdaten um 14 Uhr.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Euro-Inflation am Dienstag, Huangs Senatsanhörung am Donnerstag und US-Arbeitsmarkt am Freitag entscheiden, ob die Erholung trägt.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "pos",
+   "label": "Kräftige Erholung",
+   "text": "Nach dem KI-Ausverkauf der Vorwoche stiegen vergangene Woche der S&P 500 um 5,6 % und der DAX um 2,6 % auf 25.441 Punkte; gekauft wurden vor allem Tech- und Chipwerte. Nvidia liegt im November trotzdem rund 26 % im Minus.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.audacy.com/krld/news/business/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Für den 9. Dezember ist eine Fed-Zinserhöhung auf 4,00 bis 4,25 % fast vollständig eingepreist; zehnjährige US-Renditen um 4,95 % bremsen hoch bewertete Tech-Aktien.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Ob die KI-Investitionen die Bewertungen rechtfertigen und wie sich Golfkonflikt und Ölpreis entwickeln, ist offen; die Chip-Nachfrage gilt weiter als stark.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Tech- und Chipwerte führen die Erholung an; Asiens Chipbörsen in Südkorea und Taiwan steigen am Montag um 2 bis 4 %.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.audacy.com/krld/news/business/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
+     }
+    ]
+   },
+   {
+    "text": "Opec+ hält die Förderung stabil; ein zusätzlicher Angebotsschock beim Öl bleibt damit vorerst aus.",
+    "sources": [
+     {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Die erwartete Zinserhöhung der Fed und hohe US-Anleiherenditen machen Aktien relativ unattraktiver.",
+    "sources": [
+     {
+      "name": "aktiencheck",
+      "url": "https://aktiencheck.de/artikel/boersentermine-der-woche-euro-inflation-ism-salesforce-und-us-jobs-der-komplette"
+     }
+    ]
+   },
+   {
+    "text": "Die Untersuchungen rund um Nvidia-Chef Huang bleiben ein Risiko für das Index-Schwergewicht und den Tech-Sektor.",
+    "sources": [
+     {
+      "name": "Newsweek",
+      "url": "https://www.newsweek.com/nvidia-jensen-huang-senate-testimony-ai-investigation-12776264"
+     }
+    ]
+   },
+   {
+    "text": "Neue Minentreffer vor Hormus halten Ölpreis und Inflationssorgen hoch.",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "+1,6 %",
+    "tone": "pos",
+    "note": "Fr., Woche +5,6 %"
+   },
+   {
+    "label": "DAX",
+    "value": "+0,9 %",
+    "tone": "pos",
+    "note": "Fr., 25.441 Punkte"
+   },
+   {
+    "label": "Nasdaq-Futures",
+    "value": "≈ +0,7 %",
+    "tone": "pos",
+    "note": "vorbörslich, ungefähr"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,50 %",
+    "note": "Sitzung 17.12."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "3,75–4,00 %",
+    "note": "Sitzung 9.12."
+   },
+   {
+    "label": "Kospi",
+    "value": "+3,6 %",
+    "tone": "pos",
+    "note": "Montag"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "Inflation Deutschland, vorläufig für November (14 Uhr); Einzelhandelsumsatz Oktober"
+   },
+   {
+    "when": "1. Dez.",
+    "text": "Euro-Inflation für November (erwartet 3,9 % nach 4,0 %); US-Industriestimmung ISM"
+   },
+   {
+    "when": "1.–3. Dez.",
+    "text": "Nvidia-Chef Huang vor dem US-Kongress, Do. öffentliche Anhörung im Senat"
+   },
+   {
+    "when": "4. Dez.",
+    "text": "US-Arbeitsmarktbericht für November (erwartet +90.000 Stellen)"
+   },
+   {
+    "when": "6. Dez.",
+    "text": "Frist für Eisenkots Regierungsbildung in Israel"
+   },
+   {
+    "when": "9. Dez.",
+    "text": "Zinsentscheid der Fed – Erhöhung auf 4,00–4,25 % erwartet"
+   },
+   {
+    "when": "10. Dez.",
+    "text": "US-Inflation für November"
+   },
+   {
+    "when": "17. Dez.",
+    "text": "Zinsentscheid der EZB; EU-Gipfel mit neuem Anlauf zum Haushalt"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
