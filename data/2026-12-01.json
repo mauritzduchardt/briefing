@@ -1,0 +1,505 @@
+{
+ "date": "2026-12-01",
+ "meta": {
+  "stand": "Stand: Dienstagmorgen (MEZ)",
+  "note": "Mehrere Leitmedien (u. a. NZZ, Bloomberg, CNBC, heise) waren nicht abrufbar; einige Meldungen beruhen auf dpa-, AFP-, AP- und Reuters-Texten bei anderen Portalen. MSCI-World-Wert nicht ermittelbar. Keine Anlageberatung.",
+  "generated": "2026-12-01T06:50+01:00"
+ },
+ "glance": [
+  {
+   "text": "Wahlsieger Eisenkot lehnt Netanjahus Angebot einer Einheitsregierung ab: „Das ist keine Einheit.“ Sein Auftrag zur Regierungsbildung läuft in dieser Woche aus.",
+   "story": "s1"
+  },
+  {
+   "text": "Anthropic verschiebt das Training seines nächsten KI-Modells um mindestens sechs Wochen und fordert staatliche Pflichttests für die stärksten Modelle.",
+   "story": "s10"
+  },
+  {
+   "text": "Die Inflation in Deutschland sinkt im November auf 2,6 %, vor allem wegen des Tankrabatts; Ökonomen erwarten im neuen Jahr wieder über 3 %.",
+   "story": "s5"
+  },
+  {
+   "text": "Israel lässt eine erste internationale Truppe in den Gazastreifen: Soldaten aus Marokko und Uganda sollen ab Januar bei der Entwaffnung der Hamas helfen.",
+   "story": "s3"
+  },
+  {
+   "text": "Wall Street mit dem schwächsten November seit 2008, der DAX verliert im Monat 1,7 %; zum Monatsende erholen sich vor allem Tech-Werte.",
+   "story": "s8"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Israel",
+   "title": "Eisenkot lehnt Netanjahus Angebot ab – Gespräche über Einheitsregierung in der Sackgasse",
+   "summary": "Wahlsieger Gadi Eisenkot hat Netanjahus Vorschlag einer Einheitsregierung mit wechselndem Regierungschef am Montag als unannehmbar zurückgewiesen. Er hat nur noch diese Woche Zeit, eine Regierung zu bilden, kann aber 14 Tage Verlängerung beantragen.",
+   "details": [
+    "Eisenkot, Chef der Partei Yashar, wirft dem Likud vor, die staatliche Untersuchungskommission zum 7. Oktober 2023 fallen lassen, das Gesetz zur Wehrpflicht für Strengreligiöse aufgeben, Itamar Ben-Gvir im Amt halten und den Justizumbau vollenden zu wollen – ohne Fristen oder Garantien. Netanjahu hatte am Samstag erstmals angeboten, als zweiter Regierungschef nachzurücken.",
+    "Bei der Wahl am 27. Oktober kam Eisenkots Lager auf 67 der 120 Sitze, davon 19 arabische Parteien; Netanjahus Lager auf 53. Eisenkot hat bereits Koalitionsverträge mit Avigdor Liebermans Israel Beitenu und Jair Golans Demokraten unterschrieben, die beide eine Regierung mit Netanjahu ausschließen.",
+    "Offen sind noch die Gespräche mit Naftali Bennett, der als Einziger im Lager eine Einheitsregierung befürwortet, und mit der strengreligiösen Partei Vereinigtes Thora-Judentum. Präsident Herzog hatte Eisenkot am 8. November beauftragt."
+   ],
+   "why": "Gelingt Eisenkot keine Mehrheit, droht Israel eine weitere Neuwahl; eine Regierung ohne Netanjahu würde die Politik gegenüber Iran und Gaza neu ausrichten.",
+   "sources": [
+    {
+     "name": "Jerusalem Post",
+     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916614"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Russland trifft Umspannwerke in sechs Regionen – Ukraine meldet Schlag gegen Drohnentruppe",
+   "summary": "In der Nacht zu Montag hat Russland Hochspannungs-Umspannwerke in sechs ukrainischen Regionen angegriffen; in Dnipropetrowsk, Schytomyr, Kirowohrad, Riwne und Sumy fiel vielerorts der Strom aus. Die Ukraine meldet ihrerseits einen Treffer gegen die russische Drohneneinheit Rubikon.",
+   "details": [
+    "Nach ukrainischen Angaben schoss die Luftabwehr 104 von 139 Drohnen ab; Schäden gab es in zwölf Regionen. In Saporischschja wurden neun Menschen verletzt, darunter zwei Kinder; in Cherson trafen Angriffe unter anderem zwei Kinderkliniken. Der Netzbetreiber Ukrenergo bat, abends zwischen 16 und 22 Uhr keine starken Elektrogeräte zu nutzen.",
+    "Das ukrainische Militär meldet einen Angriff auf ein Ausbildungslager der Rubikon-Einheit im besetzten Berdjansk mit mindestens 30 Toten und 70 Verletzten; unabhängig bestätigt ist das nicht. Rubikon gilt als Russlands wichtigste Drohnentruppe.",
+    "Präsident Selenskyj hat per Dekret verboten, über die Folgen von Zerstörungen an kritischer Infrastruktur und über Reparaturzeiten zu berichten."
+   ],
+   "why": "Mit Beginn des Winters zielt Russland gezielt auf die Strom- und Wärmeversorgung; Verhandlungen über ein Kriegsende sind derzeit nicht in Sicht.",
+   "sources": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.de/rubric-ato/4190003-russen-greifen-hochspannungsumspannwerke-in-sechs-regionen-an.html"
+    },
+    {
+     "name": "t-online",
+     "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101552344/rubikon-ukraine-gelingt-schlag-gegen-russische-drohnen-basis-in-berdjansk.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Gaza",
+   "title": "Israel lässt erste internationale Stabilisierungstruppe nach Gaza",
+   "summary": "Israels Sicherheitskabinett hat einem ersten Einsatz der Internationalen Stabilisierungstruppe (ISF) im Gazastreifen zugestimmt. Einige Hundert Soldaten aus Marokko und Uganda sollen voraussichtlich ab Januar helfen, die Hamas zu entwaffnen.",
+   "details": [
+    "Die Truppe soll entlang der „Gelben Linie“ stationiert werden, der Waffenstillstandslinie zwischen den von Israel und den von der Hamas kontrollierten Gebieten. Israel kontrolliert mehr als 60 % des Gazastreifens. Laut Netanjahus Büro hat die Truppe nur einen Auftrag: die Entwaffnung der Hamas.",
+    "Die ISF ist Teil des Gaza-Plans von US-Präsident Trump, den ein von den USA geführter „Friedensrat“ umsetzt; die Waffenruhe wird vom UN-Sicherheitsrat gestützt. Israel hatte den Einsatz schon im Juli gebilligt, ihn dann aber auf Druck rechter Koalitionspartner eingefroren; die Zustimmung kam nun nach Druck aus Washington.",
+    "Weiter blockiert sind eine palästinensische Technokraten-Verwaltung und eine neue Polizei. Netanjahu bekräftigte, der Wiederaufbau beginne erst, wenn die Hamas entwaffnet ist."
+   ],
+   "why": "Es ist der erste konkrete Schritt zur zweiten Phase des Gaza-Plans; ob die Hamas ihre Waffen tatsächlich abgibt, ist offen.",
+   "sources": [
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/israel-approves-initial-deployment-of-international-force-in-gaza-after-us-pressure/"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s4",
+   "section": "welt",
+   "kicker": "Spanien",
+   "title": "Nach Wahlniederlage: Sánchez tritt als Chef der Sozialisten zurück",
+   "summary": "Einen Tag nach der verlorenen Parlamentswahl hat Spaniens Ministerpräsident Pedro Sánchez den Vorsitz der Sozialistischen Partei PSOE abgegeben. Die konservative PP und die rechte Vox haben zusammen eine klare Mehrheit.",
+   "details": [
+    "Der Rücktritt folgte auf eine Sitzung des Parteivorstands am Montag. Wer die PSOE vorübergehend führt, war zunächst nicht bekannt. Regierungschef bleibt Sánchez geschäftsführend, bis das Parlament einen Nachfolger wählt.",
+    "PP-Chef Alberto Núñez Feijóo gilt als künftiger Ministerpräsident; er muss sich dafür mit Vox-Chef Santiago Abascal einigen. Die PP kommt auf rund 133 Sitze, Vox auf 52; nötig sind 176 der 350 Sitze."
+   ],
+   "why": "Die Sozialisten verlieren nach der Regierung auch ihren langjährigen Anführer; in der EU verliert das Mitte-links-Lager eine seiner wichtigsten Stimmen.",
+   "sources": [
+    {
+     "name": "Tagesspiegel/AFP",
+     "url": "https://www.tagesspiegel.de/internationales/nach-wahlniederlage-in-spanien-sanchez-tritt-als-parteichef-zuruck-16345462.html"
+    },
+    {
+     "name": "Just Security",
+     "url": "https://www.justsecurity.org/166170/166170/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Inflation",
+   "title": "Inflation sinkt im November auf 2,6 % – vor allem dank Tankrabatt",
+   "summary": "Die Verbraucherpreise in Deutschland lagen im November nach vorläufigen Zahlen 2,6 % über dem Vorjahr, nach 2,8 % im Oktober. Energie verteuerte sich nur noch um 9,6 % statt 12,7 %.",
+   "details": [
+    "Gegenüber Oktober sanken die Preise um 0,5 %. Nahrungsmittel kosteten 0,8 % mehr als vor einem Jahr, Dienstleistungen 2,6 %. Die Kerninflation ohne Energie und Nahrungsmittel stieg leicht auf 2,2 %. Der für die EZB maßgebliche europäisch berechnete Wert (HVPI) liegt bei 2,7 %.",
+    "Hauptgrund für den Rückgang ist der Tankrabatt, der Kraftstoffe verbilligt. Commerzbank-Chefvolkswirt Jörg Krämer erwartet, dass die Rate nach dessen Auslaufen zum Jahreswechsel wieder über 3 % steigt. Endgültige Zahlen folgen am 10. Dezember."
+   ],
+   "why": "Für Verbraucher ist die Entlastung vorerst nur befristet; für die EZB-Sitzung am 17. Dezember zählt vor allem die zugrunde liegende Teuerung, die nicht sinkt.",
+   "sources": [
+    {
+     "name": "Destatis",
+     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
+    },
+    {
+     "name": "Ariva/dpa-AFX",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-beendet-november-ohne-12225210"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s6",
+   "section": "deutschland",
+   "kicker": "Rente",
+   "title": "Rentengespräch im Kanzleramt endet ohne bekanntes Ergebnis",
+   "summary": "Union und SPD haben am Montagabend mehrere Stunden im Kanzleramt über die umstrittene Rentenreform verhandelt. Ergebnisse oder Zwischenstände wurden zunächst nicht bekannt.",
+   "details": [
+    "Teilnehmer waren Arbeitsminister Alexander Schweitzer und Finanzstaatssekretär Björn Böhning (beide SPD) sowie Gesundheitsministerin Nina Warken (CDU) und Innenminister Alexander Dobrindt (CSU). Schweitzer hatte seinen Entwurf am Freitag ohne Abstimmung vorgelegt; die Union lehnt ihn ab.",
+    "Strittig sind unter anderem die abschlagsfreie Rente nach 45 Beitragsjahren, Minijobs, das Blockmodell bei der Altersteilzeit und die geplante Kapitalrente. Die Union will diese direkt im Gesetz verankern und den Nachhaltigkeitsfaktor wieder einführen, der den Rentenanstieg an das Verhältnis von Beitragszahlern zu Rentnern koppelt.",
+    "Kanzler Merz will, dass das Gesetzgebungsverfahren noch vor Weihnachten beginnt; dieser Zeitplan gilt als gefährdet."
+   ],
+   "why": "Die Reform entscheidet über Renteneintritt, Rentenhöhe und Beiträge der kommenden Jahrzehnte; der Streit ist zur Belastungsprobe für die Koalition geworden.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://handelsblatt.com/politik/deutschland/zukunft-der-altersversorgung-stillschweigen-ueber-rentengespraeche-im-kanzleramt/100273921.html"
+    },
+    {
+     "name": "Table.Briefings",
+     "url": "https://table.media/berlin/talk-of-the-town/rente-welche-punkte-jetzt-noch-einmal-verhandelt-werden-sollen"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s7",
+   "section": "hessen",
+   "kicker": "Landespolitik",
+   "title": "Hessen wird 80: Großer Zapfenstreich und Drohnenshow in Wiesbaden",
+   "summary": "Mit einem Großen Zapfenstreich der Bundeswehr im Schlosspark Biebrich hat Hessen am Montagabend sein 80-jähriges Bestehen gefeiert. Heute vor 80 Jahren, am 1. Dezember 1946, nahmen die Bürger die Landesverfassung per Volksentscheid an.",
+   "details": [
+    "Rund 800 geladene Gäste nahmen teil, darunter Landesminister, der US-Generalkonsul sowie Schüler, Feuerwehrleute und Ehrenamtliche. Ministerpräsident Boris Rhein (CDU) sprach von einer besonderen Wertschätzung der Bundeswehr für das Land.",
+    "Anschließend zeichneten 750 Drohnen 15 Minuten lang Motive in den Himmel; sie starteten von einer Plattform auf dem Rhein. Der Rhein war währenddessen für die Schifffahrt gesperrt, in Biebrich gab es Straßensperrungen."
+   ],
+   "why": "Das Jubiläum erinnert an die Gründung des Landes nach dem Zweiten Weltkrieg; unmittelbare Folgen für Bürger hat es nicht.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/politik/wiesbaden-zapfenstreich-und-drohnenshow-zum-hessen-geburtstag-v4,80-jahre-hessen-zapfenstreich-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s8",
+   "section": "wirtschaft",
+   "kicker": "Börsen",
+   "title": "Schwächster November seit 2008 an der Wall Street – DAX mit Monatsminus",
+   "summary": "S&P 500 und Nasdaq haben den schwächsten November seit 2008 hinter sich, der DAX verlor im Monat rund 1,7 %. Am Montag legten US-Tech-Werte erneut zu: Nasdaq +1,45 %, S&P 500 +0,65 %.",
+   "details": [
+    "Der S&P 500 schloss bei 7.345 Punkten und liegt damit noch rund 6 % unter seinem Rekord; im Monatsverlauf war der Abstand zeitweise größer als 11 %. Gefragt waren Alphabet (+7,4 %) und Chipwerte; die Anthropic-Aktie stieg um 15,9 %.",
+    "Der DAX gab am Montag 0,3 % auf 25.374 Punkte nach, belastet von schwachen Einzelhandelsumsätzen; MTU verlor nach seinem Kapitalmarkttag 5,1 %. Mitte November hatte der DAX erstmals über 27.000 Punkten gelegen, bevor der Ausverkauf bei KI-Werten einsetzte.",
+    "In Asien stieg am Dienstag der koreanische Kospi um 2,9 %, gestützt von Chipwerten und Rekordexporten; Hongkong verlor 0,8 %. Die US-Futures notierten kaum verändert."
+   ],
+   "why": "Für die Welt-ETFs ist der Großteil des KI-Einbruchs vom November wieder aufgeholt; ob die Erholung trägt, entscheiden diese Woche vor allem Zins- und Arbeitsmarktdaten.",
+   "sources": [
+    {
+     "name": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+    },
+    {
+     "name": "Ariva/dpa-AFX",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-beendet-november-ohne-12225210"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s9",
+   "section": "wirtschaft",
+   "kicker": "Zinsen",
+   "title": "Dollar mit stärkstem Monatsplus seit Juli 2025 – Fed-Zinserhöhung gilt als sicher",
+   "summary": "Der Dollar hat im November 2,4 % gegenüber anderen wichtigen Währungen zugelegt und liegt nahe einem 20-Monats-Hoch. Händler halten eine Zinserhöhung der US-Notenbank am 9. Dezember für sicher.",
+   "details": [
+    "Die Rendite zehnjähriger US-Staatsanleihen stieg am Montag um fast 0,09 Prozentpunkte auf 4,94 % und am Dienstag in Asien weiter auf knapp 4,97 %. Ein Euro kostet rund 1,089 $. Der Yen liegt mit knapp 160 je Dollar nahe der Marke, bei der Japan in der Vergangenheit am Devisenmarkt eingegriffen hat.",
+    "Erwartet wird eine Anhebung des Leitzinses um 0,25 Prozentpunkte auf 4,00 bis 4,25 %; eine Erhöhung um 0,5 Punkte sehen die Terminmärkte mit etwa 8 % Wahrscheinlichkeit. Nach Einschätzung der Beratungsfirma RSM folgen weitere Schritte bis März. Am Freitag folgt der US-Arbeitsmarktbericht."
+   ],
+   "why": "Steigende Zinsen belasten hoch bewertete Tech-Aktien; der starke Dollar erhöht dagegen den Euro-Wert von US-Aktien im Portfolio.",
+   "sources": [
+    {
+     "name": "Reuters/AsiaOne",
+     "url": "https://www.asiaone.com/money/asia-stocks-pause-dollar-supported-ai-fed-risks-focus"
+    },
+    {
+     "name": "AP",
+     "url": "https://www.news4jax.com/business/2026/12/01/asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s10",
+   "section": "tech",
+   "kicker": "KI-Firmen",
+   "title": "Anthropic stoppt Training seines nächsten KI-Modells vorerst und fordert Regeln",
+   "summary": "Anthropic-Chef Dario Amodei hat angekündigt, das Training des nächsten großen KI-Modells um mindestens sechs Wochen auf Januar zu verschieben, um Sicherheit und Kontrolle zu verbessern. Zugleich fordert er staatliche Pflichttests für die leistungsfähigsten Modelle.",
+   "details": [
+    "Einen konkreten Sicherheitsvorfall gebe es nicht, so Amodei; man wolle sich an einen höheren Maßstab halten. Reichen die Fortschritte bis Januar nicht, werde die Pause verlängert. In einem langen Essay schlägt er verpflichtende Prüfungen durch Behörden oder zugelassene Prüfer vor und will Modelle stoppen lassen, die bestimmte Fähigkeitsschwellen ohne passende Sicherheitsvorkehrungen erreichen.",
+    "Wenige Stunden später schlossen sich OpenAI-Chef Sam Altman und Mitgründer Greg Brockman dem Ruf nach gemeinsamen Sicherheitsstandards an, nannten aber keine Durchsetzung und keine Rolle des Staates. OpenAI hatte das Training seiner stärksten Modelle nach eigenen Angaben schon im September pausiert.",
+    "Anleger reagierten positiv: Die Anthropic-Aktie stieg am Montag um 15,9 % auf 106,45 $. Das Unternehmen ist seit dem 19. November nach dem größten Börsengang der Geschichte notiert."
+   ],
+   "why": "Erstmals bremsen führende KI-Firmen selbst und fordern Regulierung; das könnte das Tempo der KI-Entwicklung und die Debatte über Gesetze in den USA und der EU prägen.",
+   "sources": [
+    {
+     "name": "PBS/AP",
+     "url": "https://pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Schweden: Ulf Kristersson bleibt Regierungschef; er führt nun eine Minderheitsregierung aus vier Parteien einschließlich der Zentrumspartei und ist bei Gesetzen weiter auf die rechten Schwedendemokraten angewiesen.",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-01/sweden-prime-minister-kristersson-reinstated-far-right-support/107445794"
+    }
+   ]
+  },
+  {
+   "text": "Hormus: Irans Außenminister Araghchi hält das Angebot aufrecht, die Meerenge binnen zwei Tagen zu öffnen, wenn die USA Teherans Forderungen erfüllen; neue Verhandlungen gebe es nicht.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+    }
+   ]
+  },
+  {
+   "text": "Öl: Brent verbilligte sich im November um knapp 19 % – der erste Monatsverlust seit Juni.",
+   "sources": [
+    {
+     "name": "Reuters/AsiaOne",
+     "url": "https://www.asiaone.com/money/asia-stocks-pause-dollar-supported-ai-fed-risks-focus"
+    }
+   ]
+  },
+  {
+   "text": "Südkorea: Die Exporte erreichten im November mit 121,6 Mrd. $ einen Rekord, getragen von der Nachfrage nach KI-Chips.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.news4jax.com/business/2026/12/01/asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/"
+    }
+   ]
+  },
+  {
+   "text": "Myanmar: Bei einem Luftangriff des Militärs auf eine Hochzeitsfeier im Shan-Staat wurden mindestens 21 Menschen getötet und 35 verletzt.",
+   "sources": [
+    {
+     "name": "Just Security",
+     "url": "https://www.justsecurity.org/166170/166170/"
+    }
+   ]
+  },
+  {
+   "text": "Kanada: Der Oberste Gerichtshof hat Quebecs Gesetz bestätigt, das Staatsbediensteten religiöse Symbole im Dienst verbietet.",
+   "sources": [
+    {
+     "name": "Just Security",
+     "url": "https://www.justsecurity.org/166170/166170/"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neu",
+    "label": "Seitwärts",
+    "text": "US-Futures kaum verändert, Asien gemischt; steigende US-Renditen bremsen, im Blick stehen Euro-Inflation (11 Uhr) und US-Industriestimmung (16 Uhr).",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "US-Arbeitsmarkt am Freitag und die erwartete Fed-Zinserhöhung am 9. Dezember entscheiden, ob die Tech-Erholung weiterläuft.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "pos",
+   "label": "Erholung nach schwachem Monat",
+   "text": "Nach dem KI-Ausverkauf zur Monatsmitte stieg der S&P 500 vergangene Woche um 5,6 % und am Montag um weitere 0,65 %; der November war dennoch der schwächste seit 2008. Der DAX verlor im Monat rund 1,7 %.",
+   "sources": [
+    {
+     "name": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Eine Fed-Zinserhöhung auf 4,00 bis 4,25 % ist voll eingepreist, weitere bis März werden erwartet; zehnjährige US-Renditen nahe 5 % belasten Tech-Bewertungen.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Starke Chip-Nachfrage und Rekordexporte aus Asien stehen Zweifeln an den KI-Investitionen, neuer KI-Regulierung und dem Golfkonflikt gegenüber.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Tech- und Chipwerte führen die Erholung an; Alphabet stieg am Montag um 7 %, der US-Chipindex um 2,7 %.",
+    "sources": [
+     {
+      "name": "Reuters/AsiaOne",
+      "url": "https://www.asiaone.com/money/asia-stocks-pause-dollar-supported-ai-fed-risks-focus"
+     }
+    ]
+   },
+   {
+    "text": "Der starke Dollar erhöht den Euro-Wert der US-Aktien, die rund 70 % des Portfolios ausmachen.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.news4jax.com/business/2026/12/01/asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/"
+     }
+    ]
+   },
+   {
+    "text": "Der Ölpreis ist im November deutlich gefallen, das dämpft den Inflationsdruck.",
+    "sources": [
+     {
+      "name": "Reuters/AsiaOne",
+      "url": "https://www.asiaone.com/money/asia-stocks-pause-dollar-supported-ai-fed-risks-focus"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Die erwartete Zinserhöhung der Fed und steigende US-Anleiherenditen machen Aktien relativ unattraktiver.",
+    "sources": [
+     {
+      "name": "Reuters/AsiaOne",
+      "url": "https://www.asiaone.com/money/asia-stocks-pause-dollar-supported-ai-fed-risks-focus"
+     }
+    ]
+   },
+   {
+    "text": "Die Kongress-Untersuchung zu Nvidia und die Debatte über eine Bremse bei der KI-Entwicklung bringen Unsicherheit in den Tech-Sektor.",
+    "sources": [
+     {
+      "name": "PBS/AP",
+      "url": "https://pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "+0,7 %",
+    "tone": "pos",
+    "note": "Mo., 7.345 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "−0,3 %",
+    "tone": "neg",
+    "note": "Mo., 25.374 Punkte"
+   },
+   {
+    "label": "S&P-500-Futures",
+    "value": "≈ +0,1 %",
+    "tone": "pos",
+    "note": "vorbörslich, ungefähr"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,50 %",
+    "note": "Sitzung 17.12."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "3,75–4,00 %",
+    "note": "Sitzung 9.12."
+   },
+   {
+    "label": "Kospi",
+    "value": "+2,9 %",
+    "tone": "pos",
+    "note": "Dienstag"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "Euro-Inflation für November (11 Uhr); US-Industriestimmung ISM (16 Uhr)"
+   },
+   {
+    "when": "Heute",
+    "text": "Nvidia-Chef Huang nicht öffentlich vor drei Ausschüssen des US-Repräsentantenhauses"
+   },
+   {
+    "when": "Do.",
+    "text": "Huang-Anhörung im Bankenausschuss des US-Senats"
+   },
+   {
+    "when": "Fr.",
+    "text": "US-Arbeitsmarktbericht für November"
+   },
+   {
+    "when": "Diese Woche",
+    "text": "Frist für Eisenkots Regierungsbildung in Israel (Verlängerung um 14 Tage möglich)"
+   },
+   {
+    "when": "9. Dez.",
+    "text": "Zinsentscheid der Fed – Erhöhung auf 4,00–4,25 % erwartet"
+   },
+   {
+    "when": "10. Dez.",
+    "text": "US-Inflation für November; endgültige Inflationsdaten Deutschland"
+   },
+   {
+    "when": "17. Dez.",
+    "text": "Zinsentscheid der EZB"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
