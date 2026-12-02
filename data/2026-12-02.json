@@ -1,0 +1,550 @@
+{
+ "date": "2026-12-02",
+ "meta": {
+  "note": "Mehrere Leitmedien (u. a. NZZ, Tagesschau, Reuters direkt) waren nicht abrufbar; einige Meldungen beruhen auf dpa-, AFP-, AP- und Reuters-Texten bei anderen Portalen. MSCI-World-Wert nicht ermittelbar. Keine Anlageberatung.",
+  "generated": "2026-12-02T07:06+01:00"
+ },
+ "glance": [
+  {
+   "text": "Warren Buffett ist mit 96 Jahren gestorben; er hatte Berkshire Hathaway in sechs Jahrzehnten zu einem der wertvollsten Konzerne der Welt gemacht.",
+   "story": "s8"
+  },
+  {
+   "text": "Gadi Eisenkot hat sich mit Bennett und Lapid geeinigt und kommt auf 48 von 120 Sitzen – eine Minderheitsregierung ohne Netanjahu rückt näher.",
+   "story": "s1"
+  },
+  {
+   "text": "Iran meldet drei weitere Minentreffer bei Tankern in der Straße von Hormus; Brent verteuerte sich um mehr als 4 % auf über 90 $.",
+   "story": "s2"
+  },
+  {
+   "text": "Russland griff Kiew am helllichten Tag mit Raketen und Drohnen an: fünf Tote, mehr als 60 Verletzte, alle Dnipro-Brücken stundenlang gesperrt.",
+   "story": "s3"
+  },
+  {
+   "text": "Das Kabinett will heute einen Spritpreisdeckel beschließen, der ab Januar auf den auslaufenden Tankrabatt folgen soll.",
+   "story": "s5"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Israel",
+   "title": "Eisenkot einigt sich mit Bennett und Lapid – Minderheitsregierung rückt näher",
+   "summary": "Wahlsieger Gadi Eisenkot hat am Dienstag einen Koalitionsvertrag mit dem Bündnis B'Yachad von Naftali Bennett und Jair Lapid geschlossen. Sein Lager kommt damit auf 48 von 120 Sitzen; für eine Ablösung Netanjahus fehlen noch 13.",
+   "details": [
+    "Nach Medienberichten soll Bennett Finanzminister und Lapid Außenminister werden. Zuvor hatte Eisenkots Partei Yashar (21 Sitze) bereits Verträge mit Liebermans Israel Beitenu (7) und Golans Demokraten (8) geschlossen; B'Yachad bringt 12 Sitze ein.",
+    "Möglich ist eine Minderheitsregierung: Sie braucht im Parlament nur mehr Ja- als Nein-Stimmen. Die arabischen Parteien (19 Sitze) haben angekündigt, Eisenkot bei der Vertrauensabstimmung zu unterstützen. Mit der strengreligiösen Partei Vereinigtes Thora-Judentum (7) wird weiter über die Wehrpflicht für Religionsschüler verhandelt.",
+    "Eisenkots Frist läuft bis 6. Dezember, eine Verlängerung um 14 Tage ist möglich. Netanjahu rief zu einer Kundgebung vor dem Parlament auf und lehnt eine Regierung ab, die sich auf arabische Parteien stützt."
+   ],
+   "why": "Gelingt die Vertrauensabstimmung, endet nach Jahren die Ära Netanjahu; eine knappe Minderheitsregierung wäre aber auf wechselnde Unterstützung angewiesen und gilt als fragil.",
+   "sources": [
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-closer-ousting-netanyahu-after-striking-coalition-deals"
+    },
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/eisenkot-says-closer-than-ever-to-ousting-netanyahu-after-inking-byachad-deal/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Golf-Konflikt",
+   "title": "Hormus: Iran meldet drei weitere Minentreffer – Ölpreis steigt kräftig",
+   "summary": "Nach Angaben der iranischen Revolutionsgarden sind am Dienstag erneut drei Tanker beim Verlassen der Straße von Hormus auf Minen gelaufen. Der Ölpreis der Sorte Brent stieg daraufhin um mehr als 4 % auf über 90 $ je Barrel.",
+   "details": [
+    "Ein Tanker soll nördlich der omanischen Halbinsel Musandam in Brand geraten sein. Die Garden nannten weder Namen noch Flaggen der Schiffe; unabhängige Lagezentren melden in der Regel weniger Vorfälle als Iran. Bereits am Sonntag hatte Iran drei Minentreffer gemeldet.",
+    "Iran wirft den Schiffen vor, eine nicht genehmigte südliche Route unter US-Luftschutz zu nutzen. Teheran hat die Meerenge nach den Angriffen der USA und Israels Ende Februar geschlossen und will sie erst wieder öffnen, wenn Washington die Seeblockade iranischer Häfen aufhebt und den Krieg beendet."
+   ],
+   "why": "Durch die Straße von Hormus lief vor dem Krieg rund ein Fünftel des weltweit gehandelten Öls; jede Eskalation verteuert Energie und erschwert den Kampf der Notenbanken gegen die Inflation.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Russischer Tagesangriff auf Kiew: fünf Tote, alle Dnipro-Brücken gesperrt",
+   "summary": "Russland hat Kiew am Dienstag ungewöhnlicherweise tagsüber mit Drohnen, Marsch- und ballistischen Raketen angegriffen. Fünf Menschen wurden getötet und mehr als 60 verletzt; bei Tscherkassy beschädigte eine Rakete eine wichtige Dnipro-Brücke.",
+   "details": [
+    "Nach Angaben von Präsident Selenskyj trafen landesweit vier ballistische und 36 Marschflugkörper. Kiew sperrte während des Alarms alle Brücken über den Dnipro, die Stadtteile beider Ufer waren rund drei Stunden voneinander getrennt. In Saporischschja starb ein Mensch, als ein Wohnhaus teilweise einstürzte.",
+    "Bei Tscherkassy wurde eine Brücke auf einem Staudamm über den Krementschuker Stausee beschädigt; sie ist die einzige feste Dnipro-Querung in der Gegend, Umleitungen sind Dutzende Kilometer lang. Russland greift seit Wochen gezielt Brücken an.",
+    "Selenskyj warnt vor weiteren Angriffen in den kommenden Nächten. Die Ukraine beklagt fehlende Abfangraketen und Verzögerungen bei US-Lieferungen."
+   ],
+   "why": "Angriffe auf Brücken und Stromnetz sollen Versorgung und Nachschub der Ukraine im Winter treffen; das Thema steht heute auch beim Nato-Treffen in Brüssel auf der Tagesordnung.",
+   "sources": [
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/feature/2026/12/01/russian-strikes-kill-5-injure-more-than-60-in-kyiv-and-damage-a-dnipro-bridge-in-cherkasy"
+    },
+    {
+     "name": "Newsweek",
+     "url": "https://www.yahoo.com/news/world/articles/four-killed-rare-daytime-russian-085521448.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s4",
+   "section": "welt",
+   "kicker": "Nato",
+   "title": "Nato-Außenminister beraten über Abschuss russischer Raketen",
+   "summary": "Die Außenminister der Nato treffen sich heute in Brüssel, um über Antworten auf russische Luftraumverletzungen zu beraten. Polen schlägt vor, anfliegende russische Raketen und Drohnen notfalls schon über der Ukraine abzuschießen.",
+   "details": [
+    "Am 20. November waren drei russische Marschflugkörper vom Typ Ch-101 im Südosten Polens niedergegangen, rund 35 km von einer Übung europäischer Truppen entfernt. Regierungschef Tusk sprach von einer wahrscheinlich gezielten Provokation.",
+    "Polens Außenminister Sikorski argumentiert, ein Abschuss über der Ukraine auf deren Bitte sei Selbstverteidigung. Kritiker fürchten eine direkte Konfrontation mit Russland; die Haltung der USA und Deutschlands ist offen. Nato-Generalsekretär Rutte räumt ein, dass es keinen Konsens gibt – Beschlüsse brauchen Einstimmigkeit.",
+    "Weitere Themen sind Sabotage und Cyberangriffe, die Unterstützung der Ukraine und eine gerechtere Lastenteilung, auf die US-Außenminister Rubio drängt. Ein Awacs-Aufklärungsflugzeug wurde bereits nach Litauen verlegt."
+   ],
+   "why": "Ein Abschuss über ukrainischem Gebiet wäre eine neue Stufe der Nato-Beteiligung; nach Einschätzung der Allianz ist mit weiteren Luftraumverletzungen an der Ostflanke zu rechnen.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/international/marschflugkoerper-in-polen-nato-sucht-antworten-auf-russische-angriffe/100274284.html"
+    },
+    {
+     "name": "AP",
+     "url": "https://ca.news.yahoo.com/russian-missile-incident-poland-poses-152234672.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Energie",
+   "title": "Kabinett will heute Spritpreisdeckel beschließen – Start im Januar",
+   "summary": "Die Bundesregierung hat sich auf einen Höchstpreis für Benzin und Diesel geeinigt, das Kabinett soll ihn heute beschließen. Er soll ab Anfang Januar auf den Tankrabatt folgen, der zum Jahresende ausläuft.",
+   "details": [
+    "Nach dem Entwurf des Wirtschaftsministeriums legt die Markttransparenzstelle beim Bundeskartellamt werktags einen bundesweiten Höchstpreis für Super E5, E10 und Diesel fest. Grundlage ist der Einkaufspreis der teuersten von elf Tanklager-Regionen der vergangenen drei Tage, plus eine feste Marge von 15 bis 20 Cent je Liter und Steuern.",
+    "Der Deckel soll zunächst drei Monate gelten, Autobahn-Tankstellen sind ausgenommen, Verstöße kosten bis zu 500.000 €. Strittig war zwischen den Ministerien die Höhe: Die SPD wollte einen niedrigeren Deckel, Wirtschaftsministerin Reiche (CDU) warnt, ein zu niedriger Preis könne Tankstellen zum Verkaufsstopp bewegen. Welche Änderungen vereinbart wurden, ist noch nicht bekannt.",
+    "Bundestag und Bundesrat müssen den Gesetzesänderungen noch zustimmen."
+   ],
+   "why": "Laut Ministerium soll der Deckel keine Entlastung bringen, sondern nur Preisspitzen dämpfen; ob die Preise zum Jahreswechsel trotzdem springen, hängt von der genauen Höhe ab.",
+   "sources": [
+    {
+     "name": "t-online",
+     "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101555340/drei-modellregionen-so-funktioniert-der-spritpreisdeckel-ab-januar.html"
+    },
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/tankstellen-bundesregierung-einigt-sich-ueber-spritpreisdeckel/100274252.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s6",
+   "section": "deutschland",
+   "kicker": "Rente",
+   "title": "Rentenreform: Koalition nach Nachtsitzung „auf der Zielgeraden“",
+   "summary": "Union und SPD haben sich nach Berichten grundsätzlich darauf verständigt, die abschlagsfreie Rente nach 45 Beitragsjahren schrittweise einzuschränken. Unionsfraktionschef Thorsten Frei sieht die Verhandlungen auf der Zielgeraden, das Gesamtpaket ist aber noch nicht fertig.",
+   "details": [
+    "Die Gespräche im Kanzleramt endeten in der Nacht zu Dienstag gegen 2:40 Uhr. Im Gespräch ist, dass der vorgezogene abschlagsfreie Ruhestand ab 2030 schrittweise verkürzt wird und ab 2047 nur noch ein Jahr vor der Regelaltersgrenze möglich ist. Zeiten mit Arbeitslosen- und Krankengeld sollen anders als von Arbeitsminister Schweitzer (SPD) vorgeschlagen weiter angerechnet werden.",
+    "Die kapitalgedeckte Zusatzrente soll in ein eigenes Gesetz im kommenden Jahr ausgelagert werden. Kanzler Merz will den Kabinettsbeschluss noch vor Weihnachten; die Fraktionen müssen dem Kompromiss noch zustimmen."
+   ],
+   "why": "Wer nach 45 Beitragsjahren abschlagsfrei in Rente gehen will, müsste künftig länger arbeiten; die Einigung würde einen der größten Streitpunkte der Koalition entschärfen.",
+   "sources": [
+    {
+     "name": "Cash Online",
+     "url": "https://www.cash-online.de/a/frei-gespraeche-zur-rentenreform-auf-der-zielgeraden-732271/"
+    },
+    {
+     "name": "Extratipp",
+     "url": "https://de.nachrichten.yahoo.com/kompromiss-kanzleramt-koalition-will-rente-102420812.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s7",
+   "section": "hessen",
+   "kicker": "Polizei",
+   "title": "Anklage gegen acht Polizisten des 1. Frankfurter Reviers",
+   "summary": "Die Frankfurter Staatsanwaltschaft hat acht Beamte des 1. Polizeireviers angeklagt, unter anderem wegen Körperverletzung im Amt. Sie sollen 2025 Festgenommene geschlagen und getreten oder solche Taten gedeckt haben.",
+   "details": [
+    "Die Vorwürfe betreffen den Zeitraum Februar bis April 2025: Faustschläge, Tritte und Ohrfeigen gegen vorläufig Festgenommene oder Kontrollierte. Andere Beamte sollen weggesehen und in Berichten gelogen haben – angeklagt sind auch Strafvereitelung im Amt und Verfolgung Unschuldiger.",
+    "Ursprünglich wurde gegen 18 Polizisten ermittelt; gegen zehn wurden die Verfahren eingestellt. Das Revier in der Innenstadt war bereits 2018 durch die rechtsextremen Drohschreiben „NSU 2.0“ und eine Chatgruppe mit rechtsextremen Inhalten bekannt geworden. Prozesstermine stehen noch nicht fest."
+   ],
+   "why": "Der Fall belastet erneut das Vertrauen in die Frankfurter Polizei; das Gericht muss nun entscheiden, ob es die Anklagen zulässt.",
+   "sources": [
+    {
+     "name": "t-online",
+     "url": "https://t-online.de/nachrichten/panorama/kriminalitaet/id_101554728/gewalt-im-amt-anklage-gegen-acht-polizisten-in-hessen.html"
+    },
+    {
+     "name": "WNOZ",
+     "url": "https://www.wnoz.de/nachrichten/baden-wuerttemberg-und-hessen/anklage-gegen-acht-beamte-des-1.-polizeireviers-erhoben-1201928.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s8",
+   "section": "wirtschaft",
+   "kicker": "Investoren",
+   "title": "Warren Buffett ist tot – Berkshire-Gründer stirbt mit 96 Jahren",
+   "summary": "Der US-Investor Warren Buffett ist am Dienstag im Alter von 96 Jahren gestorben, wie Berkshire Hathaway nach Börsenschluss mitteilte. Er hatte die Firma ab den 1960er-Jahren von einer kleinen Textilfirma zu einem der wertvollsten Konzerne der Welt ausgebaut.",
+   "details": [
+    "Laut Berkshire stieg der Börsenwert je Aktie von 1964 bis 2024 um mehr als 6 Mio. Prozent. Zum Konzern gehören unter anderem der Versicherer Geico und die Eisenbahn BNSF; hinzu kommen große Beteiligungen etwa an Apple und Coca-Cola. Buffett, das „Orakel von Omaha“, setzte auf leicht verständliche Geschäftsmodelle und langfristiges Halten.",
+    "Die Nachfolge war geregelt: Greg Abel führt den Konzern seit Anfang 2026 als Vorstandschef, Buffetts Sohn Howard ist seit September Verwaltungsratschef. Die Berkshire-B-Aktie gab nachbörslich um 1,1 % nach."
+   ],
+   "why": "Wegen der geregelten Nachfolge werden keine größeren Marktfolgen erwartet; Berkshire zählt zu den größten Werten im S&P 500 und damit auch in Welt-ETFs.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/investorenlegende-warren-buffett-stirbt-im-alter-von-96-jahren/100274269.html"
+    },
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s9",
+   "section": "wirtschaft",
+   "kicker": "Börsen",
+   "title": "Börsen erholen sich weiter – starke US-Daten treiben Renditen über 5 %",
+   "summary": "Der S&P 500 stieg am Dienstag um 0,8 %, die Nasdaq um 1,3 %, der DAX um 0,7 % auf 25.559 Punkte. Zugleich kletterte die Rendite zehnjähriger US-Anleihen auf rund 5,06 %, weil robuste Konjunkturdaten eine Fed-Zinserhöhung nächste Woche wahrscheinlicher machen.",
+   "details": [
+    "Der US-Einkaufsmanagerindex ISM für die Industrie lag im November bei 55,4 Punkten (Werte über 50 bedeuten Wachstum), die Zahl offener Stellen stieg im Oktober auf 7,7 Mio. Chipwerte führten die Erholung an; der S&P 500 liegt nach einem Einbruch von mehr als 11 % nur noch gut 5 % unter seinem Rekord von Anfang Oktober.",
+    "In der Nacht legten Nikkei (+1,8 %) und Kospi (+2,2 %) zu. Die US-Futures gaben dagegen nach, Nasdaq-Futures um rund 0,8 %: Nach Huangs Aussage im Kongress kündigten Demokraten eine gründliche Untersuchung zu Nvidia an."
+   ],
+   "why": "Höhere Zinsen machen Anleihen attraktiver und drücken auf die Bewertung von Tech-Aktien, die im Welt-Portfolio stark gewichtet sind.",
+   "sources": [
+    {
+     "name": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+    },
+    {
+     "name": "AP",
+     "url": "https://www.wral.com/news/ap/1a64d-asian-stocks-mostly-rise-after-a-tech-led-rebound-on-wall-street/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s10",
+   "section": "wirtschaft",
+   "kicker": "Inflation",
+   "title": "Euro-Inflation sinkt auf 3,7 % – EZB-Zinserhöhung trotzdem erwartet",
+   "summary": "Die Verbraucherpreise im Euroraum lagen im November nach einer Schnellschätzung von Eurostat 3,7 % über dem Vorjahr, nach 4,0 % im Oktober. Energie verteuerte sich um 18,1 % statt 21,0 %.",
+   "details": [
+    "Die Kerninflation ohne Energie und Lebensmittel sank auf 2,4 %, die Dienstleistungspreise stiegen um 3,1 %. Nur Lebensmittel, Alkohol und Tabak verteuerten sich mit 1,7 % etwas stärker als im Vormonat.",
+    "Trotz des Rückgangs liegt die Rate fast doppelt so hoch wie das EZB-Ziel von 2 %. An den Märkten gilt eine Anhebung des Einlagensatzes von 2,50 auf 2,75 % bei der Sitzung am 17. Dezember als nahezu sicher."
+   ],
+   "why": "Eine Zinserhöhung verteuert Kredite und Baufinanzierungen im Euroraum, verbessert aber die Zinsen auf Tages- und Festgeld.",
+   "sources": [
+    {
+     "name": "Eurostat",
+     "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+    },
+    {
+     "name": "GMK Center",
+     "url": "https://gmk.center/en/news/eurozone-inflation-slowed-to-3-7-in-november/"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s11",
+   "section": "tech",
+   "kicker": "Nvidia",
+   "title": "Nvidia-Chef Huang verteidigt sich vor dem US-Kongress",
+   "summary": "Nvidia-Chef Jensen Huang hat vor zwei Ausschüssen des US-Repräsentantenhauses bestritten, einer mutmaßlichen chinesischen Spionin sensible Informationen gegeben zu haben. Abgeordnete beider Parteien zeigten sich unzufrieden; am Donnerstag folgt eine öffentliche Anhörung im Senat.",
+   "details": [
+    "Hintergrund ist Huangs Affäre mit Alice Huang, einer Managerin der Firma Megaspeed aus Singapur, die US-Behörden für eine chinesische Spionin halten. Huang war Mitte November zurückgetreten und nach einem Eingreifen von Präsident Trump wieder eingesetzt worden. Er sagte, er habe sie nicht für eine Agentin gehalten und Megaspeed habe nach seinem Wissen keine KI-Chips nach China umgeleitet.",
+    "Untersucht wird, ob Nvidias modernste Chips entgegen US-Exportverboten nach China gelangt sind. Die Demokraten, die im neuen Jahr die Mehrheit im Kongress übernehmen, kündigten eine eigene gründliche Untersuchung an."
+   ],
+   "why": "Nvidia ist eines der wertvollsten Unternehmen der Welt und ein Schwergewicht in Welt-ETFs; strengere Exportregeln oder ein Führungswechsel würden den Kurs belasten.",
+   "sources": [
+    {
+     "name": "PBS",
+     "url": "https://www.pbs.org/newshour/politics/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-5060130"
+    }
+   ],
+   "ongoing": true
+  }
+ ],
+ "brief": [
+  {
+   "text": "USA: Chuck Schumer bleibt Chef der Senats-Demokraten und wird im neuen Jahr Mehrheitsführer; er setzte sich mit 38 zu 12 Stimmen gegen Chris Van Hollen durch.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race"
+    }
+   ]
+  },
+  {
+   "text": "Innere Sicherheit: Die Innenminister von Bund und Ländern beraten ab heute drei Tage in Hamburg über Schutz vor Sabotage an Rüstungsfirmen und Häfen sowie über die Rückführung obdachloser EU-Bürger.",
+   "sources": [
+    {
+     "name": "WiWo",
+     "url": "https://www.wiwo.de/politik/deutschland/imk-in-hamburg-innenminister-beraten-zu-sabotage-und-obdachlosen-aus-der-eu/100274313.html"
+    }
+   ]
+  },
+  {
+   "text": "KI und Verschlüsselung: Anthropic meldet, sein KI-Modell habe einen schnelleren theoretischen Angriff auf gitterbasierte Verschlüsselung gefunden; Fachleute sehen keine praktische Gefahr, Bitcoin erholte sich auf rund 61.000 $.",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical"
+    }
+   ]
+  },
+  {
+   "text": "Hessen: Ministerpräsident Rhein hat Wolodymyr Selenskyj im Kloster Eberbach mit der Wilhelm-Leuschner-Medaille geehrt, der höchsten Auszeichnung des Landes; der ukrainische Botschafter nahm sie entgegen.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/hessen-am-morgen/auto-faengt-nach-unfall-feuer---fahrer-stirbt--hessen-am-morgen-die-nachrichten-im-ticker-vom-02122026,hessen-am-morgen-mittwoch-1088.html"
+    }
+   ]
+  },
+  {
+   "text": "Landesfinanzen: Die Schuldenuhr des Bundes der Steuerzahler hat für Hessen die Marke von 50 Mrd. € erreicht; der Verband kritisiert die Neuverschuldung des Landes.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://hessenschau.de/hessen-am-morgen/schwerverletzter-bei-strassenbahn-unfall-in-frankfurt--hessen-am-morgen-die-nachrichten-im-ticker-vom-01122026,hessen-am-morgen-dienstag-1106.html"
+    }
+   ]
+  },
+  {
+   "text": "Kultur: Der britische Schauspieler Michael Caine, zweifacher Oscar-Preisträger und bekannt aus „Alfie“ und den Batman-Filmen, ist mit 93 Jahren gestorben.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead"
+    }
+   ]
+  },
+  {
+   "text": "Fußball: Im DFB-Pokal-Achtelfinale empfängt Eintracht Frankfurt heute um 20:45 Uhr Borussia Dortmund.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://hessenschau.de/hessen-am-morgen/schwerverletzter-bei-strassenbahn-unfall-in-frankfurt--hessen-am-morgen-die-nachrichten-im-ticker-vom-01122026,hessen-am-morgen-dienstag-1106.html"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neg",
+    "label": "Leicht schwächer",
+    "text": "Nasdaq-Futures rund 0,8 % im Minus nach der Nvidia-Anhörung, US-Renditen über 5 %; Asien dagegen fest, Chipwerte gefragt.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Huangs Senatsanhörung am Donnerstag, der US-Arbeitsmarktbericht am Freitag und die erwartete Fed-Zinserhöhung am 9. Dezember bestimmen die Richtung.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "pos",
+   "label": "Erholung hält an",
+   "text": "Der S&P 500 stieg den dritten Tag in Folge (+0,8 % am Dienstag) und liegt nach dem KI-Ausverkauf im November nur noch gut 5 % unter dem Rekord. Der DAX legte um 0,7 % auf 25.559 Punkte zu.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.wral.com/news/ap/1a64d-asian-stocks-mostly-rise-after-a-tech-led-rebound-on-wall-street/"
+    },
+    {
+     "name": "finanzen.at",
+     "url": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-schluss-dax-zu-monatsbeginn-wieder-auf-erholungskurs-1036813785"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Fed (9. Dez.) und EZB (17. Dez.) dürften die Zinsen anheben; US-Renditen über 5 % und ein steigender Ölpreis belasten die Bewertungen.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Robuste US-Konjunktur und starke Chip-Nachfrage stehen Zinssorgen, der Nvidia-Untersuchung und dem Golfkonflikt gegenüber.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Die US-Wirtschaft zeigt sich robust: Industriestimmung bei 55,4 Punkten, 7,7 Mio. offene Stellen.",
+    "sources": [
+     {
+      "name": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+     }
+    ]
+   },
+   {
+    "text": "Chipwerte führen die Erholung an, auch in Asien: Tokyo Electron +5,9 %, SK Hynix +5,1 %.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.wral.com/news/ap/1a64d-asian-stocks-mostly-rise-after-a-tech-led-rebound-on-wall-street/"
+     }
+    ]
+   },
+   {
+    "text": "Der starke Dollar (Euro bei rund 1,085 $) erhöht den Euro-Wert der US-Aktien im Portfolio.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.wral.com/news/ap/1a64d-asian-stocks-mostly-rise-after-a-tech-led-rebound-on-wall-street/"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Die zehnjährige US-Rendite stieg auf rund 5,06 %; Fed und EZB dürften im Dezember die Zinsen erhöhen.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.wral.com/news/ap/1a64d-asian-stocks-mostly-rise-after-a-tech-led-rebound-on-wall-street/"
+     }
+    ]
+   },
+   {
+    "text": "Neue Minentreffer in der Straße von Hormus ließen Brent um mehr als 4 % steigen.",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm"
+     }
+    ]
+   },
+   {
+    "text": "Die angekündigte Kongress-Untersuchung zu Nvidia belastet die Tech-Futures.",
+    "sources": [
+     {
+      "name": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-5060130"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "+0,8 %",
+    "tone": "pos",
+    "note": "Di., 7.404 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "+0,7 %",
+    "tone": "pos",
+    "note": "Di., 25.559 Punkte"
+   },
+   {
+    "label": "Nasdaq-100-Futures",
+    "value": "≈ −0,8 %",
+    "tone": "neg",
+    "note": "vorbörslich, ungefähr"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,50 %",
+    "note": "Sitzung 17.12."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "3,75–4,00 %",
+    "note": "Sitzung 9.12."
+   },
+   {
+    "label": "Ölpreis Brent",
+    "value": "≈ 92 $",
+    "note": "je Barrel, Mi. früh"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "Nato-Außenminister in Brüssel; Kabinett zum Spritpreisdeckel"
+   },
+   {
+    "when": "Heute",
+    "text": "US-Beschäftigung ADP (14:15 Uhr); Zahlen von Salesforce und Snowflake"
+   },
+   {
+    "when": "Do.",
+    "text": "Öffentliche Anhörung von Nvidia-Chef Huang im Bankenausschuss des US-Senats"
+   },
+   {
+    "when": "Fr.",
+    "text": "US-Arbeitsmarktbericht für November"
+   },
+   {
+    "when": "6. Dez.",
+    "text": "Frist für Eisenkots Regierungsbildung in Israel (Verlängerung um 14 Tage möglich)"
+   },
+   {
+    "when": "9. Dez.",
+    "text": "Zinsentscheid der Fed – Erhöhung erwartet"
+   },
+   {
+    "when": "17. Dez.",
+    "text": "Zinsentscheid der EZB – Anhebung auf 2,75 % erwartet"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
