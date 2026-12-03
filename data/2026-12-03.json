@@ -1,0 +1,544 @@
+{
+ "date": "2026-12-03",
+ "meta": {
+  "note": "NZZ, Tagesschau, Reuters und Bloomberg waren nicht direkt abrufbar; mehrere Meldungen stützen sich auf AP-, AFP- und dpa-Texte bei anderen Portalen. MSCI-World-Tageswert nicht ermittelbar. Keine Anlageberatung.",
+  "generated": "2026-12-03T07:02+01:00"
+ },
+ "glance": [
+  {
+   "text": "Russische Angriffe töteten am Mittwoch landesweit mindestens 24 Menschen in der Ukraine; in Kiew beschädigte eine Drohne die deutsche Botschaft.",
+   "story": "s1"
+  },
+  {
+   "text": "Iran droht, alle Ölexporte aus dem Golf zu blockieren, falls die USA ihre Seeblockade fortsetzen; Trump sagt, er strebe kein Abkommen mehr an.",
+   "story": "s3"
+  },
+  {
+   "text": "Die Nato-Außenminister fanden keine gemeinsame Linie zu Polens Vorschlag, russische Raketen schon über der Ukraine abzuschießen.",
+   "story": "s2"
+  },
+  {
+   "text": "Gadi Eisenkot verteilt bereits Ministerien, hat aber erst 48 von 120 Sitzen – bis Sonntag muss er eine Regierung melden.",
+   "story": "s4"
+  },
+  {
+   "text": "Das Kabinett hat den Spritpreisdeckel beschlossen: Ab Januar gelten Höchstpreise, auch an Autobahnen – mit 35 Cent Aufschlag.",
+   "story": "s6"
+  },
+  {
+   "text": "Nvidia-Chef Huang sagt heute öffentlich im US-Senat aus; die Untersuchung zu Chip-Lieferungen nach China wurde ausgeweitet.",
+   "story": "s12"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Russische Angriffe: 24 Tote, deutsche Botschaft in Kiew beschädigt",
+   "summary": "Bei russischen Drohnen- und Raketenangriffen sind am Mittwoch in der Ukraine nach Angaben des Innenministers mindestens 24 Menschen getötet und 90 verletzt worden. In Kiew explodierte eine Drohne direkt vor der deutschen Botschaft.",
+   "details": [
+    "Allein im Raum Kiew starben zehn Menschen, getroffen wurden auch belebte Straßen im historischen Zentrum nahe der Nationaloper, wo viele Botschaften liegen. In Charkiw kamen sechs Menschen bei einem Treffer auf den zentralen Busbahnhof ums Leben. Seit gestern ist das ein weiterer Tag mit schweren Angriffen auf die Hauptstadt.",
+    "An der deutschen Botschaft gingen Fenster zu Bruch, die Fassade wurde beschädigt; verletzt wurde niemand, weil die Mitarbeiter in Schutzräumen waren. Außenminister Wadephul warf Putin in Brüssel Ruchlosigkeit vor: Er wolle nicht verhandeln, sondern weiter bomben. Frankreich sprach von einer bewussten Eskalation.",
+    "Die Ukraine griff ihrerseits Russland in großem Umfang an: Moskau meldete den Abschuss von 852 Drohnen über mehreren Regionen und der Krim, in Brjansk starben drei Menschen. Von US-Seite geführte Friedensgespräche kommen weiterhin nicht voran."
+   ],
+   "why": "Mit Beginn des Winters zielt Russland verstärkt auf Strom- und Wärmeversorgung; dass nun auch das Botschaftsviertel getroffen wird, erhöht den Druck auf Berlin, mehr Luftabwehr zu liefern.",
+   "sources": [
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/world/2026/1203/1601518-ukraine-russia-strike/"
+    },
+    {
+     "name": "AFP",
+     "url": "https://de.nachrichten.yahoo.com/wadephul-angriff-kiew-sch%C3%A4den-deutscher-172713433.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Nato",
+   "title": "Nato uneins über Abschuss russischer Raketen über der Ukraine",
+   "summary": "Die Nato-Außenminister haben sich in Brüssel nicht auf Polens Vorschlag geeinigt, russische Raketen und Drohnen auf dem Weg Richtung Bündnisgebiet schon über der Ukraine abzuschießen. US-Außenminister Rubio warnte vor einer Ausweitung des Krieges.",
+   "details": [
+    "Rubio sagte, die Gefahr eines Übergreifens auf andere Länder sei in den vergangenen Monaten stark gestiegen. Angegriffene Staaten hätten das Recht, anfliegende Raketen abzuschießen – in Abstimmung mit Kiew. Außenminister Wadephul blieb zurückhaltender: Die Nato solle das Bündnisgebiet verteidigen, „nicht mehr und nicht weniger“.",
+    "Anlass sind drei russische Marschflugkörper, die im November in Polen niedergingen. Generalsekretär Rutte kündigte Reaktionen an, „aber nicht immer Zug um Zug und nicht immer sichtbar“, und rief zu mehr Hilfe bei Luftabwehr, Drohnen und Munition auf. Rubio betonte, die USA verließen die Nato nicht, wollten aber, dass Europa mehr für die konventionelle Verteidigung übernimmt."
+   ],
+   "why": "Ohne Einstimmigkeit bleibt es bei der bisherigen Linie; die US-Überprüfung der Truppenpräsenz in Europa ist noch offen und könnte Deutschlands Verteidigungsplanung verändern.",
+   "sources": [
+    {
+     "name": "RFE/RL",
+     "url": "https://www.rferl.org/a/nato-rubio-ukraine-russia-war/33912063.html"
+    },
+    {
+     "name": "TVP World",
+     "url": "https://tvpworld.com/96834879/no-consensus-on-intercepting-russian-missiles-over-ukraine-mark-rutte"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Golf-Konflikt",
+   "title": "Iran droht mit Blockade aller Golf-Ölexporte – Trump will kein Abkommen",
+   "summary": "Irans Parlamentspräsident Ghalibaf droht, Ölexporte aus dem Persischen Golf insgesamt zu verhindern, falls die USA ihre Seeblockade iranischer Häfen fortsetzen. US-Präsident Trump sagte, er brauche und suche kein Abkommen mit Iran mehr.",
+   "details": [
+    "Ghalibaf, zugleich Irans Chefunterhändler, sagte, wenn Iran kein Öl exportieren könne, könne es auch niemand sonst – ob auf Schiffen, in Häfen oder Pipelines. Trump erklärte, ein Militärschlag sei derzeit nicht nötig; käme es dazu, würde er eine mutmaßliche Atomanlage treffen. Katar setzt seine Vermittlung nach eigenen Angaben fort.",
+    "Neu seit gestern: Ein Flüssiggastanker wurde beim Verlassen der Meerenge von einem unbekannten Geschoss getroffen, die Besatzung blieb unverletzt. Iran meldet zudem weitere Minentreffer. Die USA blockieren iranische Häfen seit Juli wieder; Iran verlangt für eine Öffnung der Straße von Hormus unter anderem ein Ende der Blockade und der Sanktionen."
+   ],
+   "why": "Brent stieg über 96 $ je Barrel und liegt heute früh bei rund 95 $; eine Eskalation würde Energie in Europa verteuern und die Inflation länger hoch halten.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+    },
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s4",
+   "section": "welt",
+   "kicker": "Israel",
+   "title": "Eisenkot plant Kabinett, Streit mit Netanjahu verschärft sich",
+   "summary": "Wahlsieger Gadi Eisenkot hat nach Berichten zentrale Ministerposten verteilt, kommt aber weiter nur auf 48 der 120 Knesset-Sitze. Bis Sonntag, 6. Dezember, muss er Präsident Herzog eine Regierung melden.",
+   "details": [
+    "Vorgesehen sind laut Berichten Avigdor Lieberman als Verteidigungs-, Naftali Bennett als Finanz- und Jair Lapid als Außenminister. Für eine Mehrheit verhandelt Eisenkot mit der ultraorthodoxen Partei Vereinigtes Thora-Judentum, die Ausnahmen vom Wehrdienst für Religionsschüler will. Eine Alternative wäre eine Minderheitsregierung, die arabische Parteien dulden.",
+    "Am Mittwoch warfen sich Eisenkot und Netanjahu gegenseitig vor, nicht ernsthaft zu verhandeln. Netanjahu hatte eine Einheitsregierung angeboten und zu Protesten gegen eine Zusammenarbeit mit arabischen Parteien aufgerufen. Meldet Eisenkot eine Regierung, muss die Knesset binnen einer Woche abstimmen; Enthaltungen zählen nicht gegen ihn."
+   ],
+   "why": "Gelingt die Regierungsbildung, endet Netanjahus Amtszeit – mit möglichen Folgen für Gaza-Politik und Iran-Konflikt; scheitert sie, kann Herzog die Frist um 14 Tage verlängern oder Netanjahu beauftragen.",
+   "sources": [
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/02/israeli-government-eisenkot-lines-up-key-cabinet-posts-amid-speculation-he-will-stake-claim-without-majority/"
+    },
+    {
+     "name": "AP",
+     "url": "https://www.inquirer.com/politics/nation/israel-election-netanyahu-eisenkot-new-government-20261202.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s5",
+   "section": "welt",
+   "kicker": "Spanien",
+   "title": "Guardia Civil will gegen Noch-Regierungschef Sánchez ermitteln",
+   "summary": "Spaniens Polizeitruppe Guardia Civil hat beantragt, gegen den geschäftsführenden Ministerpräsidenten Pedro Sánchez zu ermitteln. Er soll eine Rolle in einem Komplott gespielt haben, mit dem belastendes Material über Ermittler und Richter beschafft werden sollte.",
+   "details": [
+    "Im Zentrum steht die frühere Funktionärin der Sozialisten (PSOE) Leire Díez. Sie soll versucht haben, Ermittlungen gegen Parteifreunde und Sánchez' Ehefrau Begoña Gómez zu untergraben. Laut Bericht war Sánchez zumindest Nutznießer und in Entscheidungen eingebunden. Er nennt das „absolut falsch“ und sagt, er habe die Beteiligten nie getroffen.",
+    "Über den Antrag entscheidet zunächst ein Richter am Nationalen Gerichtshof; solange Sánchez Regierungschef ist, könnte nur der Oberste Gerichtshof gegen ihn ermitteln. Sánchez hatte am Sonntag die Wahl gegen PP und Vox verloren und am Montag den Parteivorsitz abgegeben."
+   ],
+   "why": "Der Fall belastet die Sozialisten zusätzlich in der Phase der Regierungsbildung, in der PP und Vox die Mehrheit stellen; er ist der erste, in dem Sánchez persönlich genannt wird.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.swissinfo.ch/spa/s%c3%a1nchez-critica-informe-policial-que-lo-involucra-en-una-investigaci%c3%b3n-sobre-el-partido-socialista-espa%c3%b1ol/92476949"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s6",
+   "section": "deutschland",
+   "kicker": "Energie",
+   "title": "Kabinett beschließt Spritpreisdeckel – Autobahn mit 35 Cent Aufschlag",
+   "summary": "Die Bundesregierung hat bundesweite Höchstpreise für Benzin und Diesel beschlossen; das Gesetz soll am 1. Januar in Kraft treten. Weil zugleich die Steuersenkung von rund 17 Cent je Liter ausläuft, könnten die Preise Anfang Januar trotzdem steigen.",
+   "details": [
+    "Berechnet wird der Deckel aus den Großhandelspreisen in elf Tanklager-Regionen: Maßgeblich ist der Durchschnitt der zweit- bis viertteuersten Region über sieben Tage, plus feste Aufschläge und Mehrwertsteuer. Die Aufschläge wurden gegenüber dem Entwurf gesenkt. Anders als zunächst geplant gilt der Deckel auch an Autobahnen, dort jedoch 35 Cent höher; die Länder dürfen regional abweichen.",
+    "Erste Höchstpreise könnten ab 5. Januar gelten. Der Deckel ist bis Ende März befristet und kann bis Ende 2027 verlängert werden. Wirtschaftsministerin Reiche (CDU) warnt, ein zu niedriger Preis helfe nicht, wenn Tankstellen schließen; die Monopolkommission bezweifelt eine spürbare Entlastung. Der Bundestag soll das Gesetz im Eilverfahren noch vor Jahresende beschließen."
+   ],
+   "why": "Für Autofahrer dämpft der Deckel nur Preisspitzen; eine echte Entlastung wie durch den Tankrabatt ist nach Aussage der Regierung nicht vorgesehen.",
+   "sources": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/news/2026/12-02-bundesregierung-beschliesst-spritpreisdeckel-reiche-warnt-vor-risiken-0-20-26584885"
+    },
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundesregierung-einigung-100.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s7",
+   "section": "deutschland",
+   "kicker": "Bürokratie",
+   "title": "Kabinett beschließt Entlastungspaket – Aufträge bis 50.000 € ohne Ausschreibung",
+   "summary": "Das Bundeskabinett hat ein Paket zum Bürokratieabbau beschlossen, das Bürger, Unternehmen und Behörden nach Regierungsangaben um mehr als 8 Mrd. € pro Jahr entlasten soll. Dazu gehören einfachere Vergaben, weniger Berichtspflichten und günstigeres Bauen.",
+   "details": [
+    "Behörden sollen Aufträge bis 50.000 € direkt vergeben dürfen, für Start-ups und Mittelstand gelten Erleichterungen bis 216.000 €. Alle Ministerien müssen bis Jahresende ihre Berichtspflichten prüfen; entbehrliche sollen 2028 entfallen. Mit dem „Gebäudetyp E“ sollen Wohnungen nur noch gesetzliche Mindeststandards erfüllen müssen und dadurch günstiger werden.",
+    "Die Datenschutzaufsicht über Unternehmen soll beim Bundesbeauftragten gebündelt werden, Bundesbehörden sollen eine gemeinsame KI-Plattform nutzen. Digitalminister Wildberger (CDU) räumte ein, dass frühere Entlastungen nicht alle bei den Menschen angekommen seien. Der Gebäudetyp E geht nun in den Bundestag."
+   ],
+   "why": "Bürokratie gilt Wirtschaftsverbänden als ein Haupthemmnis für den Standort; ob die Entlastung spürbar wird, hängt von der Umsetzung in Bundestag und Behörden ab.",
+   "sources": [
+    {
+     "name": "WiWo",
+     "url": "https://www.wiwo.de/politik/deutschland/entlastungspaket-regierung-plant-milliarden-entlastung-durch-buerokratieabbau/100274494.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s8",
+   "section": "hessen",
+   "kicker": "Flughafen",
+   "title": "Fluglärmkommission hält an Abflugroute „Cindy S“ fest",
+   "summary": "Die Fluglärmkommission am Frankfurter Flughafen hat einen Antrag abgelehnt, die umstrittene Abflugroute „Cindy S“ zu stoppen. Die Route entlastet den Darmstädter Norden, verlagert Lärm aber auf andere Orte in Südhessen.",
+   "details": [
+    "Seit Juli 2025 fliegen Maschinen, die von der Startbahn West Richtung Südosten starten, eine zusätzliche Kurve um Kranichstein und Arheilgen. Nach Berechnungen sind dadurch bis zu 20.000 Menschen weniger betroffen. Die Kommission verlangt Nachbesserungen: Die Flugzeuge sollen mittig zwischen Erzhausen und Wixhausen fliegen und über Mörfelden-Walldorf mehr Abstand zu Wohngebieten halten.",
+    "Der Kreis Darmstadt-Dieburg und die Initiative „Stopp Cindy S“ lehnen die Route ab, weil Lärm nur umverteilt werde und betroffene Kreiskommunen in der Kommission nicht vertreten sind. Die Kommission berät nur; entscheiden muss das Bundesaufsichtsamt für Flugsicherung, das derzeit keinen Änderungsbedarf sieht."
+   ],
+   "why": "Der Streit zeigt, wie schwer Lärmschutz rund um den Flughafen zu verteilen ist; für die Anwohner bleibt es vorerst bei der jetzigen Route.",
+   "sources": [
+    {
+     "name": "t-online",
+     "url": "https://frankfurt.t-online.de/region/frankfurt-am-main/id_101556764/laerm-am-flughafen-frankfurt-kommission-bestaetigt-route-cindy-s-.html"
+    },
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/wirtschaft/frankfurter-flughafen-flugroute-cindy-s-wird-weiter-geflogen-v1,cindy-s-bestaetigt-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s9",
+   "section": "hessen",
+   "kicker": "Lufthansa",
+   "title": "Lufthansa und Flugbegleiter einigen sich auf Tarifvertrag bis 2029",
+   "summary": "Lufthansa und die Kabinengewerkschaft Ufo haben sich auf einen langfristigen Tarifvertrag für die Flugbegleiter der Kernmarke geeinigt. Weitere Streiks der Kabine sind damit vorerst vom Tisch; bei den Piloten läuft der Konflikt weiter.",
+   "details": [
+    "Das Grundgehalt steigt im März 2028 um 2,5 %, dazu kommen höhere Boni und Mitarbeiterbeteiligungen sowie Beschäftigungs- und Wachstumszusagen. Der Vergütungsteil läuft bis Ende März 2029. Rund 700 Kabinenbeschäftigte der im April eingestellten Tochter Cityline sollen Angebote bei der Lufthansa erhalten. Die Ufo-Mitglieder müssen noch zustimmen.",
+    "Ufo hatte in diesem Jahr an vier Tagen zu Streiks aufgerufen. Mit der Pilotengewerkschaft Vereinigung Cockpit gibt es trotz Schlichtung noch keine Einigung, dort sind weitere Streiks möglich."
+   ],
+   "why": "Für Reisende ab Frankfurt sinkt das Risiko von Kabinenstreiks bis 2029; offen bleibt der Pilotenkonflikt.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/unternehmen/dienstleister/lufthansa-ufo-flugbegleiter-einigen-sich-auf-tarifvertrag-bis-2029/100274083.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s10",
+   "section": "wirtschaft",
+   "kicker": "Börse",
+   "title": "DAX steigt fast 1 %, an der Wall Street stockt die Tech-Erholung",
+   "summary": "Der DAX schloss am Mittwoch 0,95 % höher bei 25.801 Punkten, getragen von Airbus (+6,4 %). In New York legte der Dow Jones den siebten Tag in Folge zu (+0,6 %), während die Nasdaq 0,5 % verlor.",
+   "details": [
+    "Anleger schichteten in den USA von Technologiewerten in defensive Branchen wie Versorger und Gesundheit um; Nvidia verlor 3 %, Eli Lilly gewann nach einer Prognoseerhöhung 3 %. Der S&P 500 schloss nahezu unverändert bei 7.401 Punkten. Nach Börsenschluss fiel Salesforce um rund 10 %, weil der Ausblick auf das laufende Quartal enttäuschte.",
+    "Die Privatwirtschaft schuf laut ADP im November nur 76.000 Stellen. Ein Analyst von CMC Markets sieht darin ein Zeichen, dass weitere Zinserhöhungen im kommenden Jahr weniger nötig sein könnten. Für den 9. Dezember rechnen Händler zu rund 92 % mit einer Anhebung der Fed um 0,25 Punkte; die zehnjährige US-Rendite liegt bei rund 5,06 %."
+   ],
+   "why": "Die Rotation weg von großen Tech-Werten trifft Welt-ETFs mit hohem US-Tech-Anteil stärker als den DAX; der Arbeitsmarktbericht am Freitag gilt als nächster Richtungsgeber.",
+   "sources": [
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-12228284"
+    },
+    {
+     "name": "BigGo Finance",
+     "url": "https://finance.biggo.com/news/f754711a-6ebf-455f-b1c8-c3d230c2a82c"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s11",
+   "section": "wirtschaft",
+   "kicker": "Handel",
+   "title": "China beschränkt Export von Robotern – USA warnen Firmen vor China-Risiken",
+   "summary": "China hat Exportkontrollen für humanoide und vierbeinige Roboter sowie deren Kernkomponenten angekündigt, die militärisch nutzbar sein könnten. Zugleich warnt die US-Regierung amerikanische Firmen vor rechtlichen Risiken in China.",
+   "details": [
+    "Erfasst sind Roboter ab 80 kg, ab 20 km/h oder mit besonderer Sprung- und Kältetauglichkeit, außerdem Gelenke, Steuerungssoftware und Greiftechnik. Peking reagiert damit auf verschärfte US-Beschränkungen für Halbleiter; China liefert nach Branchenzahlen über 97 % der weltweit ausgelieferten humanoiden Roboter.",
+    "Außenministerium, Heimatschutzministerium und Handelsbeauftragter der USA warnten, US-Firmen und ihren Managern drohten in China Strafverfolgung, Beschlagnahmungen und Ausreisesperren. Beobachter sehen darin Druckaufbau vor dem geplanten Treffen von Trump und Xi Mitte Dezember."
+   ],
+   "why": "Der Technologiestreit weitet sich von Chips auf Robotik aus; für Industrie und Lieferketten in Europa steigt die Unsicherheit.",
+   "sources": [
+    {
+     "name": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/world/2026/12/02/us-warns-firms-of-china-risks-beijing-curbs-robot-exports"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s12",
+   "section": "tech",
+   "kicker": "Nvidia",
+   "title": "Nvidia-Chef Huang heute öffentlich im US-Senat – Untersuchung ausgeweitet",
+   "summary": "Nvidia-Chef Jensen Huang muss heute ab 16 Uhr deutscher Zeit öffentlich vor dem Bankenausschuss des US-Senats aussagen. Die Untersuchung des Kongresses zu Chip-Lieferungen nach China wurde auf Huang persönlich und Nvidias Rolle ausgeweitet.",
+   "details": [
+    "Neu seit gestern: Nvidias Chefjurist Tim Teter wurde am Mittwoch hinter verschlossenen Türen befragt; seine Aussagen sollen Teilen von Huangs früheren Angaben widersprechen. Huang hatte erstmals eingeräumt, dass Chips nach China umgeleitet wurden, wenn auch nicht unbedingt von Nvidia. Das US-Justizministerium hat Nvidia zudem im Zusammenhang mit Schmuggel-Ermittlungen Vorladungen geschickt.",
+    "Hintergrund ist Huangs Beziehung zu einer Managerin, die US-Behörden für eine chinesische Spionin halten. Im Kongress liegen Gesetzentwürfe für strengere Exportkontrollen vor."
+   ],
+   "why": "Die Nvidia-Aktie fiel am Mittwoch um 3 %; als eines der größten Unternehmen der Welt bewegt Nvidia Welt-ETFs spürbar.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.news4jax.com/business/2026/12/03/jensen-huang-to-testify-publicly-as-nvidia-scrutiny-deepens-on-capitol-hill/"
+    },
+    {
+     "name": "AP",
+     "url": "https://www.clickondetroit.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/"
+    }
+   ],
+   "ongoing": true
+  }
+ ],
+ "brief": [
+  {
+   "text": "China und Nordkorea: Xi Jinping und Kim Jong Un vereinbarten bei Kims erstem Staatsbesuch in Peking eine engere Zusammenarbeit bei Wirtschaft und hochrangigen Kontakten.",
+   "sources": [
+    {
+     "name": "PBS",
+     "url": "https://www.pbs.org/newshour/world/xi-and-kim-agree-to-deepen-cooperation-between-china-and-north-korea"
+    }
+   ]
+  },
+  {
+   "text": "Berkshire Hathaway: Die Aktie stieg am ersten Handelstag nach dem Tod von Warren Buffett um 0,4 %.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.clickondetroit.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/"
+    }
+   ]
+  },
+  {
+   "text": "Asien: Die Börsen in Tokio (+1,6 %) und Seoul (+3,1 %) legten heute früh zu, getragen von Chipwerten wie SoftBank und SK Hynix; Hongkong gab 1 % nach.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.clickondetroit.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/"
+    }
+   ]
+  },
+  {
+   "text": "Frankfurt: Die Stadt stellt bis Ende Februar im Bahnhofsviertel einen beheizten Bus als Wärmestube für rund 40 Obdachlose auf, täglich von 11 bis 17 Uhr.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://hessenschau.de/hessen-am-morgen/zwillingsbrueder-wegen-totschlags-vor-gericht--hessen-am-morgen-die-nachrichten-im-ticker-vom-02122026,hessen-am-morgen-mittwoch-1088.html"
+    }
+   ]
+  },
+  {
+   "text": "Fußball: Eintracht Frankfurt hat Borussia Dortmund im DFB-Pokal-Achtelfinale mit 5:2 geschlagen und steht im Viertelfinale.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/viertelfinale-eintracht-frankfurt-nimmt-pokal-revanche-am-bvb-v1,sge-bvb-144.html"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Asien fest und ein schwächerer Euro stützen, US-Futures kaum verändert bis leicht im Minus; die Huang-Anhörung und der ISM-Dienstleistungsindex am Nachmittag können für Ausschläge sorgen.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Der US-Arbeitsmarktbericht am Freitag und die erwartete Fed-Zinserhöhung am 9. Dezember bestimmen die Richtung; der Ölpreis bleibt wegen Hormus ein Risiko.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "pos",
+   "label": "Erholung, zuletzt gebremst",
+   "text": "Nach dem schwächsten November seit 2008 hat sich der MSCI World in den fünf Tagen bis Dienstag um rund 2,8 % erholt. Am Mittwoch stockte die Tech-Erholung, während der DAX mit 25.801 Punkten wieder über seiner 50-Tage-Linie schloss.",
+   "sources": [
+    {
+     "name": "MarketScreener",
+     "url": "https://www.marketscreener.com/quote/index/MSCI-WORLD-107361487/"
+    },
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-12228284"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Fed (9. Dez.) und EZB (17. Dez.) dürften die Zinsen anheben; US-Renditen über 5 % und ein Ölpreis um 95 $ belasten die Bewertungen.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Erholende Golf-Exporte und ein erwartetes Ölüberangebot sprechen für sinkende Energiepreise 2027; dem stehen Zinssorgen, strengere Chip-Exportregeln und der US-China-Konflikt gegenüber.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Schwächere US-Jobdaten (ADP +76.000) könnten weitere Zinserhöhungen im kommenden Jahr weniger nötig machen.",
+    "sources": [
+     {
+      "name": "dpa-AFX",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-12228284"
+     }
+    ]
+   },
+   {
+    "text": "Die Erholung verbreitert sich: Dow Jones sieben Tage in Folge im Plus, Asiens Chipwerte und europäische Industrie wie Airbus legen zu.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.clickondetroit.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/"
+     }
+    ]
+   },
+   {
+    "text": "Der starke Dollar (Euro bei rund 1,082 $) erhöht den Euro-Wert der US-Aktien im Portfolio.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.clickondetroit.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Die Fed dürfte am 9. Dezember zu rund 92 % Wahrscheinlichkeit erhöhen; die zehnjährige US-Rendite liegt bei rund 5,06 %.",
+    "sources": [
+     {
+      "name": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/f754711a-6ebf-455f-b1c8-c3d230c2a82c"
+     }
+    ]
+   },
+   {
+    "text": "Die Nvidia-Untersuchung und mögliche strengere Exportregeln belasten KI-Werte; Salesforce fiel nachbörslich um rund 10 %.",
+    "sources": [
+     {
+      "name": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/crm-q3-fy2027-earnings-weak-forecast/"
+     }
+    ]
+   },
+   {
+    "text": "Irans Drohung gegen alle Golf-Ölexporte hält Brent bei rund 95 $ je Barrel.",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "−0,04 %",
+    "tone": "neg",
+    "note": "Mi., 7.401 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "+0,95 %",
+    "tone": "pos",
+    "note": "Mi., 25.801 Punkte"
+   },
+   {
+    "label": "Nasdaq-100-Futures",
+    "value": "≈ −0,4 %",
+    "tone": "neg",
+    "note": "nachbörslich, ungefähr"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,50 %",
+    "note": "Sitzung 17.12."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "3,75–4,00 %",
+    "note": "Sitzung 9.12."
+   },
+   {
+    "label": "Ölpreis Brent",
+    "value": "≈ 95 $",
+    "note": "je Barrel, Do. früh"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "Öffentliche Anhörung von Nvidia-Chef Huang im US-Senat (16 Uhr); US-Dienstleistungsindex ISM (16 Uhr)"
+   },
+   {
+    "when": "Heute",
+    "text": "EZB-Präsidentin Lagarde im Gespräch mit dem Bundespräsidenten (10 Uhr); Ergebnis der DAX-Indexüberprüfung (22:05 Uhr)"
+   },
+   {
+    "when": "Fr.",
+    "text": "US-Arbeitsmarktbericht für November (erwartet rund 90.000 Stellen, Quote 4,1 %)"
+   },
+   {
+    "when": "So.",
+    "text": "Frist für Eisenkots Regierungsbildung in Israel (Verlängerung um 14 Tage möglich)"
+   },
+   {
+    "when": "9. Dez.",
+    "text": "Zinsentscheid der Fed – Erhöhung um 0,25 Punkte erwartet; Regierungsbefragung von Kanzler Merz im Bundestag"
+   },
+   {
+    "when": "10. Dez.",
+    "text": "US-Inflation für November"
+   },
+   {
+    "when": "17. Dez.",
+    "text": "Zinsentscheid der EZB – Anhebung auf 2,75 % erwartet"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
