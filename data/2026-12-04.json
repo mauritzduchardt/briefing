@@ -1,0 +1,545 @@
+{
+ "date": "2026-12-04",
+ "glance": [
+  {
+   "text": "Russland greift Kiew den dritten Tag in Folge tagsüber an; ein Treffer auf ein Einkaufszentrum tötete vier Menschen, Deutschland liefert schneller IRIS-T-Raketen.",
+   "story": "s1"
+  },
+  {
+   "text": "Die NSA warnt, KI-Fortschritte bedrohten gängige Verschlüsselung; Bitcoin fiel daraufhin um bis zu 15 % auf ein Zwei-Jahres-Tief um 52.000 $.",
+   "story": "s11"
+  },
+  {
+   "text": "Nvidia-Chef Huang räumte im US-Senat ein, dass Computer mit Nvidia-Chips nach China geschmuggelt werden; Senatoren erwägen Vorladungen für Nvidias Aufsichtsgremium.",
+   "story": "s12"
+  },
+  {
+   "text": "Details zum Rentenkompromiss: Die abschlagsfreie Frührente bleibt, wird aber bis 2047 schrittweise später; dazu kommt ab 2028 ein Pflichtbeitrag für eine Kapitalrente.",
+   "story": "s5"
+  },
+  {
+   "text": "US-Aktien-Futures liegen vor dem heutigen Arbeitsmarktbericht deutlich im Minus, nachdem ein Bericht über verfehlte Umsatzziele von OpenAI die KI-Zweifel neu belebte.",
+   "story": "s9"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Dritter Tag mit Tagesangriffen: Vier Tote in Kiewer Einkaufszentrum",
+   "summary": "Russland hat die Ukraine am Donnerstag erneut tagsüber angegriffen; landesweit starben fünf Zivilisten, vier davon im Kiewer Einkaufszentrum Oasis. Die Zahl der Toten vom Mittwoch stieg auf 24.",
+   "details": [
+    "In drei Tagen kamen nach ukrainischen Angaben mindestens 33 Zivilisten ums Leben; getroffen wurden Wohnhäuser, ein Busbahnhof und die Kiewer Oper. Neu ist, dass Russland verstärkt am Tag angreift statt wie bisher vor allem nachts. Die Ukraine meldet zugleich einen Mangel an Flugabwehr-Munition.",
+    "Nach der Beschädigung der deutschen Botschaft in Kiew bestellte die Bundesregierung den russischen Botschafter ein. Verteidigungsminister Pistorius kündigte an, IRIS-T-Flugabwehrraketen aus Bundeswehr-Beständen beschleunigt zu liefern, die Ukraine soll den Ersatz später mitfinanzieren.",
+    "Kreml-Sprecher Peskow drohte mit „symmetrischen Maßnahmen“, falls Polen oder andere Nato-Staaten russische Raketen schon über der Ukraine abschießen. Die US-geführten Friedensgespräche haben bislang keinen Durchbruch gebracht."
+   ],
+   "why": "Die Angriffe auf Hauptstadt und Stromnetz zu Winterbeginn erhöhen den Druck auf Europa, mehr Flugabwehr zu liefern; Deutschland ist dabei der wichtigste Lieferant.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.opb.org/article/2026/12/03/russia-strikes-a-mall-and-other-sites-across-ukraine-killing-5-civilians-officials-say/"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/germany-to-expedite-missile-deliveries-to-ukraine-after-russian-drones-damage-embassy/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Iran",
+   "title": "Kämpfe um Hormus so heftig wie seit dem Sommer nicht – LNG-Tanker getroffen",
+   "summary": "Die Gefechte zwischen den USA und Iran um die Straße von Hormus haben nach Angaben von US-Beamten den höchsten Stand seit dem Sommer erreicht. Am Donnerstag traf ein Geschoss einen Flüssiggas-Tanker, die Besatzung blieb unverletzt.",
+   "details": [
+    "Iran hat seit Mitte November mindestens 15 Handelsschiffe angegriffen, die die Meerenge unter US-Schutz verlassen wollten, und im vergangenen Monat acht US-Drohnen abgeschossen. Die US-Marine fängt nach Berichten täglich rund ein Dutzend iranischer Drohnen ab und hat mehrere iranische Luftabwehrstellungen getroffen.",
+    "Hintergrund: Die USA blockieren seit dem Frühjahr iranische Häfen; nach Angaben des US-Zentralkommandos wurden bis Donnerstag 163 Handelsschiffe zurückgewiesen. Irans Generalstabschef Abdollahi drohte, im Fall von Angriffen auf iranische Energieanlagen die Ölinfrastruktur der gesamten Region zu treffen."
+   ],
+   "why": "Jede Eskalation am wichtigsten Nadelöhr für Golf-Öl hält die Energiepreise hoch; Brent kostet weiter rund 92 bis 93 $ je Barrel.",
+   "sources": [
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/us-iran-fighting-around-hormuz-said-to-reach-highest-intensity-since-summer/amp/"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Israel",
+   "title": "Eisenkots Regierungsbildung hängt an zwei ultraorthodoxen Rabbinern",
+   "summary": "Ob Wahlsieger Gadi Eisenkot bis Sonntag eine Regierung bilden kann, hängt an der ultraorthodoxen Partei Vereinigtes Thora-Judentum. Deren geistliche Führer haben bereits zwei Vertragsentwürfe abgelehnt und prüfen nun einen dritten.",
+   "details": [
+    "Eisenkots Lager kommt auf 48 der 120 Sitze in der Knesset. Die sieben Abgeordneten des Thora-Judentums wären für eine Mehrheit entscheidend; jede Einigung müssen die über 90-jährigen Rabbiner Dov Lando und Moshe Hillel Hirsch billigen.",
+    "Streitpunkt ist der Wehrdienst: Die Partei will vor allem, dass die Festnahmen ultraorthodoxer Wehrdienstverweigerer enden, und keine festen Rekrutierungszahlen zusagen. Eisenkot hatte im Wahlkampf die Einberufung Ultraorthodoxer versprochen. Bis Sonntag muss er Präsident Herzog eine Regierung melden oder 14 Tage Verlängerung beantragen."
+   ],
+   "why": "Gelingt die Koalition, endet die Ära Netanjahu; ein Kompromiss beim Wehrdienst könnte aber vor dem Obersten Gericht scheitern und die neue Regierung früh belasten.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.clickondetroit.com/news/world/2026/12/03/eisenkots-coalition-talks-hinge-on-2-ultra-orthodox-rabbis-ahead-of-a-sunday-deadline-in-israel/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s4",
+   "section": "welt",
+   "kicker": "EU",
+   "title": "Merz droht, eine Einigung zum EU-Haushalt in diesem Jahr aufzugeben",
+   "summary": "Kanzler Merz hat nach einem Treffen mit Kommissionspräsidentin von der Leyen in München gedroht, Deutschland könne auf eine Haushaltseinigung noch in diesem Jahr verzichten, wenn der EU-Finanzrahmen 2028–2034 nicht verkleinert wird.",
+   "details": [
+    "Der aktuelle Kompromissvorschlag von Ratspräsident António Costa sieht 1,78 Bio. € für sieben Jahre vor, rund 204 Mrd. € weniger als der ursprüngliche Kommissionsentwurf. Merz verlangt weitere Kürzungen, lehnt neue gemeinsame Schulden ab und will das Geld stärker auf Wettbewerbsfähigkeit und Verteidigung ausrichten.",
+    "Ein Sondergipfel war in der vergangenen Woche ohne Ergebnis abgebrochen worden. Nächster Anlauf ist der 17. Dezember in Brüssel. Italiens Regierungschefin Meloni sagt, eine Lösung sei noch weit entfernt; Regierungssprecher Kornelius nannte den Ausgang „völlig offen“."
+   ],
+   "why": "Deutschland ist größter Nettozahler; ohne Einigung vor den Wahlen 2027 in Frankreich gilt eine Verständigung als deutlich schwieriger.",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/merz-warns-eu-budget-deal-at-risk-unless-spending-shrinks"
+    },
+    {
+     "name": "dpa",
+     "url": "https://www.news.de/politik/860231761/merz-zu-eu-haushalt-hoffe-auf-einigung-bis-jahresende-friedrich-merz-news-der-dpa-aktuell-zu-eu-kirche-religion-und-krieg/1/"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Rente",
+   "title": "Rentenkompromiss: Frührente bleibt, rückt aber bis 2047 schrittweise nach hinten",
+   "summary": "Nach dem Grundsatzkompromiss von Union und SPD werden die Details bekannt: Die abschlagsfreie Rente nach 45 Beitragsjahren bleibt, ist bis 2047 aber nur noch ein statt zwei Jahre vor der Regelaltersgrenze möglich. Ab 2028 kommt ein Pflichtbeitrag für eine Kapitalrente.",
+   "details": [
+    "Ab den 2030er-Jahren verschiebt sich die Frührente in kleinen Schritten; Zeiten der Arbeitslosigkeit zählen weiter mit. Für langjährig Versicherte (35 Jahre) steigt die Altersgrenze wohl auf 64, der Abschlag je Monat für Jahrgänge ab Mitte 1965 von 0,3 auf 0,4 %. Später soll das Rentenalter an die Lebenserwartung gekoppelt werden.",
+    "Kern ist eine neue kapitalgedeckte Rente: Arbeitgeber und Beschäftigte zahlen ab 2028 zusätzlich 0,5 % des Bruttolohns, später 2 %, die am Kapitalmarkt angelegt werden; Auszahlungen ab 2032. Minijobs werden rentenversicherungspflichtig, ebenso die meisten Selbstständigen, die ab 2027 gründen.",
+    "Kanzler Merz will den Rententeil noch vor Weihnachten im Kabinett beschließen. Ökonomen wie Martin Werding und das Institut der deutschen Wirtschaft kritisieren, die Babyboomer würden durch lange Übergangsfristen weitgehend verschont."
+   ],
+   "why": "Für jüngere Beschäftigte bedeutet die Reform späteren Ruhestand und einen zusätzlichen Beitrag, dafür eine zweite, am Aktienmarkt angelegte Rentensäule.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/rentenreform-wie-sich-der-rentenkompromiss-auswirken-wuerde/100274659.html"
+    },
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ariva.de/news/roundup-koalition-vor-renten-einigung-kritik-von-oekonomen-12228085"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s6",
+   "section": "deutschland",
+   "kicker": "Innere Sicherheit",
+   "title": "Innenministerkonferenz endet heute – Drohnen, Sabotage und „Gewalt als Dienstleistung“",
+   "summary": "Die Innenminister von Bund und Ländern schließen heute in Hamburg ihre dreitägige Herbstkonferenz ab. Im Mittelpunkt stehen Schutz vor Drohnen, Cyberangriffen und Sabotage sowie angeheuerte Jugendliche als Täter.",
+   "details": [
+    "Beraten wird, wie Rüstungsfirmen und Häfen besser vor Sabotage geschützt werden können, etwa durch russische Geheimdienste. Offen ist, wer Drohnen über Firmengeländen abwehren darf und wer dafür haftet und zahlt; der Industrieverband BDI sieht hier den Staat in der Pflicht.",
+    "Ein weiteres Thema ist „Violence as a Service“: Kriminelle werben über soziale Netzwerke junge Leute für Anschläge an, die Fälle haben in zwei Jahren stark zugenommen. Hamburg will zudem die Rückführung obdachloser EU-Bürger erleichtern, Berlin mehr Spielraum für Böllerverbote."
+   ],
+   "why": "Beschlüsse der Konferenz sind nicht bindend, geben aber die Richtung für Gesetze in Bund und Ländern vor – etwa bei Drohnenabwehr und Strafverfolgung.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/ministerkonferenz-in-hamburg-innenminister-beraten-zu-sabotage-und-obdachlosen-aus-der-eu/100274312.html"
+    },
+    {
+     "name": "Tagesspiegel",
+     "url": "https://www.tagesspiegel.de/politik/dpa-ministerkonferenz-in-hamburg-innenminister-beraten-zu-sabotage-und-obdachlosen-aus-der-eu-16354648.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "hessen",
+   "kicker": "Frankfurt",
+   "title": "Erneut Sprengsatz vor Café auf der Berger Straße explodiert",
+   "summary": "In der Nacht zu Donnerstag ist vor einem Açaí-Café auf der Berger Straße im Nordend ein selbst gebauter Sprengsatz explodiert. Verletzt wurde niemand, Scheiben gingen zu Bruch; Tatverdächtige gibt es noch nicht.",
+   "details": [
+    "Dasselbe Café war bereits im September Ziel eines Anschlags. Vor zwei Wochen hatte die Polizei einen weiteren mutmaßlichen Anschlag dort verhindert und einen Sprengsatz in einem Auto entdeckt; zwei junge Niederländer sitzen in Untersuchungshaft.",
+    "Die Ermittler ordnen die Serie dem Phänomen „Violence as a Service“ zu: Hintermänner, mutmaßlich aus dem Drogenmilieu, heuern junge Leute für Taten an. Hessens Innenminister Poseck sprach von einer neuen Dimension der organisierten Kriminalität."
+   ],
+   "why": "Die Anschlagsserie im Rhein-Main-Gebiet hält an, obwohl bereits mehrere Verdächtige gefasst wurden; das Thema steht auch auf der heute endenden Innenministerkonferenz.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://hessenschau.de/hessen-am-morgen/wieder-explosion-vor-acai-cafe-auf-berger-strasse-in-frankfurt--hessen-am-morgen-die-nachrichten-im-ticker-vom-03122026,hessen-am-morgen-donnerstag-1046.html"
+    },
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/panorama/sprengsatz-in-auto-entdeckt-polizei-stoppt-geplanten-anschlag-in-berger-strasse-in-frankfurt-v1,festnahme-violence-frankfurt-100.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s8",
+   "section": "hessen",
+   "kicker": "Landespolitik",
+   "title": "Hessen-SPD lässt Mitglieder über Herausforderer von Rhein abstimmen",
+   "summary": "Erstmals bestimmen die rund 40.000 Mitglieder der hessischen SPD per Online-Urwahl, wer 2028 gegen Ministerpräsident Boris Rhein (CDU) antritt. Zur Wahl stehen voraussichtlich Wirtschaftsminister Kaweh Mansoori und Offenbachs Oberbürgermeister Felix Schwenke.",
+   "details": [
+    "Abgestimmt wird im Mai 2027, das Ergebnis soll am 25. Mai vorliegen. Gültig ist es nur, wenn mindestens ein Fünftel der Mitglieder teilnimmt; gewählt ist, wer mehr als die Hälfte der Stimmen erhält. Vorher sind zwölf Regionalkonferenzen geplant.",
+    "Auslöser war ein Machtkampf: Rund 150 SPD-Kommunalpolitiker hatten einen Kandidaten mit kommunaler Erfahrung und eine Urwahl gefordert. Mansooris Partnerin Josefine Koebe tritt zum Jahresende als Generalsekretärin zurück, um einen Interessenkonflikt zu vermeiden."
+   ],
+   "why": "Der offene Machtkampf beim Juniorpartner der schwarz-roten Landesregierung kann die Koalition bis zum Frühsommer belasten; die Grünen warnen vor Stillstand.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/politik/landtagswahl/spd-basis-entscheidet-in-urwahl-ueber-spitzenkandidaten-fuer-landtagswahl-v2,spd-verfahren-spitzenkandidat-landtagswahl-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s9",
+   "section": "wirtschaft",
+   "kicker": "Börse",
+   "title": "DAX tritt auf der Stelle – US-Futures fallen vor dem Arbeitsmarktbericht",
+   "summary": "Der DAX schloss am Donnerstag kaum verändert bei 25.813 Punkten (+0,04 %), in New York legten S&P 500 und Nasdaq leicht zu. Heute früh fallen die Nasdaq-Futures um rund 1,4 %, nachdem ein Bericht über verfehlte Umsatzziele von OpenAI die KI-Zweifel neu belebte.",
+   "details": [
+    "In Frankfurt war die Deutsche Börse mit −3,5 % Schlusslicht, auch Deutsche Bank (−2,5 %) und Commerzbank verloren; Daimler Truck stieg dank starker Nachfrage in Nordamerika um 3,5 %. Der Cybersicherheits-Spezialist Secunet sprang nach der NSA-Warnung zur Verschlüsselung um 15 %.",
+    "In den USA schloss der S&P 500 bei 7.406 Punkten (+0,1 %), die Nasdaq stieg um 0,3 %, der Dow Jones beendete seine Gewinnserie mit −0,2 %. In Asien drehten die Börsen am Morgen nach Gewinnen ins Minus; laut Wall Street Journal liegt OpenAI hinter seinen internen Umsatzzielen für das vierte Quartal.",
+    "Heute um 14:30 Uhr deutscher Zeit erscheint der US-Arbeitsmarktbericht für November; erwartet werden rund 90.000 neue Stellen bei einer Quote von 4,1 %."
+   ],
+   "why": "Für das Portfolio mit hohem US-Tech-Anteil zählt heute vor allem, ob sich die KI-Zweifel ausweiten; ein starker Jobbericht würde die Zinssorgen zusätzlich verstärken.",
+   "sources": [
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-erholung-stockt-12229834"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://whtc.com/2026/12/03/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s10",
+   "section": "wirtschaft",
+   "kicker": "Konjunktur",
+   "title": "Starke US-Daten, steigende Erzeugerpreise – Zinserhöhungen werden wahrscheinlicher",
+   "summary": "Die Erzeugerpreise im Euroraum lagen im Oktober 13,1 % über dem Vorjahr, so hoch wie seit Anfang 2023 nicht. In den USA fielen die Erstanträge auf Arbeitslosenhilfe auf 181.000, der Dienstleistungsindex ISM stieg auf 55,8 Punkte.",
+   "details": [
+    "Erzeugerpreise messen, was Hersteller für ihre Waren verlangen, und gelten als Vorlauf für die Verbraucherpreise. Treiber sind die durch den Iran-Krieg stark gestiegenen Energiekosten; erwartet worden waren 12,6 %.",
+    "In den USA lagen beide Werte über den Prognosen; die Erstanträge sind nach Reuters-Angaben die niedrigsten seit 1969. An den Terminmärkten gilt eine Zinserhöhung der Fed um 0,25 Punkte am 9. Dezember als praktisch sicher, eine EZB-Anhebung am 17. Dezember als wahrscheinlich."
+   ],
+   "why": "Robuste Konjunktur stützt die Unternehmensgewinne, steigende Zinsen und Renditen um 5 % drücken aber auf die Bewertungen von Aktien, besonders bei Tech-Werten.",
+   "sources": [
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-03-12-2026-17-00-uhr-12229752"
+    },
+    {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/euro-area/producer-price-inflation-mom/news/515488"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s11",
+   "section": "tech",
+   "kicker": "Verschlüsselung",
+   "title": "NSA warnt: KI bedroht Verschlüsselung – Bitcoin auf Zwei-Jahres-Tief",
+   "summary": "Der US-Geheimdienst NSA, das Weiße Haus und die Cybersicherheitsbehörde CISA warnen, Fortschritte von KI-Firmen gefährdeten verbreitete Verschlüsselungsverfahren. Bitcoin fiel um bis zu 15 % auf rund 51.000 bis 52.000 $.",
+   "details": [
+    "Behörden und Betreiber sicherheitsrelevanter Systeme sollen den Umstieg auf neue, sogenannte Post-Quanten-Verschlüsselung „sofort beschleunigen“. Acht Konzerne, darunter Amazon, Apple, Google, Microsoft, OpenAI und Anthropic, unterstützen die Warnung. Eine akute, breite Gefahr sehen die Behörden nach eigenen Angaben nicht.",
+    "Anthropic hatte kurz zuvor über einen theoretischen KI-gestützten Angriff auf Verschlüsselungsmathematik berichtet, nach eigenen Angaben ohne praktische Folgen. Kryptowährungen wie Bitcoin beruhen auf ähnlichen Verfahren; die Börse Coinbase rief intern einen „Code Red“ aus. Auf alten Bitcoin-Konten bewegten sich seit 17 Jahren ruhende Coins – ein Angriff ist nicht belegt."
+   ],
+   "why": "Online-Banking, Messenger und Bezahlsysteme setzen auf solche Verfahren; für Nutzer ändert sich vorerst nichts, Anbieter müssen aber schneller umrüsten. Cybersicherheits-Aktien profitierten.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-two-low-nsa-113831924.html"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption/"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s12",
+   "section": "tech",
+   "kicker": "Nvidia",
+   "title": "Huang räumt im Senat Chip-Schmuggel nach China ein",
+   "summary": "Nvidia-Chef Jensen Huang hat vor dem Bankenausschuss des US-Senats eingeräumt, dass Computer mit Nvidia-Chips über eine komplizierte Lieferkette nach China geschmuggelt werden. Wissentlich habe Nvidia aber nicht gegen Exportregeln verstoßen.",
+   "details": [
+    "Huang bestätigte eine Beziehung zu Alice Huang, früher Managerin der Firma Megaspeed, der US-Behörden Kontakte zum chinesischen Geheimdienst vorwerfen. Er habe keine sensiblen Informationen weitergegeben und sie nicht für eine Spionin gehalten. Er räumte ein, die Beziehung weder dem Aufsichtsgremium noch der Regierung gemeldet zu haben.",
+    "Nvidia prüft, ob Megaspeed Chips nach China weitergeleitet hat, und setzte die Firma auf eine Liefersperrliste; auch das Justizministerium ermittelt. Ausschusschef Tim Scott zeigte sich bereit, Mitglieder von Nvidias Aufsichtsgremium vorzuladen. Huang war im November als Konzernchef zurückgetreten; das Gremium setzte ihn nach weniger als zwei Wochen wieder ein."
+   ],
+   "why": "Nvidia ist eines der schwersten Unternehmen in Welt-ETFs; anhaltende Untersuchungen und mögliche strengere Exportregeln belasten Aktie und KI-Branche.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.pbs.org/newshour/politics/watch-live-nvidias-jensen-huang-expected-to-testify-in-senate-hearing-after-alleged-spy-affair"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+    }
+   ],
+   "ongoing": true
+  }
+ ],
+ "brief": [
+  {
+   "text": "Klima: Nach vorläufigen Daten des EU-Dienstes Copernicus lag die globale Temperatur im November erstmals einen ganzen Monat lang rund 2 Grad über dem vorindustriellen Niveau; verstärkt wird das durch ein starkes El Niño.",
+   "sources": [
+    {
+     "name": "Down To Earth",
+     "url": "https://www.downtoearth.org.in/climate-change/global-temperatures-breach-2c-as-november-2026-on-course-to-become-the-hottest-on-record"
+    }
+   ]
+  },
+  {
+   "text": "Autoindustrie: Das Ifo-Geschäftsklima der deutschen Autobranche fiel im November auf −12,0 Punkte nach −4,1 im Oktober; Lage und Erwartungen verschlechterten sich.",
+   "sources": [
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-03-12-2026-17-00-uhr-12229752"
+    }
+   ]
+  },
+  {
+   "text": "Rechenzentren: Laut einer Greenpeace-Untersuchung weisen acht von neun geplanten Rechenzentren in Hessen mindestens gravierende Mängel auf.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/hessen-am-morgen/feuer-in-parkhaus-in-kassel---rund-100-autos-beschaedigt--hessen-am-morgen-die-nachrichten-im-ticker-vom-04122026,hessen-am-morgen-freitag-1064.html"
+    }
+   ]
+  },
+  {
+   "text": "Wiesbaden: Rund 1.000 Menschen (Polizei) bzw. 2.000 (DGB) protestierten vor der Staatskanzlei gegen geplante Sozialkürzungen, während dort die Arbeits- und Sozialminister von Bund und Ländern tagten.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/hessen-am-morgen/fuldaer-tegut-baeckerei-herzberger-verkauft--hessen-am-morgen-die-nachrichten-im-ticker-vom-03122026,hessen-am-morgen-donnerstag-1046.html"
+    }
+   ]
+  },
+  {
+   "text": "Saudi-Arabien: Die Luftabwehr fing in der zweiten Nacht in Folge einen Marschflugkörper der jemenitischen Huthi-Miliz in Richtung Riad ab.",
+   "sources": [
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neg",
+    "label": "Leicht schwächer",
+    "text": "Nasdaq-Futures rund −1,4 %, Asien drehte nach dem OpenAI-Bericht ins Minus; der US-Arbeitsmarktbericht um 14:30 Uhr kann die Richtung noch ändern.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Die erwartete Fed-Erhöhung am 9. Dezember ist eingepreist; KI-Zweifel, Verschlüsselungssorgen und die US-Inflation am 10. Dezember sorgen für Ausschläge.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "pos",
+   "label": "Erholung, zuletzt gebremst",
+   "text": "Der MSCI World hat sich in den fünf Handelstagen bis Mittwoch um rund 3,4 % vom schwachen November erholt. Am Donnerstag kam die Erholung zum Stillstand: DAX und S&P 500 schlossen nahezu unverändert.",
+   "sources": [
+    {
+     "name": "MarketScreener",
+     "url": "https://sa.marketscreener.com/quote/index/MSCI-WORLD-107361487/"
+    },
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-erholung-stockt-12229834"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Fed (9. Dez.) und EZB (17. Dez.) dürften die Zinsen anheben; zehnjährige US-Renditen um 5,1 % und Zweifel an KI-Investitionen belasten Tech-Werte.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Robuste US-Konjunktur und günstigere Bewertungen stehen gegen Zinssorgen, den Hormus-Konflikt mit hohen Energiepreisen und den US-China-Streit um Chips.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Die US-Wirtschaft zeigt sich robust: Erstanträge auf dem tiefsten Stand seit 1969, Dienstleistungsindex ISM bei 55,8 Punkten.",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://finance.yahoo.com/markets/articles/asian-shares-rise-tech-rally-022321528.html"
+     }
+    ]
+   },
+   {
+    "text": "Der starke Dollar (Dollar-Index auf dem höchsten Stand seit März 2025) erhöht den Euro-Wert der US-Aktien im Portfolio.",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://www.business-standard.com/amp/markets/news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-126120400065_1.html"
+     }
+    ]
+   },
+   {
+    "text": "Cybersicherheits- und Chipwerte wie AMD (+7 %) legten zu und stützten die US-Indizes trotz der Nvidia-Verluste.",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://whtc.com/2026/12/03/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear/"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Die zehnjährige US-Rendite liegt bei rund 5,1 %; die Märkte preisen Zinserhöhungen von insgesamt rund 0,9 Prozentpunkten ein.",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://www.business-standard.com/amp/markets/news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-126120400065_1.html"
+     }
+    ]
+   },
+   {
+    "text": "Neue KI-Zweifel durch den Bericht über verfehlte OpenAI-Umsatzziele, die Nvidia-Anhörung und die NSA-Warnung zur Verschlüsselung.",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://whtc.com/2026/12/03/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear/"
+     }
+    ]
+   },
+   {
+    "text": "Die heftigsten Kämpfe um Hormus seit dem Sommer halten Brent bei rund 92 bis 93 $ je Barrel.",
+    "sources": [
+     {
+      "name": "Times of Israel",
+      "url": "https://www.timesofisrael.com/us-iran-fighting-around-hormuz-said-to-reach-highest-intensity-since-summer/amp/"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "+0,1 %",
+    "tone": "pos",
+    "note": "Do., 7.406 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "+0,04 %",
+    "tone": "pos",
+    "note": "Do., 25.813 Punkte"
+   },
+   {
+    "label": "Nasdaq-Futures",
+    "value": "≈ −1,4 %",
+    "tone": "neg",
+    "note": "Fr. früh, ungefähr"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,50 %",
+    "note": "Sitzung 17.12."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "3,75–4,00 %",
+    "note": "Sitzung 9.12."
+   },
+   {
+    "label": "Ölpreis Brent",
+    "value": "≈ 92,5 $",
+    "note": "je Barrel, Fr. früh"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "US-Arbeitsmarktbericht für November (14:30 Uhr; erwartet rund 90.000 Stellen, Quote 4,1 %)"
+   },
+   {
+    "when": "Heute",
+    "text": "Abschluss der Innenministerkonferenz in Hamburg"
+   },
+   {
+    "when": "So.",
+    "text": "Frist für Eisenkots Regierungsbildung in Israel (Verlängerung um 14 Tage möglich)"
+   },
+   {
+    "when": "9. Dez.",
+    "text": "Zinsentscheid der Fed – Erhöhung um 0,25 Punkte erwartet"
+   },
+   {
+    "when": "10. Dez.",
+    "text": "US-Inflation für November"
+   },
+   {
+    "when": "17. Dez.",
+    "text": "Zinsentscheid der EZB; Treffen der EU-Staats- und Regierungschefs zum Haushalt 2028–2034"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ],
+ "meta": {
+  "generated": "2026-12-04T06:56+01:00"
+ }
+}
