@@ -1,0 +1,543 @@
+{
+ "date": "2026-12-05",
+ "meta": {
+  "note": "MSCI-World-Schlusswert vom Freitag nicht ermittelbar. NZZ, Reuters und Tagesschau waren nicht direkt abrufbar; einige Meldungen stützen sich auf Agenturtexte bei anderen Portalen. Keine Anlageberatung.",
+  "generated": "2026-12-05T07:03+01:00"
+ },
+ "glance": [
+  {
+   "text": "Sachsen-Anhalt: Am Dienstag könnte mit Ulrich Siegmund erstmals ein AfD-Politiker Ministerpräsident werden; der AfD fehlen drei Stimmen, im dritten Wahlgang reicht die einfache Mehrheit.",
+   "story": "s5"
+  },
+  {
+   "text": "KI-Zweifel nach Berichten über verfehlte OpenAI-Umsatzziele und Probleme bei Nvidia: Nasdaq −2,4 %, S&P 500 −1,5 %; der DAX stieg dagegen um 0,4 %.",
+   "story": "s9"
+  },
+  {
+   "text": "Die USA haben im November überraschend 6.000 Stellen verloren; an der erwarteten Zinserhöhung der Fed am Mittwoch ändert das nach Einschätzung von Analysten wenig.",
+   "story": "s10"
+  },
+  {
+   "text": "Israel: Wahlsieger Eisenkot lehnt Netanjahus Angebot einer Einheitsregierung ab – seine Frist zur Regierungsbildung endet am Sonntag.",
+   "story": "s1"
+  },
+  {
+   "text": "Ein US-Kampfjet ist nahe der Straße von Hormus abgestürzt, der Pilot wurde gerettet; Iran droht, die Ölexporte aus dem Golf bis zum Ende der US-Blockade zu stoppen.",
+   "story": "s2"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Israel",
+   "title": "Eisenkot lehnt Netanjahus Angebot einer Einheitsregierung ab",
+   "summary": "Wahlsieger Gadi Eisenkot hat ein Last-Minute-Angebot von Benjamin Netanjahu für eine Einheitsregierung mit wechselndem Regierungschef abgelehnt. Seine Frist zur Regierungsbildung läuft am Sonntag ab; eine Verlängerung um bis zu 14 Tage ist möglich.",
+   "details": [
+    "Netanjahu bot am Freitag an, dass Eisenkot im Rahmen einer Rotation zuerst Ministerpräsident wird. Zudem wollte er die umstrittene Justizreform einfrieren und eine von Richtern geleitete Untersuchungskommission zum 7. Oktober 2023 zulassen. Eisenkots Partei Yashar nannte das Vorgehen „hektisch und rücksichtslos“; ein ähnliches Angebot hatte Eisenkot schon Anfang der Woche zurückgewiesen.",
+    "Eisenkot will nächste Woche die „breitestmögliche Regierung“ bilden. Gelingt das nicht, will er eine nationale Notstandsregierung zur Abstimmung in die Knesset bringen, notfalls folgen Neuwahlen. Knackpunkt bleibt die ultraorthodoxe Partei Vereinigtes Thora-Judentum: Diskutiert wird, Tora-Studenten weiter vom Wehrdienst freizustellen und Verweigerer nicht mehr zu verfolgen. Auch eine Minderheitsregierung mit Unterstützung arabischer Parteien gilt als Option."
+   ],
+   "why": "Gelingt die Regierungsbildung, endet Netanjahus Amtszeit; scheitert sie, drohen Israel mitten im Konflikt mit Iran weitere Wochen politischer Ungewissheit oder eine Neuwahl.",
+   "sources": [
+    {
+     "name": "AFP",
+     "url": "https://www.yahoo.com/news/politics/articles/eisenkot-promises-israel-government-next-151739116.html"
+    },
+    {
+     "name": "Jewish Chronicle",
+     "url": "https://www.thejc.com/news/israel/elections-2026/eisenkot-rejects-netanyahu-unity-offer-as-coalition-talks-reach-impasse-anvpi46a"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Iran-Krieg",
+   "title": "US-Kampfjet stürzt bei Hormus ab – Iran droht mit Stopp der Golf-Ölexporte",
+   "summary": "Ein F-16-Kampfjet der USA ist am Freitag nahe der Straße von Hormus abgestürzt; der Pilot wurde von einem unbemannten Boot aus dem Wasser geholt. Ob Iran den Jet abgeschossen hat oder ein technischer Defekt vorlag, wird untersucht.",
+   "details": [
+    "Präsident Trump sagte, der Pilot sei „in guter Verfassung“, er wisse aber nicht, ob die Maschine getroffen wurde. US-Kampfflugzeuge sichern die Seeblockade iranischer Häfen und begleiten Handelsschiffe durch die Meerenge. Im April war bereits ein F-15E über Iran abgeschossen worden; damals folgten US-Vergeltungsangriffe.",
+    "Die iranischen Revolutionsgarden meldeten in der Nacht zu Samstag zudem die Explosion eines Öltankers östlich der Meerenge, der Ladung auf ein anderes Schiff umladen wollte; unabhängig bestätigt ist das nicht. Iran kündigte an, die Ölexporte aus der Region blieben „vollständig ausgesetzt“, bis die USA ihre Blockade aufheben."
+   ],
+   "why": "Jeder Zwischenfall erhöht das Risiko einer direkten Eskalation zwischen den USA und Iran. Die Energiepreise und damit die Inflation in Europa hängen stark von der Lage in der Meerenge ab.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"
+    },
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-carrying-out-ship-ship-transfer-crude-explodes-hormuz-irgc-says"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Vierter Angriffstag in Folge: Raketen treffen Kiew, zwei Tote",
+   "summary": "Russland hat Kiew am Freitagabend den vierten Tag in Folge angegriffen, diesmal mit ballistischen Raketen und Drohnen. Mindestens zwei Menschen starben, zwölf wurden verletzt, darunter drei Jugendliche.",
+   "details": [
+    "Am schwersten getroffen wurde der Bezirk Dniprowskyj am linken Dnipro-Ufer; beschädigt wurden Wohnhäuser und die Zentrale des öffentlichen Rundfunks Suspilne. Nach Angaben von Regierungschef Serhij Korezkyj töteten russische Angriffe in Kiew binnen zwei Tagen 14 Menschen, darunter zwei Kinder; rund 100 wurden verletzt.",
+    "Die UN-Beobachtermission nannte die Tagesangriffe vom 1. bis 3. Dezember einige der heftigsten auf Kiew seit 2022. Energieanlagen wurden in diesen drei Tagen laut Energieminister Schmyhal mehr als 40-mal getroffen – mit Folgen für Strom und Heizung im Winter."
+   ],
+   "why": "Die Angriffsserie erhöht den Druck auf die Unterstützer der Ukraine, mehr Flugabwehr zu liefern; Deutschland hat beschleunigte Lieferungen von IRIS-T-Raketen bereits zugesagt.",
+   "sources": [
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/92114"
+    },
+    {
+     "name": "UNN",
+     "url": "https://unn.ua/en/news/attack-on-kyiv-at-least-two-killed-and-12-injured"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s4",
+   "section": "welt",
+   "kicker": "Russland",
+   "title": "Gefälschtes Telefonat: Moskau wirft London und Paris Pläne gegen Kaliningrad vor",
+   "summary": "Russland hat die Botschafter Großbritanniens und Frankreichs einbestellt – wegen eines angeblichen Telefonats von Präsident Macron und Premier Burnham, in dem es um Kaliningrad gegangen sein soll. Beide Regierungen nennen das Protokoll eine plumpe Fälschung.",
+   "details": [
+    "Das Dokument tauchte zuerst auf Japanisch in einem Telegram-Kanal und dann bei einem neuen, kaum bekannten Konto auf der Plattform Medium auf; russische Staatsmedien verbreiteten es rasch. Darin sollen beide vereinbaren, dass die Ukraine bis 2029 weiterkämpfen müsse, und über einen Verlust Kaliningrads und der Krim für Russland sprechen. Belege für die Echtheit legte Moskau nicht vor.",
+    "Russlands Außenministerium sprach von „kriegerischen Absichten“ und behielt sich Vergeltung vor; Frankreich bestellte seinerseits den russischen Geschäftsträger ein. Kaliningrad ist eine russische Exklave zwischen den Nato-Staaten Polen und Litauen. Außenminister Lawrow schloss Verhandlungen mit Macron und Burnham aus."
+   ],
+   "why": "Westliche Analysten wie das Institute for the Study of War sehen darin eine Desinformationskampagne, die Europa aus den von den USA vermittelten Ukraine-Gesprächen drängen und die „Koalition der Willigen“ schwächen soll.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/russia-macron-burnham-fake-call-transcript/"
+    },
+    {
+     "name": "Irish Times",
+     "url": "https://www.irishtimes.com/world/europe/2026/12/04/russia-pushes-widely-dismissed-transcript-of-french-british-plot-to-help-seize-kaliningrad/"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Sachsen-Anhalt",
+   "title": "AfD-Politiker Siegmund könnte am Dienstag Ministerpräsident werden",
+   "summary": "Am Dienstag wählt der Landtag in Magdeburg einen neuen Ministerpräsidenten. AfD-Fraktionschef Ulrich Siegmund könnte der erste Regierungschef seiner Partei in einem Bundesland werden; der AfD fehlen für die absolute Mehrheit drei Stimmen.",
+   "details": [
+    "Bei der Landtagswahl im September wurde die AfD mit 39 von 83 Sitzen stärkste Kraft, die CDU fiel auf 17,2 % und 15 Sitze. In den ersten beiden Wahlgängen braucht ein Kandidat 42 Stimmen, im dritten reicht die einfache Mehrheit. Das BSW (5 Sitze) will sich enthalten; CDU, SPD, Grüne und Linke kommen zusammen nur auf 39 Sitze.",
+    "SPD und Grüne schicken Sozialministerin Petra Grimm-Benne als Gegenkandidatin ins Rennen; die CDU unterstützt sie bisher nicht und stellt keinen eigenen Kandidaten. Bei der Wahl des Landtagspräsidenten im Oktober hatte der AfD-Kandidat mehr Stimmen erhalten, als AfD und BSW zusammen haben – seitdem wird über Abweichler aus der CDU spekuliert.",
+    "Die Landes-CDU wählt heute in Zerbst einen neuen Vorsitz, zur Wahl stehen Sepp Müller und Artjom Pusch. Der Verfassungsschutz Sachsen-Anhalt stuft die AfD im Land als rechtsextrem ein."
+   ],
+   "why": "Eine Wahl Siegmunds wäre bundesweit ein Novum: Die AfD würde erstmals eine Landesregierung führen und im Bundesrat mitstimmen. Für die CDU stellt sich die Frage nach Stimmen aus den eigenen Reihen.",
+   "sources": [
+    {
+     "name": "dpa (web.de)",
+     "url": "https://web.de/magazine/politik/inland/cdu-sachsen-anhalt-taumelt-43015318"
+    },
+    {
+     "name": "Volksstimme",
+     "url": "https://www.volksstimme.de/sachsen-anhalt/ministerpraesident-wahl-siegmund-grimm-benne-von-angern-kritik-4368291"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s6",
+   "section": "deutschland",
+   "kicker": "Pflege",
+   "title": "Koalition entschärft Pflegereform – Pflegegrad 1 bleibt bis Mitte 2028",
+   "summary": "Union und SPD nehmen nach Protesten Teile der geplanten Kürzungen in der Pflegeversicherung zurück. Pflegegrad 1 bleibt mit 131 € Entlastungsbetrag bis Ende Juni 2028 erhalten, die Verhinderungspflege wird nicht gestrichen.",
+   "details": [
+    "Menschen mit Pflegegrad 1 – meist nur leicht eingeschränkt – behalten bis einschließlich 30. Juni 2028 den monatlichen Entlastungsbetrag von 131 € und 42 € für Pflegehilfsmittel; danach ist ein Rechtsanspruch auf Pflegebegleitung geplant.",
+    "Die Verhinderungspflege, mit der pflegende Angehörige für eine Auszeit eine bezahlte Vertretung bekommen, bleibt, wird aber begrenzt und anteilig über ein neues Überbrückungsbudget finanziert. Im Gegenzug steigt das Pflegegeld in den Pflegegraden 3 bis 5 um jeweils 9 € weniger als geplant. Grundlage ist ein Papier der Koalitionsfraktionen; Sozialverbände hatten die Sparpläne scharf kritisiert."
+   ],
+   "why": "Für Pflegebedürftige und Angehörige fallen die Einschnitte vorerst kleiner aus; dafür fehlt der Pflegeversicherung ein Teil der geplanten Einsparungen.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/deutschland/pflegereform-aenderungen-koalition-spd-linnemann-100.html"
+    },
+    {
+     "name": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "deutschland",
+   "kicker": "Innere Sicherheit",
+   "title": "Innenminister einigen sich auf Drohnenabwehr – keine neuen Bunker",
+   "summary": "Zum Abschluss ihrer Konferenz in Hamburg haben sich Bund und Länder auf eine gemeinsame Strategie zur Drohnenabwehr verständigt. Statt neuer Bunker sollen U-Bahnhöfe und Tiefgaragen als Schutzräume hergerichtet werden.",
+   "details": [
+    "Geplant sind gemeinsame Technikbeschaffung und mehr Geld für die Drohnenabwehr der Polizei. Betreiber kritischer Infrastruktur sollen Drohnen künftig erkennen und unter Bedingungen auch abwehren dürfen. Für Schutzräume legt der Bund Standards fest, die Länder erfassen geeignete Anlagen; wer die Ausstattung bezahlt, ist offen.",
+    "Gegen Banden, die Jugendliche für Gewalttaten anheuern („Violence as a Service“), wollen die Länder abgestimmt vorgehen. Berlins Vorstoß, den Ländern eigene Böllerverbote zu ermöglichen, fand keine Mehrheit; auch zum Umgang mit der AfD gab es keinen Beschluss."
+   ],
+   "why": "Was die Beschlüsse für Bürger bedeuten, hängt von Finanzierung und Umsetzung ab; offen ist etwa, wie man im Ernstfall den nächsten Schutzraum findet – im Gespräch ist die Warn-App Nina.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/imk-in-hamburg-innenminister-einigen-sich-zu-drohnenabwehr-und-schutzraeumen/100275134.html"
+    },
+    {
+     "name": "Abendzeitung",
+     "url": "https://www.abendzeitung-muenchen.de/politik/innenminister-einigen-sich-zu-drohnenabwehr-und-schutzraeumen-art-1177614"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s8",
+   "section": "hessen",
+   "kicker": "Messe",
+   "title": "Messe-Frankfurt-Chef Marzin geht vorzeitig – Nachfolge offen",
+   "summary": "Wolfgang Marzin, seit 17 Jahren Vorsitzender der Geschäftsführung der Messe Frankfurt, verlässt das Unternehmen auf eigenen Wunsch zum Jahresende – drei Jahre vor Vertragsende. Ein Nachfolger steht noch nicht fest.",
+   "details": [
+    "Sein Amt ruht bereits seit dem 30. November. Laut Börsen-Zeitung gab es Differenzen mit den Gesellschaftern, unter anderem wegen des Rückzugs wichtiger Verbände von der Fahrradmesse Eurobike und der wegen Sicherheitsmängeln gesperrten Halle 6 während der Buchmesse.",
+    "Unter Marzin wuchs der Umsatz von 450 auf 780 Mio. € (2025), die Zahl der Beschäftigten von rund 1.600 auf etwa 2.600; mehr als die Hälfte der Erlöse stammt aus Messen im Ausland. Auch Geschäftsführer Detlef Braun geht zum Jahresende in den Ruhestand, für ihn kommt im Januar Heiko Stutzinger von der Hamburg Messe."
+   ],
+   "why": "Die Messe ist ein wichtiger Wirtschaftsfaktor für Frankfurt und bringt Hotels, Gastronomie und Flughafen Gäste; der Führungswechsel fällt in eine Phase mit Problemen bei einzelnen Großveranstaltungen.",
+   "sources": [
+    {
+     "name": "Börsen-Zeitung",
+     "url": "https://www.boersen-zeitung.de/personen/wolfgang-marzin-verlaesst-die-messe-frankfurt"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s9",
+   "section": "wirtschaft",
+   "kicker": "Börse",
+   "title": "KI-Zweifel drücken Nasdaq um 2,4 % – DAX schließt Woche mit fast 2 % Plus",
+   "summary": "Berichte über verfehlte Umsatzziele von OpenAI und Probleme bei Nvidia ließen US-Techwerte am Freitag fallen: Nasdaq −2,4 %, S&P 500 −1,5 %. Der weniger KI-lastige DAX stieg dagegen um 0,4 % auf 25.917 Punkte.",
+   "details": [
+    "Laut Wall Street Journal beendete OpenAI das Jahr mit rund 50 Mrd. $ Umsatz, etwa 20 % unter den internen Zielen – vor einem geplanten Börsengang. Oracle, das mit OpenAI einen Vertrag über 300 Mrd. $ hat, fiel um 9,5 % und erstmals seit 2023 unter 100 $. Nvidia verlor 7,8 %, weil der Konzern seinen Quartalsbericht an die Börsenaufsicht verschiebt.",
+    "Bitcoin fiel erstmals seit zwei Jahren unter 50.000 $. In Frankfurt war Rheinmetall nach einem Bundeswehr-Auftrag mit +4,6 % Spitzenreiter. Auf Wochensicht legte der DAX fast 2 % zu; der S&P 500 schloss mit 7.297 Punkten auf dem Niveau der Vorwoche."
+   ],
+   "why": "Die Welt-ETFs sind zu rund 70 % in US-Aktien mit hohem Tech-Anteil investiert und dürften am Freitag daher spürbar nachgegeben haben; der DAX-Anstieg gleicht das nur zum kleinen Teil aus.",
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    },
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.finanzen.at/nachrichten/aktien/wdh-roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-weniger-zinsangst-1036825637"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s10",
+   "section": "wirtschaft",
+   "kicker": "USA",
+   "title": "US-Arbeitsmarkt verliert überraschend 6.000 Stellen – Fed-Erhöhung bleibt erwartet",
+   "summary": "Die US-Wirtschaft hat im November 6.000 Stellen abgebaut, erwartet worden war ein Plus von 90.000. Die Arbeitslosenquote sank dennoch auf 4,0 %, weil weniger Menschen Arbeit suchten.",
+   "details": [
+    "Auch die Vormonate wurden um zusammen 57.000 Stellen nach unten korrigiert; der September-Zuwachs schrumpfte von 60.000 auf 3.000. Die Erwerbsbeteiligung ging leicht zurück, deshalb fiel die Quote trotz Stellenabbau.",
+    "An der Zinserwartung ändert das wenig: Für die Fed-Sitzung am 8. und 9. Dezember gilt eine Erhöhung um 0,25 Punkte weiter als sehr wahrscheinlich, ein größerer Schritt um 0,5 Punkte dagegen kaum noch. Weitere Erhöhungen im Jahr 2027 halten Anleger nun für weniger wahrscheinlich; die Rendite zehnjähriger US-Anleihen sank auf rund 5,0 %."
+   ],
+   "why": "Weniger Zinsangst stützt Aktien und schwächt tendenziell den Dollar; für in Euro bewertete Welt-ETFs wirkt ein schwächerer Dollar allerdings leicht belastend.",
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/economy/policy/article/sour-november-jobs-report-isnt-likely-to-stop-the-fed-from-hiking-rates-next-week-135742284.html"
+    },
+    {
+     "name": "Kitco",
+     "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s11",
+   "section": "tech",
+   "kicker": "Nvidia",
+   "title": "Nvidia verschiebt Quartalsbericht und räumt Schwächen in den Kontrollen ein",
+   "summary": "Nvidia hat die Frist für seinen Quartalsbericht an die US-Börsenaufsicht SEC verpasst und „wesentliche Schwächen“ in seinen internen Kontrollen gemeldet. Die Konzernführung habe nicht den richtigen ethischen Ton gesetzt, heißt es darin.",
+   "details": [
+    "Hintergrund ist die interne Untersuchung zu Konzernchef Jensen Huang und seiner Beziehung zu einer früheren Managerin der Firma Megaspeed, der US-Behörden Verbindungen zum chinesischen Geheimdienst vorwerfen. Geprüft werden auch eine nicht gemeldete Beziehung des früheren Vertriebschefs Ajay Puri sowie mögliche Verstöße gegen Exportregeln.",
+    "Frühere Abschlüsse sind laut Nvidia nicht fehlerhaft; Anleger sollen sich aber nicht mehr auf die bisherige Bewertung der Kontrollen durch den Prüfer PwC verlassen. Den Bericht will Nvidia bis Mittwoch, 9. Dezember, nachreichen. Die Aktie fiel am Freitag um 7,8 %."
+   ],
+   "why": "Nvidia gehört zu den größten Einzelwerten in MSCI World und FTSE All-World; Unsicherheit über Führung und Kontrollen wirkt sich daher direkt auf die Welt-ETFs aus.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    },
+    {
+     "name": "Reuters (MarketScreener)",
+     "url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s12",
+   "section": "tech",
+   "kicker": "Cybersicherheit",
+   "title": "Hacker sollen mit KI-Werkzeug in Netze von CIA und FBI eingedrungen sein",
+   "summary": "Mutmaßlich chinesische Hacker haben laut New York Times mit einem KI-gestützten Werkzeug namens Artex Computersysteme mehrerer US-Behörden geknackt, darunter Netze von CIA und FBI. Die Angaben stammen von US-Beamten.",
+   "details": [
+    "Das Werkzeug automatisiert Angriffe, sodass Hacker mehrere Organisationen schnell nacheinander angreifen können. Welche Daten abflossen, ist nicht bekannt. China weist Spionagevorwürfe grundsätzlich zurück; die Botschaft in Washington äußerte sich zunächst nicht.",
+    "Der Bericht folgt auf die Warnung des Geheimdienstes NSA in dieser Woche, Fortschritte von KI-Firmen gefährdeten gängige Verschlüsselung. Der führende Demokrat im Heimatschutzausschuss, Bennie Thompson, forderte, die durch Stellenabbau geschwächte Cyberbehörde CISA wieder zu stärken."
+   ],
+   "why": "Bestätigt sich der Bericht, wäre es einer der bisher deutlichsten Fälle, in denen KI staatliche Spionage beschleunigt; Behörden und Firmen auch in Europa müssen mit stärker automatisierten Angriffen rechnen.",
+   "sources": [
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/china-linked-hackers-reportedly-use-ai-to-breach-us-agencies-including-cia-and-fbi/"
+    },
+    {
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261205/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Russland: Bei einem Brand im wichtigsten Atomwaffen-Forschungszentrum des Landes in Sarow starben fünf Mitarbeiter; die Ursache ist unklar, die Behörden melden normale Strahlenwerte.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/"
+    }
+   ]
+  },
+  {
+   "text": "Konjunktur: Die OECD hebt ihre Prognose für das Weltwachstum 2026 auf 3,2 % an, getragen von KI-Investitionen; für Deutschland erwartet sie 2026 und 2027 jeweils nur 1 % Wachstum.",
+   "sources": [
+    {
+     "name": "Reuters (Yahoo)",
+     "url": "https://ca.finance.yahoo.com/news/oecd-raises-2026-global-gdp-115354254.html"
+    }
+   ]
+  },
+  {
+   "text": "Hessen: Laut einer neuen Arbeitsmarktprognose fehlen im Land bis 2030 rund 80.000 ausgebildete Fachkräfte.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/wirtschaft/arbeitsmarktprognose-80000-fehlende-fachkraefte-bis-2030-in-hessen-v1,arbeitsmarktprognose-100.html"
+    }
+   ]
+  },
+  {
+   "text": "Gold: Nach dem schwachen US-Arbeitsmarktbericht stieg der Goldpreis am Freitag um 1,6 % auf rund 3.790 $ je Unze.",
+   "sources": [
+    {
+     "name": "Kitco",
+     "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neu",
+    "label": "Kein Handel",
+    "text": "Samstag: Die Börsen sind geschlossen. Ausgangslage für Montag: US-Techwerte nach KI-Zweifeln schwach, der DAX mit einem Wochenplus von fast 2 %.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Fed-Entscheid am Mittwochabend (Erhöhung erwartet), Nvidias nachgereichter Quartalsbericht und die US-Inflation am 10. Dezember dürften für Ausschläge sorgen.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "neu",
+   "label": "Erholung gestoppt",
+   "text": "Nach der starken Vorwoche trat der S&P 500 auf der Stelle: Mit 7.297 Punkten schloss er nach −1,5 % am Freitag auf Vorwochenniveau. Der DAX gewann in der Woche fast 2 % auf 25.917 Punkte, weil er weniger von KI-Werten abhängt.",
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    },
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.finanzen.at/nachrichten/aktien/wdh-roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-weniger-zinsangst-1036825637"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Fed (9. Dez.) und EZB (17. Dez.) dürften die Zinsen anheben; US-Renditen um 5 % und wachsende Zweifel an der Rentabilität von KI-Investitionen belasten Tech-Werte.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Die OECD erwartet 3,2 % Weltwachstum, getragen von KI-Investitionen; dagegen stehen hohe Energiepreise durch den Hormus-Konflikt, steigende Zinsen und Risiken im KI-Sektor.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Der schwache US-Arbeitsmarkt dämpft die Sorge vor mehreren weiteren Fed-Erhöhungen; die US-Renditen gaben nach.",
+    "sources": [
+     {
+      "name": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+     }
+    ]
+   },
+   {
+    "text": "Die OECD hebt ihre Prognose für das Weltwachstum auf 3,2 % für 2026 und 3,3 % für 2027 an.",
+    "sources": [
+     {
+      "name": "Reuters (Yahoo)",
+      "url": "https://ca.finance.yahoo.com/news/oecd-raises-2026-global-gdp-115354254.html"
+     }
+    ]
+   },
+   {
+    "text": "Europäische Aktien wie der DAX hängen weniger an KI-Werten und legten in der Woche fast 2 % zu.",
+    "sources": [
+     {
+      "name": "dpa-AFX",
+      "url": "https://www.finanzen.at/nachrichten/aktien/wdh-roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-weniger-zinsangst-1036825637"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Zweifel am Geschäft von OpenAI und die Kontrollprobleme bei Nvidia belasten die großen US-Techwerte, die im Portfolio stark gewichtet sind.",
+    "sources": [
+     {
+      "name": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-oracle-falls-after-report-openai-revenue-stalled-near-usd50-billion/"
+     }
+    ]
+   },
+   {
+    "text": "Fed und EZB dürften im Dezember die Zinsen anheben; die Rendite zehnjähriger US-Anleihen liegt bei rund 5 %.",
+    "sources": [
+     {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/article/sour-november-jobs-report-isnt-likely-to-stop-the-fed-from-hiking-rates-next-week-135742284.html"
+     }
+    ]
+   },
+   {
+    "text": "Der Konflikt um die Straße von Hormus hält Energiepreise und Inflation hoch und birgt Eskalationsrisiken.",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "−1,5 %",
+    "tone": "neg",
+    "note": "Fr., 7.297 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "+0,4 %",
+    "tone": "pos",
+    "note": "Fr., 25.917 Punkte"
+   },
+   {
+    "label": "Nasdaq",
+    "value": "−2,4 %",
+    "tone": "neg",
+    "note": "Fr., 24.187 Punkte"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,50 %",
+    "note": "Sitzung 17.12."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "3,75–4,00 %",
+    "note": "Sitzung 9.12."
+   },
+   {
+    "label": "Ölpreis Brent",
+    "value": "≈ 91,6 $",
+    "note": "je Barrel, Fr."
+   }
+  ],
+  "calendar": [
+   {
+    "when": "So.",
+    "text": "Frist für Eisenkots Regierungsbildung in Israel (Verlängerung um bis zu 14 Tage möglich)"
+   },
+   {
+    "when": "Di.",
+    "text": "Wahl des Ministerpräsidenten in Sachsen-Anhalt"
+   },
+   {
+    "when": "9. Dez.",
+    "text": "Zinsentscheid der Fed – Erhöhung um 0,25 Punkte erwartet; Frist für Nvidias Quartalsbericht"
+   },
+   {
+    "when": "10. Dez.",
+    "text": "US-Inflation für November"
+   },
+   {
+    "when": "14. Dez.",
+    "text": "Quartalszahlen von Oracle"
+   },
+   {
+    "when": "17. Dez.",
+    "text": "Zinsentscheid der EZB; EU-Gipfel zum Haushalt 2028–2034"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
