@@ -1,0 +1,476 @@
+{
+ "date": "2026-12-06",
+ "meta": {
+  "note": "Sonntagsausgabe: Börsen geschlossen, Marktwerte vom Freitag. MSCI-World-Schlusswert nicht ermittelbar. Einige Meldungen stützen sich auf Agenturtexte bei anderen Portalen. Keine Anlageberatung.",
+  "generated": "2026-12-06T07:01+01:00"
+ },
+ "glance": [
+  {
+   "text": "Israel: Eisenkots Frist zur Regierungsbildung läuft heute Abend ab; ohne die Ultraorthodoxen will er eine Minderheitsregierung mit 47 von 120 Sitzen ausrufen.",
+   "story": "s1"
+  },
+  {
+   "text": "Iran meldet Explosionen auf fünf Öltankern östlich der Straße von Hormus; die USA prüfen, ob ihr abgestürzter F-16-Jet von eigenem Feuer getroffen wurde.",
+   "story": "s2"
+  },
+  {
+   "text": "Russland greift mit ballistischen Raketen den Kaniw-Staudamm am Dnipro an; die Ukraine hat dagegen kaum Abwehrraketen und wartet auf 48 bezahlte Patriots.",
+   "story": "s3"
+  },
+  {
+   "text": "Sachsen-Anhalt: Zwei Tage vor der möglichen Wahl des AfD-Politikers Siegmund wird in der Union über einen Bruch der Koalition im Bund spekuliert.",
+   "story": "s5"
+  },
+  {
+   "text": "Mercedes-Benz sichert alle deutschen Werke: Beschäftigte arbeiten 2,5 Stunden pro Woche mehr ohne Lohnausgleich, der Konzern investiert über 7 Mrd. €.",
+   "story": "s8"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Israel",
+   "title": "Eisenkots Frist läuft heute ab – Minderheitsregierung als Plan B",
+   "summary": "Wahlsieger Gadi Eisenkot muss Präsident Herzog bis heute Mitternacht (Ortszeit) eine Regierung melden. Gelingt keine Einigung mit der ultraorthodoxen Partei Vereinigtes Thora-Judentum, will er eine Minderheitsregierung mit 47 von 120 Sitzen bilden.",
+   "details": [
+    "Neu seit gestern: Die beiden geistlichen Führer des Thora-Judentums, die Rabbiner Dov Lando und Moshe Hillel Hirsch, berieten am Samstagabend über Eisenkots jüngstes Angebot – eine Entscheidung wurde nicht bekannt. Streitpunkt bleibt die Wehrpflicht: Diskutiert wird ein Gesetz, das Religionsschüler weiter freistellt und für andere Ultraorthodoxe einen Weg zum Wehrdienst vorsieht. Vor dem Haus von Rabbiner Hirsch demonstrierten Gegner Eisenkots.",
+    "Mit dem Thora-Judentum käme Eisenkots Lager auf 54 Sitze, ohne die Partei auf 47. In beiden Fällen braucht er die arabisch geprägten Parteien, die zustimmen oder sich enthalten müssten. Eisenkots Partei Yashar hat nach dem Übertritt von sechs Abgeordneten aus Naftali Bennetts Lager 27 Sitze, so viele wie Netanjahus Likud. Eine Verlängerung um 14 Tage will Eisenkot nach Medienberichten nicht beantragen.",
+    "Meldet er eine Regierung, muss die Knesset binnen einer Woche über das Vertrauen abstimmen; dafür reicht die einfache Mehrheit. Scheitert er, hat er Neuwahlen ins Spiel gebracht."
+   ],
+   "why": "Mit einer Vertrauensabstimmung in den nächsten Tagen könnte Netanjahus Amtszeit enden; eine Minderheitsregierung gilt mitten im Konflikt mit Iran allerdings als wenig stabil.",
+   "sources": [
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/eisenkot-reportedly-holding-intense-coalition-talks-as-mandate-to-form-govt-nears-expiry/"
+    },
+    {
+     "name": "AFP",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/06/israel-s-ultra-orthodox-leaders-meet-on-eisenkot-coalition-proposal"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Iran",
+   "title": "Iran meldet Explosionen auf fünf Tankern – USA prüfen Eigenbeschuss bei F-16",
+   "summary": "Die iranischen Revolutionsgarden melden, fünf Öltanker seien östlich der Straße von Hormus explodiert und in Brand geraten. Unabhängig bestätigt ist das nicht. Den Absturz des US-Kampfjets F-16 vom Freitag untersucht das US-Militär als möglichen Abschuss durch eigene Kräfte.",
+   "details": [
+    "Laut Revolutionsgarden geschahen die Explosionen beim Umladen von Rohöl zwischen Schiffen auf „nicht genehmigten Routen“. Die Ursache ist offen; Iran hat ähnliche Vorfälle früher Seeminen oder Geschossen zugeschrieben. Die Garden geben zudem an, ein unbemanntes US-Boot beschlagnahmt zu haben. Vor dem Hafen Fudschaira in den Emiraten wurde ein weiterer Tanker von einem Geschoss getroffen. Öl fließt durch die Meerenge derzeit nur in von den USA begleiteten Tankern und deutlich weniger als vor dem Krieg.",
+    "Beim F-16-Absturz nahe der Küste Omans hatte das Pentagon zunächst eine iranische Flugabwehrrakete vermutet. Nun prüfen US-Stellen nach CBS-Angaben, ob ein anderes US-Flugzeug den Jet traf – das behauptet auch Iran. Der Pilot wurde gerettet.",
+    "Diplomatisch bewegt sich wenig: Irans Außenminister Araghtschi sagte beim Doha-Forum, die Lage könne „jederzeit außer Kontrolle geraten“; der nächste Schritt liege bei Washington. CIA-Direktor Ratcliffe erwartet, dass Iran durch die US-Seeblockade bis Jahresende alle Öl-Exporteinnahmen verliert."
+   ],
+   "why": "Jeder Zwischenfall an der Meerenge wirkt auf Öl- und Gaspreise und damit auf Inflation und Zinsen in Europa; konkrete Verhandlungen zeichnen sich derzeit nicht ab.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.wrtv.com/news/politics/iran-claims-5-oil-tankers-have-exploded-and-other-mideast-news/"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Russland greift Kaniw-Staudamm an – Ukraine fehlen Patriot-Raketen",
+   "summary": "Bei einem weiteren russischen Großangriff mit Drohnen, Marschflugkörpern und ballistischen Raketen am Samstag war der Staudamm des Wasserkraftwerks Kaniw am Dnipro eines der Hauptziele. Präsident Selenskyj meldete vier Tote; örtliche Behörden zählten mehr.",
+   "details": [
+    "Russland setzte nach ukrainischen Angaben 25 Marschflugkörper und rund 120 Drohnen ein; alle Marschflugkörper und die meisten Drohnen wurden abgefangen. Ballistische Raketen trafen dagegen Kiew und Kaniw, rund 100 km südlich der Hauptstadt. Der Damm, in Kaniw die einzige Straßenverbindung über den Dnipro, ist für den Verkehr gesperrt. Schon am Dienstag war die Brücke im nahen Tscherkassy beschädigt worden.",
+    "Die Übergänge über den Dnipro sind wichtig für den Nachschub an die Ostfront. Gegen ballistische Raketen helfen vor allem Patriot-Abwehrraketen. Selenskyj zufolge hat US-Verteidigungsminister Hegseth die Lieferung von 48 Patriot-Raketen, die europäische Partner über das Nato-Programm PURL bereits bezahlt haben, noch nicht freigegeben."
+   ],
+   "why": "Gezielte Angriffe auf Dämme und Brücken zielen auf Versorgung und Logistik; ohne zusätzliche Abwehrraketen bleibt die Ukraine gegen ballistische Raketen weitgehend ungeschützt.",
+   "sources": [
+    {
+     "name": "AFP",
+     "url": "https://www.arabnews.pk/world/four-killed-by-russian-attacks-on-ukraine-key-dam-targeted-3009102"
+    },
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/92144"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s4",
+   "section": "welt",
+   "kicker": "Libanon",
+   "title": "Hisbollah-Proteste gegen Regierung eskalieren – über 80 Sicherheitskräfte verletzt",
+   "summary": "Im Libanon protestieren Anhänger der Hisbollah seit Dienstag gegen die Regierung, die einen Sprengstoff-Fall der Miliz an ein Staatsschutzgericht verwiesen hat. Laut Premier Salam wurden über 80 Soldaten und Polizisten verletzt; Hisbollah-Chef Kassem kündigt Proteste „auf unbestimmte Zeit“ an.",
+   "details": [
+    "Auslöser ist ein im Oktober beschlagnahmter Lastwagen mit Sprengstoff, der aus dem Osten des Landes Richtung Beirut unterwegs war; angeklagt sind 13 Personen. Die Regierung übergab den Fall dem Justizrat, der für Straftaten gegen die Staatssicherheit zuständig ist. Am Samstag, dem fünften Protesttag, blockierten Demonstranten Straßen in Beirut, darunter eine Zufahrt zum Flughafen; bei einem Angriff mit Handgranaten wurden 29 Polizisten verletzt. Bereits am Dienstag kam bei Ausschreitungen ein Soldat ums Leben.",
+    "Die Hisbollah ist aus zwei Kriegen mit Israel seit 2023 geschwächt hervorgegangen; die Regierung hat einen Plan zu ihrer Entwaffnung beschlossen. Kassem sieht die Miliz in einer „Verteidigungshaltung um unsere Existenz“, Salam nennt das Vorgehen der Randalierer „Kriegsführung“. Armee und Hisbollah führen Gespräche."
+   ],
+   "why": "Der Konflikt ist ein Test, ob der libanesische Staat die Hisbollah tatsächlich entwaffnen kann – mit Folgen für die Lage an der Grenze zu Israel.",
+   "sources": [
+    {
+     "name": "AFP",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/06/hezbollah-vows-to-protest-lebanon-govt-indefinitely-as-violence-flares"
+    },
+    {
+     "name": "NZZ",
+     "url": "https://www.nzz.ch/international/libanon-toedliche-ausschreitungen-in-beirut-bei-hizbullah-protesten-ld.10080607"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Sachsen-Anhalt",
+   "title": "Vor Siegmund-Wahl: Union spekuliert über SPD-Ausstieg aus der Bundeskoalition",
+   "summary": "Vor der Ministerpräsidentenwahl in Magdeburg am Dienstag wird in der Unions-Bundestagsfraktion laut Handelsblatt spekuliert, die SPD könnte die Koalition in Berlin verlassen, falls der AfD-Politiker Ulrich Siegmund mit CDU-Stimmen gewählt wird. Die Landes-CDU hat zudem einen neuen Vorsitzenden.",
+   "details": [
+    "Neu seit gestern: Auf einem Parteitag in Zerbst wählte die CDU Sachsen-Anhalt den Bundestagsabgeordneten Sepp Müller (37) mit 53,1 % zum Landesvorsitzenden; sein Gegenkandidat war Artjom Pusch. Der geschäftsführende Ministerpräsident Sven Schulze trat nach der verlorenen Landtagswahl nicht mehr an.",
+    "Die AfD hat 39 der 83 Sitze und braucht in den ersten beiden Wahlgängen drei weitere Stimmen; im dritten reicht die einfache Mehrheit. Gegenkandidatinnen sind Petra Grimm-Benne (SPD, unterstützt von den Grünen) und Eva von Angern (Linke). Die CDU-Fraktion hatte im Oktober beschlossen, in den ersten beiden Wahlgängen den Saal zu verlassen; einzelne Abgeordnete wollen das nicht mittragen, endgültig entscheidet die Fraktion am Wahltag."
+   ],
+   "why": "Die Wahl ist zugleich ein Test für die schwarz-rote Bundesregierung: Stimmen aus der CDU für Siegmund könnten die Koalition in Berlin belasten.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-cdu-spekuliert-ueber-koalitionsbruch-durch-spd/100275345.html"
+    },
+    {
+     "name": "dpa (Tagesspiegel)",
+     "url": "https://www.tagesspiegel.de/politik/dpa-mit-531-prozent-der-stimmen-an-die-spitze-sepp-muller-zum-neuen-cdu-landeschef-in-sachsen-anhalt-gewahlt-16372829.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s6",
+   "section": "deutschland",
+   "kicker": "Grüne",
+   "title": "Grüne bestätigen Doppelspitze und wollen Vermögen ab 100 Mio. € besteuern",
+   "summary": "Die Grünen haben Franziska Brantner (80,3 %) und Felix Banaszak (81,8 %) auf ihrem Parteitag in Berlin als Vorsitzende bestätigt. Gegen den Vorstand setzte die Basis durch, Vermögen schon ab 100 Mio. € statt ab 500 Mio. € zusätzlich zu besteuern.",
+   "details": [
+    "Den niedrigeren Schwellenwert hatte die Grüne Jugend beantragt. Bereits gezahlte Steuern wie die Einkommensteuer sollen auf die neue Abgabe angerechnet werden; es handelt sich damit nicht um eine klassische Vermögensteuer.",
+    "Zur Rente beschloss der Parteitag, das gesetzliche Rentenalter vorerst nicht anzuheben. Die abschlagsfreie Rente nach 45 Beitragsjahren soll auf Menschen begrenzt werden, die aus gesundheitlichen Gründen nicht länger arbeiten können, etwa auf dem Bau oder in der Pflege. Banaszak erhielt deutlich weniger Stimmen als 2024 (92,9 %). Offen ist, wer die Partei in die nächste Bundestagswahl führt; der Parteitag endet heute."
+   ],
+   "why": "Die Grünen positionieren sich als Opposition zur schwarz-roten Regierung, die derzeit selbst über Rente und Steuern streitet.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/deutschland/gruene-brantner-banaszak-vorsitzende-parteitag-100.html"
+    },
+    {
+     "name": "Stuttgarter Nachrichten",
+     "url": "https://www.stuttgarter-nachrichten.de/politik/parteitag-in-berlin-gruene-wollen-vermoegen-ab-100-millionen-euro-besteuern-79821758.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "hessen",
+   "kicker": "Frankfurt",
+   "title": "Frankfurt will Schulen und Kitas besser vor Hitze schützen",
+   "summary": "Nach Beschwerden von Eltern hat der Frankfurter Bildungsausschuss einen gemeinsamen Antrag von CDU, Grünen, SPD und Volt zum Hitzeschutz an Schulen und Kitas beschlossen. Die Stadtverordneten sollen am 10. Dezember abstimmen.",
+   "details": [
+    "Vorgesehen sind eigene Hitzeschutzpläne für jede Einrichtung, Messungen zur Wirkung von Sonnensegeln oder nächtlichem Lüften sowie langfristig begrünte Schulhöfe und Fassaden. Klimaanlagen werden nicht mehr grundsätzlich ausgeschlossen; Neubauten sollen möglichst ohne sie hitzefest geplant werden.",
+    "Stimmt die Stadtverordnetenversammlung zu, soll die Verwaltung erste Maßnahmen bis zu den Osterferien, spätestens bis Juni umsetzen. Kosten nennt der Antrag nicht."
+   ],
+   "why": "Für Familien in Frankfurt könnte sich die Lage in Klassenräumen und Kitas schon im nächsten Sommer verbessern – sofern die Stadt die Mittel bereitstellt.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/politik/frankfurt-bringt-hitzeschutz-fuer-schulen-und-kitas-auf-den-weg-v2,hitzeschutz_schulen_frankfurt-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s8",
+   "section": "wirtschaft",
+   "kicker": "Autoindustrie",
+   "title": "Mercedes sichert deutsche Werke – Beschäftigte arbeiten mehr ohne Lohnausgleich",
+   "summary": "Mercedes-Benz, Betriebsrat und IG Metall haben sich geeinigt: Alle deutschen Produktionsstandorte bleiben erhalten, der Konzern investiert über 7 Mrd. € in deutsche Werke. Im Gegenzug arbeiten die Beschäftigten befristet 2,5 Stunden pro Woche mehr ohne zusätzlichen Lohn.",
+   "details": [
+    "Zudem entfallen ab 2027 tarifliche Zusatzzahlungen ganz oder teilweise. Die Regeln gelten längstens bis Ende 2031; die Gremien beider Seiten müssen noch zustimmen. Grundlage ist ein neuer Tarifvertrag, der Unternehmen erlaubt, über sieben Jahre bis zu 8 % der Arbeitskosten zu sparen.",
+    "Mercedes hatte Mitte November alle neuen Investitionen in Deutschland gestoppt und mit der Schließung von zwei Werken gedroht. Der Konzern verweist auf deutlich niedrigere Löhne in Osteuropa und den USA, Zölle, den Absatzeinbruch in China und hohe Energiepreise. Arbeitsdirektorin Britta Seeger nannte das Paket „das absolute Minimum“."
+   ],
+   "why": "Die Einigung gilt als mögliches Muster für andere Autobauer und Zulieferer; nach Einschätzung der WiWo verfehlt sie das Ziel, die Kosten auf US-Niveau zu senken, aber deutlich.",
+   "sources": [
+    {
+     "name": "WiWo",
+     "url": "https://www.wiwo.de/unternehmen/auto/mercedes-einigung-mehrarbeit-ohne-lohnausgleich-sichert-werke/100275200.html"
+    },
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/wirtschaft/unternehmen/einigung-tarifstreik-mercedes-werke-erhalten-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s9",
+   "section": "wirtschaft",
+   "kicker": "Zinsen",
+   "title": "Woche der Notenbanken: Fed dürfte am Mittwoch die Zinsen erhöhen",
+   "summary": "Die US-Notenbank Fed entscheidet am Mittwoch zum letzten Mal in diesem Jahr; Anleger rechnen fast sicher mit einer Erhöhung um 0,25 Prozentpunkte auf 4,00–4,25 %. Am Donnerstag folgen die US-Inflationsdaten für November.",
+   "details": [
+    "Die Fed hatte im September erstmals seit drei Jahren die Zinsen angehoben, im Oktober aber pausiert. Die Kerninflation nach dem Fed-Maß PCE lag im Oktober bei 3,3 %, deutlich über dem Ziel von 2 %. Beachtet werden vor allem die Pressekonferenz von Fed-Chef Kevin Warsh und die Zinsprognosen der Mitglieder: Zeigen sie für 2027 mehr als zwei weitere Erhöhungen, gilt das als Signal für eine straffere Linie.",
+    "Am Mittwoch legt zudem der Chipkonzern Broadcom Zahlen vor, ein Test für die Stimmung bei KI-Werten; am selben Tag läuft Nvidias Frist für den nachgereichten Quartalsbericht ab. Der S&P 500 liegt nach der Korrektur im November rund 5 % unter seinem Rekord vom Oktober."
+   ],
+   "why": "Höhere US-Zinsen belasten tendenziell Aktien, vor allem hoch bewertete Tech-Werte, die in den Welt-ETFs stark gewichtet sind; entscheidend ist der Ausblick auf 2027.",
+   "sources": [
+    {
+     "name": "Reuters (Yahoo)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/fed-interest-rate-outlook-set-100149694.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s10",
+   "section": "tech",
+   "kicker": "Verschlüsselung",
+   "title": "OpenAI und Anthropic finden Schwächen in Verschlüsselung – Umstieg bis 2027",
+   "summary": "OpenAI und Anthropic haben beim Testen noch unveröffentlichter KI-Modelle unabhängig voneinander Schwachstellen in Verschlüsselungsverfahren gefunden, die im Internet verbreitet sind. In einer gemeinsamen Erklärung kündigen sie an, ihre eigenen Systeme bis Mitte 2027 auf neue Verfahren umzustellen.",
+   "details": [
+    "Die Firmen sehen keine unmittelbare Gefahr für die Öffentlichkeit, haben die Funde aber der US-Regierung gemeldet und veröffentlichen keine Details. Betroffen sind ältere Verfahren wie RSA und elliptische Kurven, die etwa Webseiten, Online-Banking und Kartenzahlungen absichern. Neue Modelle werden vor der Veröffentlichung auf solche Fähigkeiten geprüft.",
+    "Ersetzt werden sollen sie durch sogenannte Post-Quanten-Kryptografie – Verfahren, die auch künftigen Quantencomputern standhalten sollen. Die NSA hatte am Mittwoch einen sofortigen Umstieg gefordert; Amazon, Apple, Google, Microsoft und andere riefen Organisationen auf, so schnell wie möglich zu wechseln."
+   ],
+   "why": "Für Verbraucher ändert sich vorerst nichts; Banken, Behörden und IT-Anbieter stehen aber unter Druck, ihre Sicherheitstechnik schneller zu erneuern als geplant.",
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research"
+    }
+   ],
+   "ongoing": true
+  }
+ ],
+ "brief": [
+  {
+   "text": "Ukraine-Krieg: Nach Schätzung des britischen Auslandsgeheimdienstes MI6 sind seit Beginn der Invasion mehr als 600.000 russische Soldaten gefallen, rund 100.000 mehr als im September geschätzt; Russland eroberte dieses Jahr gut 0,3 % der Ukraine.",
+   "sources": [
+    {
+     "name": "AP (Korea Herald)",
+     "url": "https://www.koreaherald.com/article/10960374"
+    }
+   ]
+  },
+  {
+   "text": "USA: Das Militär hat den Fort-Hood-Attentäter Nidal Hasan durch ein Erschießungskommando hingerichtet – die erste Hinrichtung durch das US-Militär seit 1961. Hasan hatte 2009 13 Menschen getötet.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/ausland/hinrichtung-militaer-usa-fort-hood-100.html"
+    }
+   ]
+  },
+  {
+   "text": "China: Beim Brand eines Lastwagens in einem Autobahntunnel in der Provinz Fujian kamen mindestens 26 Menschen ums Leben.",
+   "sources": [
+    {
+     "name": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-6-2026/4149256"
+    }
+   ]
+  },
+  {
+   "text": "Gaza: Starkregen hat Notunterkünfte überflutet; laut UN wurden seit Anfang November rund 40.000 Unterkünfte beschädigt oder zerstört.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.wrtv.com/news/politics/iran-claims-5-oil-tankers-have-exploded-and-other-mideast-news/"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neu",
+    "label": "Kein Handel",
+    "text": "Sonntag: Die Börsen sind geschlossen. Ausgangslage für Montag: US-Techwerte nach KI-Zweifeln am Freitag schwach, der DAX mit einem Wochenplus von fast 2 %.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Fed-Entscheid am Mittwoch (Erhöhung erwartet), Broadcom-Zahlen, Nvidias Quartalsbericht und die US-Inflation am Donnerstag dürften für Ausschläge sorgen.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "neu",
+   "label": "Erholung gestoppt",
+   "text": "Der S&P 500 schloss die Woche nach −1,5 % am Freitag mit 7.297 Punkten auf Vorwochenniveau, die Nasdaq verlor am Freitag 2,4 %. Der weniger KI-lastige DAX gewann in der Woche fast 2 % auf 25.917 Punkte.",
+   "sources": [
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.finanzen.at/nachrichten/aktien/wdh-roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-weniger-zinsangst-1036825637"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Fed (9. Dez.) und EZB (17. Dez.) dürften die Zinsen anheben; eine Kerninflation von 3,3 % in den USA und Zweifel an der Rentabilität von KI-Investitionen belasten Tech-Werte.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Die OECD erwartet 3,2 % Weltwachstum, getragen von KI-Investitionen; dagegen stehen hohe Energiepreise durch den Hormus-Konflikt, steigende Zinsen und Risiken im KI-Sektor.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Der schwache US-Arbeitsmarkt dämpft die Sorge vor vielen weiteren Fed-Erhöhungen im Jahr 2027.",
+    "sources": [
+     {
+      "name": "Reuters (Yahoo)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fed-interest-rate-outlook-set-100149694.html"
+     }
+    ]
+   },
+   {
+    "text": "Der Ölpreis gab in der Vorwoche nach; Brent schloss am Freitag bei 91,63 $ je Barrel.",
+    "sources": [
+     {
+      "name": "EnergyNow",
+      "url": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+     }
+    ]
+   },
+   {
+    "text": "Europäische Werte wie der DAX hängen weniger an KI-Aktien und legten in der Woche fast 2 % zu.",
+    "sources": [
+     {
+      "name": "dpa-AFX",
+      "url": "https://www.finanzen.at/nachrichten/aktien/wdh-roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-weniger-zinsangst-1036825637"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Zweifel am Geschäft von OpenAI und die Kontrollprobleme bei Nvidia belasten die großen US-Techwerte, die im Portfolio stark gewichtet sind."
+   },
+   {
+    "text": "Fed und EZB dürften im Dezember die Zinsen anheben; entscheidend ist, wie viele weitere Schritte die Fed für 2027 signalisiert.",
+    "sources": [
+     {
+      "name": "Reuters (Yahoo)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fed-interest-rate-outlook-set-100149694.html"
+     }
+    ]
+   },
+   {
+    "text": "Neue Zwischenfälle an der Straße von Hormus halten das Risiko steigender Energiepreise hoch.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.wrtv.com/news/politics/iran-claims-5-oil-tankers-have-exploded-and-other-mideast-news/"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "−1,5 %",
+    "tone": "neg",
+    "note": "Fr., 7.297 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "+0,4 %",
+    "tone": "pos",
+    "note": "Fr., 25.917 Punkte"
+   },
+   {
+    "label": "Nasdaq",
+    "value": "−2,4 %",
+    "tone": "neg",
+    "note": "Fr., Schluss"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,50 %",
+    "note": "Sitzung 17.12."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "3,75–4,00 %",
+    "note": "Sitzung 9.12."
+   },
+   {
+    "label": "Ölpreis Brent",
+    "value": "91,63 $",
+    "note": "je Barrel, Fr."
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "Frist für Eisenkots Regierungsbildung in Israel endet um Mitternacht Ortszeit"
+   },
+   {
+    "when": "Di.",
+    "text": "Wahl des Ministerpräsidenten in Sachsen-Anhalt"
+   },
+   {
+    "when": "Mi.",
+    "text": "Zinsentscheid der Fed (Erhöhung um 0,25 Punkte erwartet); Zahlen von Broadcom; Frist für Nvidias Quartalsbericht"
+   },
+   {
+    "when": "Do.",
+    "text": "US-Inflation für November; Frankfurter Stadtverordnete stimmen über Hitzeschutz ab"
+   },
+   {
+    "when": "14. Dez.",
+    "text": "G20-Gipfel in Miami (bis 15. Dez.), Putin lässt sich vertreten"
+   },
+   {
+    "when": "17. Dez.",
+    "text": "Zinsentscheid der EZB; EU-Gipfel zum Haushalt 2028–2034"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
