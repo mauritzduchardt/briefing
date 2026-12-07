@@ -1,0 +1,493 @@
+{
+ "date": "2026-12-07",
+ "meta": {
+  "note": "MSCI-World-Schlusswert vom Freitag nicht ermittelbar. Einige Meldungen stützen sich auf Agenturtexte bei anderen Portalen. Keine Anlageberatung.",
+  "generated": "2026-12-07T06:57+01:00"
+ },
+ "glance": [
+  {
+   "text": "Israel: Eisenkot meldet eine Minderheitsregierung mit rund 47 Sitzen; stimmt die Knesset zu, endet Netanjahus Amtszeit.",
+   "story": "s1"
+  },
+  {
+   "text": "Sachsen-Anhalt: Vor der Wahl am Dienstag schickt die CDU Innenministerin Zieschang gegen AfD-Kandidat Siegmund ins Rennen.",
+   "story": "s4"
+  },
+  {
+   "text": "Märkte starten schwächer in die Fed-Woche: DAX-Future −0,8 %; am Mittwoch wird eine Zinserhöhung erwartet.",
+   "story": "s7"
+  },
+  {
+   "text": "Hormus: Centcom bestätigt, dass ein US-Flugzeug den abgestürzten F-16-Jet irrtümlich erfasste; Iran meldet zwei Tanker auf Minen.",
+   "story": "s2"
+  },
+  {
+   "text": "Cyberangriff: Batteriehersteller LG Energy Solution stoppt die Produktion in allen Werken weltweit.",
+   "story": "s9"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Israel",
+   "ongoing": true,
+   "title": "Eisenkot meldet Minderheitsregierung – Netanjahus Amtszeit vor dem Ende",
+   "summary": "Wahlsieger Gadi Eisenkot hat Präsident Herzog kurz vor Fristende eine Koalition gemeldet, die mit rund 47 von 120 Sitzen keine eigene Mehrheit hat. Die Knesset muss binnen sieben Tagen über die Regierung abstimmen; bestätigt sie sie, endet die Amtszeit von Benjamin Netanjahu.",
+   "details": [
+    "Zur Koalition gehören Eisenkots Partei Yashar, die rechte Israel Beitenu, die linksliberalen Demokraten und Yair Lapids Zukunftspartei. Sechs Abgeordnete aus Naftali Bennetts früherem Bündnis sind zu Yashar übergewechselt. Die ultraorthodoxe Partei Vereinigtes Thora-Judentum (7 Sitze) ist nicht dabei; Streitpunkt bleibt Eisenkots Plan, die Befreiung ultraorthodoxer Männer vom Wehrdienst zu beenden.",
+    "Für die Vertrauensabstimmung reicht es, wenn mehr Abgeordnete dafür als dagegen stimmen. Eisenkot ist daher auf die arabischen Parteien (19 Sitze) angewiesen: Raam könnte die Regierung von außen stützen, die Vereinigte Liste sich enthalten. Medien nennen Mittwoch als möglichen Termin; Knesset-Präsident Matan Kahana gehört zu Yashar, eine Verzögerung gilt daher als unwahrscheinlich.",
+    "Netanjahu schrieb auf X, man trete nicht zurück, sondern kämpfe; der Likud nennt Eisenkots Partner Unterstützer von Terrorismus. Scheitert die Abstimmung, könnte Netanjahu einen Auftrag erhalten, danach wären Neuwahlen ab Januar möglich."
+   ],
+   "why": "Ein Regierungswechsel würde die Politik gegenüber Gaza, Iran und den Palästinensern neu ausrichten; eine von arabischen Abgeordneten geduldete Minderheitsregierung gilt allerdings als instabil.",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval-3015508"
+    },
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/ausland/eisenkot-minderheitsregierung-netanjahu-israel-nahost-100.html"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Iran",
+   "ongoing": true,
+   "title": "F-16 bei Hormus von eigenem Flugzeug getroffen – Iran meldet Minentreffer",
+   "summary": "Das US-Militär bestätigt: Der nahe der Straße von Hormus abgestürzte F-16-Jet ging verloren, weil ein anderes US-Flugzeug ihn irrtümlich als Ziel erfasste. Iran meldet unterdessen, zwei Öltanker seien in der Meerenge auf Seeminen gelaufen und in Brand geraten.",
+   "details": [
+    "Laut vorläufiger Untersuchung musste der Pilot aussteigen, weil ihn ein US-Flugzeug irrtümlich als Ziel erfasste, während die Revolutionsgarden Handelsschiffe und US-Kräfte mit Drohnen und Raketen bedrohten. Der Pilot wurde von einem unbemannten Boot geborgen und ist wohlauf; die vollständige Untersuchung läuft.",
+    "Nach iranischen Angaben fuhren die Tanker mit abgeschalteten Ortungssystemen auf nicht genehmigten Routen. Unabhängig bestätigt ist das nicht; das US-Militär erklärte zuletzt, es habe die Hauptrouten von Minen geräumt. Bereits am Samstag hatte Iran Explosionen auf fünf Tankern gemeldet.",
+    "Seit Kriegsbeginn im Februar lässt Iran nur von ihm genehmigte Durchfahrten zu; die USA blockieren iranische Häfen und eskortieren Tanker. Normalerweise läuft rund ein Fünftel des weltweiten Öls durch die Meerenge."
+   ],
+   "why": "Die Gefechte halten den Ölpreis hoch (Brent rund 92 $ je Barrel) und damit die Inflationssorgen, die Fed und EZB zu Zinserhöhungen bewegen.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
+    },
+    {
+     "name": "AFP (GMA)",
+     "url": "https://www.gmanetwork.com/news/topstories/world/1011856/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz/story/"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Selenskyj wirbt in London um Luftabwehr – Armeechef sieht Front stabilisiert",
+   "summary": "Der ukrainische Präsident Selenskyj trifft heute in London Premier Andy Burnham und nimmt am Gipfel der Krim-Plattform mit über 70 Delegationen teil. Er bittet um mehr Luftabwehr gegen russische Marschflugkörper.",
+   "details": [
+    "Am Sonntag besuchte Selenskyj ukrainische Piloten, die in Großbritannien gemeinsam mit Kanada und den USA ausgebildet werden, und sprach mit Verteidigungsminister Wes Streeting. Verhandelt wird zudem über ein Abkommen zum Austausch von Drohnentechnik. London hatte im November über 1.000 zusätzliche Kurzstrecken-Abwehrraketen zugesagt.",
+    "Die Krim-Plattform ist ein von Kiew initiiertes Format, das internationale Unterstützung für die Rückgabe der 2014 von Russland annektierten Halbinsel bündeln soll. In einem US-Interview kritisierte Selenskyj, dass Trump Putin, nicht aber ihn, zum G20-Gipfel in Miami eingeladen habe.",
+    "Armeechef Mychajlo Drapatyj nennt die Front stabilisiert und sieht keinen Grund für Zugeständnisse. Russland rückte im vergangenen Monat nach einer AFP-Auswertung um weniger als 20 Quadratkilometer vor. Bei Luftangriffen auf Saporischschja wurden am Sonntag mindestens 24 Menschen verletzt."
+   ],
+   "why": "Ohne Bewegung an der Front und ohne Verhandlungsbereitschaft Moskaus richtet sich Kiew auf einen weiteren Kriegswinter ein; europäische Hilfe, gerade bei der Luftabwehr, wird damit wichtiger.",
+   "sources": [
+    {
+     "name": "RFE/RL",
+     "url": "https://www.rferl.org/a/zelenskyy-crimea-summit-burnham-britain-trump-putin-boss/33914407.html"
+    },
+    {
+     "name": "AP (ABC News)",
+     "url": "https://abcnews.com/International/wireStory/russian-airstrikes-ukraines-zaporizhzhia-wound-24-people-138703830"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s4",
+   "section": "deutschland",
+   "kicker": "Sachsen-Anhalt",
+   "ongoing": true,
+   "title": "Vor der Wahl in Magdeburg: CDU stellt Zieschang gegen AfD-Kandidat Siegmund",
+   "summary": "Bei der Ministerpräsidentenwahl in Sachsen-Anhalt am Dienstag tritt nun auch die CDU mit einer eigenen Kandidatin an: Innenministerin Tamara Zieschang soll gegen AfD-Fraktionschef Ulrich Siegmund antreten. Bestätigt hat die Landes-CDU das noch nicht.",
+   "details": [
+    "Im Landtag mit 83 Sitzen hat die AfD 39, die CDU 15, SPD, Grüne und Linke je 8 und das BSW 5. In den ersten beiden Wahlgängen sind 42 Stimmen nötig, im dritten reicht die einfache Mehrheit. Das BSW hat angekündigt, sich zu enthalten; Enthaltungen können Siegmund im dritten Wahlgang zum Sieg verhelfen.",
+    "Neben Zieschang (56, geschäftsführende Innenministerin seit 2021) kandidieren Eva von Angern (Linke) und Sozialministerin Petra Grimm-Benne (SPD, von den Grünen unterstützt). Möglich ist noch, dass sich Fraktionen auf eine gemeinsame Kandidatin einigen; Grünen-Chef Banaszak zeigte sich dafür offen.",
+    "CDU-Politiker wie Thorsten Frei und Rainer Robra schließen Stimmen für Siegmund aus. Thüringens Ministerpräsident Voigt (CDU) erwartet, dass mögliche zusätzliche Stimmen für Siegmund aus dem BSW kämen. Die Polizei rechnet am Dienstag mit mehreren Tausend Demonstranten in Magdeburg."
+   ],
+   "why": "Siegmund wäre der erste AfD-Ministerpräsident; in der Union wird spekuliert, dass die SPD dann die Koalition im Bund infrage stellen könnte.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/wahl-des-regierungschefs-sachsen-anhalt-auch-cdu-kandidatin-tritt-gegen-siegmund-an/100275523.html"
+    },
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Rente",
+   "ongoing": true,
+   "title": "Rentenreform: Junge Union kritisiert Aufteilung in zwei Pakete",
+   "summary": "In der Koalition wächst der Streit über den Rentenentwurf von Arbeitsminister Alexander Schweitzer (SPD). Junge Union und Unions-Fraktionsführung bemängeln, dass Kernelemente wie die Kapitalrente erst 2027 gesetzlich geregelt werden sollen.",
+   "details": [
+    "Vereinbart ist: Die abschlagsfreie Rente nach 45 Beitragsjahren bleibt, ab 2047 aber nur noch ein statt zwei Jahre vor der Regelaltersgrenze. Dazu kommt eine Kapitalrente nach schwedischem Vorbild mit Beiträgen von 0,5 % ab 2028, steigend auf 2 % ab 2031; das Geld legt eine öffentlich-rechtliche Stelle langfristig an.",
+    "JU-Chef Johannes Winkel nennt den Entwurf unverbindlich und fordert einen Nachhaltigkeitsfaktor, der Rentenerhöhungen bei ungünstiger Demografie dämpft. CDU-Politiker Thorsten Frei vermisst ebenfalls zentrale Teile. Die SPD verweist darauf, dass der zweistufige Plan seit Wochen bekannt sei. Kanzler Merz hat einen Kabinettsbeschluss bis Weihnachten angekündigt."
+   ],
+   "why": "Die Reform entscheidet über Beitragssätze und Rentenniveau der nächsten Jahrzehnte; die Kapitalrente wäre ein Systemwechsel hin zu mehr Aktienanlage in der gesetzlichen Vorsorge.",
+   "sources": [
+    {
+     "name": "dpa (Yahoo)",
+     "url": "https://de.nachrichten.yahoo.com/koalition-streitet-%C3%BC-geplante-rentenreform-121958953.html"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "section": "hessen",
+   "kicker": "Bahn",
+   "title": "Bahngipfel in Wiesbaden – rechte Rheinstrecke geht ab Freitag wieder in Betrieb",
+   "summary": "Hessens Wirtschaftsminister Kaweh Mansoori (SPD) berät heute mit Bahnchefin Evelyn Palla und InfraGo-Chef Philipp Nagl über Bahn-Investitionen in Hessen. Die seit Juli gesperrte rechte Rheinstrecke zwischen Wiesbaden und Troisdorf soll ab Ende der Woche schrittweise wieder befahren werden.",
+   "details": [
+    "Auf über 160 Kilometern wurden Gleise, Weichen, Oberleitungen, Stellwerkstechnik, Brücken, Tunnel und Bahnhöfe erneuert. Erste Güterzüge sollen am Abend des 11. Dezember fahren, der Regionalverkehr – darunter die RB 10 Neuwied–Frankfurt – mit dem Fahrplanwechsel am 13. Dezember. Der Rheingau-Loreley-Express RE 19 startet wegen verspäteter Fahrzeuge erst am 20. Dezember.",
+    "Die Strecke gehört zu den meistbefahrenen Güterkorridoren Europas zwischen Rotterdam und Genua. In den ersten Tagen fahren zusätzlich Ersatzbusse; bis 20. Dezember kann es wegen umgeleiteter Güterzüge noch Anpassungen geben."
+   ],
+   "why": "Für Pendler im Rheingau und Richtung Koblenz endet nach fünf Monaten der Schienenersatzverkehr; Anfangsstörungen sind laut Bahn einkalkuliert.",
+   "sources": [
+    {
+     "name": "dpa (Investing)",
+     "url": "https://de.investing.com/news/economy-news/bahngipfel-hessens-landesregierung-berat-mit-bahnspitze-3799822"
+    },
+    {
+     "name": "Verkehrsrundschau",
+     "url": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/rechtsrheinische-gleissanierung-vor-abschluss-3944532"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "wirtschaft",
+   "kicker": "Börse",
+   "ongoing": true,
+   "title": "Schwacher Start in die Fed-Woche – US-Börsen handeln nun fast rund um die Uhr",
+   "summary": "Nach den Tech-Verlusten vom Freitag fallen die Märkte zum Wochenstart: Der DAX-Future liegt rund 0,8 % im Minus, die Nasdaq-Futures 0,5 %, Japans Nikkei 0,3 %. Am Mittwoch dürfte die Fed die Zinsen um 0,25 Punkte erhöhen.",
+   "details": [
+    "Seit Sonntagabend handeln Nasdaq und mehrere weitere US-Börsenplattformen an fünf Tagen pro Woche 23 Stunden täglich; die NYSE behält ihre üblichen Zeiten. Anleger können damit auf Nachrichten wie die Nvidia-Termine dieser Woche fast ohne Pause reagieren.",
+    "Terminmärkte preisen die Fed-Erhöhung auf 4,00–4,25 % praktisch vollständig ein, trotz des schwachen Arbeitsmarktberichts. Die zehnjährige US-Rendite liegt bei rund 5,0 %, der Euro mit 1,08 $ nahe seinem tiefsten Stand seit 19 Monaten. Am Donnerstag folgen die US-Inflationsdaten, am 17. Dezember die EZB, von der ebenfalls eine Erhöhung erwartet wird.",
+    "Der DAX hatte die Vorwoche mit knapp 2 % Plus bei 25.917 Punkten beendet; sein Rekord liegt bei gut 27.000. Heute erscheinen die deutschen Auftragseingänge für Oktober."
+   ],
+   "why": "Für das Welt-Portfolio mit hohem US-Tech-Anteil bleibt die Woche schwankungsanfällig; der schwache Euro mildert Kursverluste in Euro gerechnet etwas ab.",
+   "sources": [
+    {
+     "name": "Reuters (Investing)",
+     "url": "https://www.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-5069831"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-nasdaq-035227776.html"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "section": "wirtschaft",
+   "kicker": "Rüstung",
+   "title": "Sipri: Rüstungskonzerne mit Rekordumsatz von 766 Mrd. $",
+   "summary": "Die 100 größten Rüstungshersteller der Welt haben 2025 zusammen 766 Mrd. $ mit Waffen und Militärdienstleistungen umgesetzt, so viel wie nie. Das meldet das Stockholmer Friedensforschungsinstitut Sipri.",
+   "details": [
+    "Die 38 US-Konzerne der Liste kamen auf 352 Mrd. $ (+3,6 %) und damit knapp die Hälfte des Umsatzes. Die 27 europäischen Firmen steigerten ihre Erlöse um 13 % auf 182 Mrd. $; alle legten zu. Russische Hersteller wuchsen um 21 % auf 45,5 Mrd. $.",
+    "Treiber sind der Krieg in der Ukraine, die Kriege im Nahen Osten und die Aufrüstung in Europa, wo viele Staaten ihre Verteidigungsausgaben deutlich erhöht haben."
+   ],
+   "why": "Die Zahlen zeigen, dass die europäische Aufrüstung bei den Herstellern ankommt; mit TKMS legt heute ein deutscher Marineschiffbauer Jahreszahlen vor.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/sipri-bericht-rekord-ruestungsindustrie-umsaetze-deutschland-welt-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s9",
+   "section": "tech",
+   "kicker": "Cyberangriff",
+   "title": "Cyberangriff legt Batteriehersteller LG Energy Solution weltweit lahm",
+   "summary": "Der südkoreanische Batteriekonzern LG Energy Solution hat nach einem Cyberangriff die Produktion in allen Werken weltweit gestoppt. Die Firma beliefert unter anderem Tesla und General Motors; wann die Fertigung wieder anläuft, ist offen.",
+   "details": [
+    "Der Angriff wurde am frühen Sonntag entdeckt. Werke gibt es in Südkorea, den USA, China, Polen und weiteren Ländern; die betroffenen Standorte standen zuletzt für knapp ein Drittel des Jahresumsatzes von umgerechnet rund 18 Mrd. $. Die Produktion soll schrittweise anlaufen, sobald jeder Standort geprüft ist.",
+    "Wer hinter dem Angriff steckt und ob Daten abgeflossen sind, ist unklar. Die Aktie fiel in Seoul um bis zu 5,5 %."
+   ],
+   "why": "Dauert der Stillstand an, könnten Engpässe bei Batterien für Elektroautos und Stromspeicher folgen.",
+   "sources": [
+    {
+     "name": "AP (ABC News)",
+     "url": "https://abcnews.com/Business/wireStory/south-korean-battery-maker-lg-energy-solution-shuts-138714282"
+    },
+    {
+     "name": "Investinglive",
+     "url": "https://investinglive.com/stocks/lg-energy-solution-halts-global-battery-production-after-cyberattack-shares-fall-5-5"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s10",
+   "section": "tech",
+   "kicker": "Nvidia",
+   "ongoing": true,
+   "title": "US-Justizminister: Keine Beweise für Straftaten von Nvidia oder Huang",
+   "summary": "US-Justizminister Todd Blanche sagt, sein Ministerium habe keine Beweise, dass Nvidia oder Konzernchef Jensen Huang Gesetze gebrochen hätten. Die Ermittlungen zum Schmuggel von KI-Chips nach China laufen weiter.",
+   "details": [
+    "Untersucht werden mehrere Firmen, darunter der Zwischenhändler Megaspeed aus Singapur; Nvidia sei kein Ziel und kooperiere, so Blanche. Huang hatte im Senat eingeräumt, dass Computer mit Nvidia-Chips nach China geschmuggelt werden. Abgeordnete beider Parteien zweifeln an seiner Glaubwürdigkeit.",
+    "Diese Woche ist für Nvidia entscheidend: Bis Mittwoch muss der Konzern seinen wegen Kontrollschwächen verschobenen Quartalsbericht einreichen, am Donnerstag sagt Huang nichtöffentlich vor dem Geheimdienstausschuss des Repräsentantenhauses aus. Die Aktie hatte am Freitag 7,8 % verloren."
+   ],
+   "why": "Nvidia ist einer der größten Einzelwerte in MSCI World und FTSE All-World; Unsicherheit um den Konzern schlägt direkt auf das Portfolio durch.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-nasdaq-035227776.html"
+    }
+   ]
+  }
+ ],
+ "brief": [
+  {
+   "text": "Spanien: Wahlsieger Alberto Núñez Feijóo (PP) strebt eine feste Koalition mit der rechtsextremen Vox an; eine Wahl zum Regierungschef hält er vor dem 6. Januar für sehr unwahrscheinlich.",
+   "sources": [
+    {
+     "name": "LaPresse",
+     "url": "https://uk.lapresse.it/world-en/2026/12/06/spain-feijoo-priority-is-a-coalition-with-vox-no-new-government-before-epiphany/"
+    }
+   ]
+  },
+  {
+   "text": "Libanon: Nach tagelangen Protesten von Hisbollah-Anhängern mit über 80 verletzten Sicherheitskräften ruft Präsident Aoun zur Deeskalation auf; Hisbollah-Chef Qassem will die Proteste unbefristet fortsetzen.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests"
+    }
+   ]
+  },
+  {
+   "text": "Saudi-Arabien: Eine Drohne der jemenitischen Huthi-Miliz traf das Bürohochhaus Al Faisaliah in Riad; es entstand begrenzter Sachschaden, verletzt wurde niemand.",
+   "sources": [
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/06/office-tower-in-riyadh-is-struck-days-after-houthi-warning/"
+    }
+   ]
+  },
+  {
+   "text": "Israel: Bundespräsident Steinmeier warb bei seinem Abschiedsbesuch in Jerusalem für eine Zweistaatenlösung und mehr Hilfe für Gaza; Kritik an Israel mache niemanden zum Feind des Landes.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/steinmeier-jerusalem-israel-kritik-100.html"
+    }
+   ]
+  },
+  {
+   "text": "Frankfurt: Bei einer Explosion mit anschließendem Brand in einem Mehrfamilienhaus in Schwanheim wurden am Sonntag mehrere Menschen leicht verletzt; die Polizei vermutet eine Verpuffung im Keller.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/hessen-am-morgen/zwei-maenner-mit-kuechenmesser-verletzt--hessen-am-morgen-die-nachrichten-im-ticker-vom-07122026,hessen-am-morgen-montag-1044.html"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neg",
+    "label": "Leicht schwächer",
+    "text": "DAX-Future rund −0,8 %, Nasdaq-Futures −0,5 % und Asien im Minus: Nachwirkungen der Tech-Verluste vom Freitag und Vorsicht vor der Fed.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Fed-Erhöhung am Mittwoch, Nvidias Quartalsbericht, Huangs Anhörung und die US-Inflation am Donnerstag dürften für Ausschläge in beide Richtungen sorgen.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "neu",
+   "label": "Uneinheitlich",
+   "text": "Der DAX gewann in der Vorwoche knapp 2 % auf 25.917 Punkte, während der KI-lastige US-Markt am Freitag nachgab (S&P 500 −1,5 %, Nasdaq −2,4 %); das Welt-Portfolio dürfte damit leicht im Minus liegen.",
+   "sources": [
+    {
+     "name": "dpa (news.de)",
+     "url": "https://www.news.de/wirtschaft/860245498/dax-trotz-tech-schwaeche-auf-erholungskurs-fokus-auf-der-fed-wochenausblick-news-der-dpa-aktuell-zu/1/"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Fed (9. Dez.) und EZB (17. Dez.) dürften die Zinsen anheben; US-Renditen um 5 % und Zweifel an KI-Investitionen belasten die großen Techwerte.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Gestützt durch KI-getriebenes Wachstum, gebremst durch hohe Energiepreise wegen des Hormus-Konflikts und weiter steigende Zinsen; die Richtung hängt stark an den Gewinnen der US-Techkonzerne.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Der Euro liegt mit rund 1,08 $ nahe einem 19-Monats-Tief; das hebt den Euro-Wert der US-lastigen ETFs.",
+    "sources": [
+     {
+      "name": "Reuters (Investing)",
+      "url": "https://www.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-5069831"
+     }
+    ]
+   },
+   {
+    "text": "Europäische Werte wie der DAX hängen weniger an KI-Aktien und legten in der Vorwoche knapp 2 % zu.",
+    "sources": [
+     {
+      "name": "dpa (news.de)",
+      "url": "https://www.news.de/wirtschaft/860245498/dax-trotz-tech-schwaeche-auf-erholungskurs-fokus-auf-der-fed-wochenausblick-news-der-dpa-aktuell-zu/1/"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Die Unsicherheit um Nvidia – verschobener Quartalsbericht, Chip-Schmuggel-Ermittlungen – belastet die im Portfolio stark gewichteten US-Techwerte.",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442"
+     }
+    ]
+   },
+   {
+    "text": "Die Fed dürfte am Mittwoch erhöhen; die Terminmärkte erwarten bis Juli insgesamt fast 0,9 Prozentpunkte Straffung.",
+    "sources": [
+     {
+      "name": "Reuters (Investing)",
+      "url": "https://www.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-5069831"
+     }
+    ]
+   },
+   {
+    "text": "Neue Zwischenfälle an der Straße von Hormus halten den Ölpreis bei rund 92 $ und damit die Inflationssorgen hoch.",
+    "sources": [
+     {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "−1,5 %",
+    "tone": "neg",
+    "note": "Fr., 7.297 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "+0,4 %",
+    "tone": "pos",
+    "note": "Fr., 25.917 Punkte"
+   },
+   {
+    "label": "Nasdaq-Futures",
+    "value": "−0,5 %",
+    "tone": "neg",
+    "note": "Mo. früh"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,50 %",
+    "note": "Sitzung 17.12."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "3,75–4,00 %",
+    "note": "Sitzung 9.12."
+   },
+   {
+    "label": "Ölpreis Brent",
+    "value": "≈ 92,0 $",
+    "note": "je Barrel, Mo. früh"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "Deutsche Auftragseingänge (Oktober); Krim-Plattform-Gipfel in London; Bahngipfel in Wiesbaden"
+   },
+   {
+    "when": "Di.",
+    "text": "Wahl des Ministerpräsidenten in Sachsen-Anhalt; deutsche Industrieproduktion"
+   },
+   {
+    "when": "Mi.",
+    "text": "Fed-Zinsentscheid (Erhöhung erwartet); Frist für Nvidias Quartalsbericht; mögliche Knesset-Abstimmung"
+   },
+   {
+    "when": "Do.",
+    "text": "US-Inflation für November; Huang-Anhörung im Geheimdienstausschuss des Repräsentantenhauses"
+   },
+   {
+    "when": "13. Dez.",
+    "text": "Fahrplanwechsel, rechte Rheinstrecke wieder im Regionalverkehr"
+   },
+   {
+    "when": "14. Dez.",
+    "text": "G20-Gipfel in Miami (bis 15. Dez.)"
+   },
+   {
+    "when": "17. Dez.",
+    "text": "Zinsentscheid der EZB; EU-Gipfel zum Haushalt 2028–2034"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
