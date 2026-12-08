@@ -1,0 +1,490 @@
+{
+ "date": "2026-12-08",
+ "meta": {
+  "note": "Die Ministerpräsidentenwahl in Sachsen-Anhalt und das Karlsruher Urteil zur Verlustverrechnung fallen erst im Laufe des Tages; der Stand ist der frühe Morgen.",
+  "generated": "2026-12-08T06:55+01:00"
+ },
+ "glance": [
+  {
+   "text": "Sachsen-Anhalt wählt heute einen Ministerpräsidenten: AfD-Kandidat Siegmund braucht in den ersten Wahlgängen drei fremde Stimmen; SPD und Grüne stützen CDU-Kandidatin Zieschang.",
+   "story": "s5"
+  },
+  {
+   "text": "Die Fed beginnt ihre zweitägige Sitzung; Anleger rechnen zu 95 % mit einer Zinserhöhung am Mittwoch, Nvidia-Sorgen drückten die Nasdaq erneut um 1,6 %.",
+   "story": "s8"
+  },
+  {
+   "text": "Großbritannien liefert der Ukraine nächsten Monat ein großes Paket Storm-Shadow-Marschflugkörper; Selenskyj warnt vor russischen Angriffen auf Europas Finanzplätze.",
+   "story": "s1"
+  },
+  {
+   "text": "Iran meldet vier Tanker, die in der Straße von Hormus auf Minen gelaufen seien, und lehnt Atomgespräche vorerst ab; die USA verschärfen Sanktionen.",
+   "story": "s2"
+  },
+  {
+   "text": "Tesla und SpaceX haben ihre Fusionsgespräche abgebrochen; die Tesla-Aktie fiel um gut 10 %.",
+   "story": "s11"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "London sagt Storm-Shadow-Paket zu – Selenskyj warnt vor Angriffen auf Finanzplätze",
+   "summary": "Der britische Premier Andy Burnham hat der Ukraine für Januar ein großes Paket Storm-Shadow-Marschflugkörper zugesagt. Präsident Selenskyj warnte in London, Russland plane verstärkt hybride Angriffe auf die Finanzsysteme Londons und anderer europäischer Finanzzentren.",
+   "details": [
+    "Selenskyj traf Burnham am Montag und nahm am Gipfel der Krim-Plattform teil, einem internationalen Forum gegen die russische Annexion der Halbinsel 2014. Storm Shadow ist ein britisch-französischer Marschflugkörper mit großer Reichweite, mit dem die Ukraine Ziele weit hinter der Front angreifen kann.",
+    "Hybride Angriffe meint Cyberangriffe, Sabotage und gezielte Desinformation unterhalb der Schwelle eines offenen Krieges. MI6-Chefin Blaise Metreweli warnte, Russland gebe deutlich mehr Geld für KI-gestützte Falschinformationen aus. Selenskyj bezeichnete das gefälschte Telefonat zwischen Burnham und Macron, das zuletzt kursierte, als Versuch, London und Paris aus Friedensgesprächen herauszuhalten.",
+    "Nach Angaben des ukrainischen Präsidialamtschefs Kyrylo Budanow könnten beide Seiten bis Ende der Woche mehr als 1.000 Kriegsgefangene austauschen; der letzte Austausch Ende Oktober umfasste 270 Menschen. Bei russischen Angriffen auf Krywyj Rih und Isjum starben am Montag drei Menschen."
+   ],
+   "why": "Die Lieferung stärkt die ukrainische Fähigkeit zu Gegenschlägen; die Warnung vor Angriffen auf Finanzplätze betrifft auch Frankfurt als Sitz von EZB und großen Banken.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Iran",
+   "title": "Iran meldet vier Minentreffer bei Hormus und lehnt Atomgespräche vorerst ab",
+   "summary": "Irans Revolutionsgarden melden, inzwischen vier Öltanker seien in der Straße von Hormus auf Seeminen gelaufen und in Brand geraten. Unabhängig bestätigt ist das nicht; zugleich erklärte Irans Atomchef, der Oberste Führer habe Atomverhandlungen nicht genehmigt.",
+   "details": [
+    "Gestern war von zwei Tankern die Rede. Am Montagabend meldeten die Revolutionsgarden drei weitere Treffer; die Schiffe hätten eine gesperrte südliche Passage unter US-Luftschutz benutzt. Die britische Seesicherheitsbehörde UKMTO meldete zudem einen Tanker, der von einem unbekannten Geschoss getroffen wurde, ohne Schäden oder Verletzte. Reuters konnte die iranischen Angaben nicht überprüfen.",
+    "Iran beschränkt die Durchfahrt durch die Meerenge, durch die ein großer Teil des weltweit verschifften Öls fließt, und will so Druck auf die USA ausüben. Teheran bietet eine Öffnung an, falls Washington Ölsanktionen aufhebt, eingefrorene Gelder freigibt und die Seeblockade iranischer Häfen beendet. Die USA weiteten am Montag stattdessen ihre Sanktionen gegen Personen und Firmen aus.",
+    "Außenminister Araghchi reist heute zu Gesprächen in den Irak. Einen Regierungswechsel in Israel bezeichnete Teheran als unerheblich für seine Haltung."
+   ],
+   "why": "Jede neue Störung bei Hormus hält den Ölpreis hoch und damit auch die Inflation, die die Notenbanken zu Zinserhöhungen drängt; Brent lag am Morgen bei rund 89,50 $.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://kfgo.com/2026/12/07/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz/"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-conflict-iran-supreme-leader-yet-to-approve-nuclear-talks-as-two-tankers-report-incidents-in-strait-of-hormuz-1.500773622"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Israel",
+   "title": "Knesset stimmt bis spätestens Montag über Eisenkots Regierung ab",
+   "summary": "Das israelische Parlament muss bis Montag, 14. Dezember, über die Minderheitsregierung von Wahlsieger Gadi Eisenkot abstimmen. Netanjahu mobilisiert dagegen, weil die Regierung auf die Duldung arabischer Parteien angewiesen wäre.",
+   "details": [
+    "Eisenkot hat vorläufige Vereinbarungen mit vier Parteien: seiner eigenen Partei Jaschar, Jesch Atid (Lapid), Israel Beitenu (Lieberman) und den Demokraten (Golan). Für eine Mehrheit sind 61 der 120 Sitze nötig; seiner Koalition fehlen deutlich mehr als zehn. Sie ist daher auf Enthaltungen oder Stimmen arabischer Parteien angewiesen, die mit 19 Sitzen so stark sind wie nie, aber nicht in die Regierung eintreten. Parallel laufen Gespräche mit der ultraorthodoxen Partei Vereinigtes Thora-Judentum.",
+    "Die Abstimmung ist frühestens 24 Stunden nach Vorlage der Koalitionsverträge möglich; israelische Medien erwarten sie nicht vor Donnerstag. Netanjahu, der bis dahin geschäftsführend im Amt bleibt, rief zu Protesten auf; in Jerusalem demonstrierten Tausende."
+   ],
+   "why": "Gelingt die Abstimmung, endet Netanjahus Amtszeit; die knappe Basis gilt nach Einschätzung von Beobachtern aber als instabil.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+    },
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s4",
+   "section": "welt",
+   "kicker": "USA",
+   "title": "US-Kongress ringt um Haushalt – Iran-Krieg ist der Hauptstreitpunkt",
+   "summary": "Am Freitag läuft die Finanzierung der US-Bundesbehörden aus; ohne Einigung droht ein erneuter Stillstand der Verwaltung. Hauptstreitpunkt ist, ob der Kongress das Geld nutzt, um den Krieg gegen Iran zu begrenzen.",
+   "details": [
+    "Der Senat hat am Montag mit ersten Verfahrensabstimmungen begonnen; diskutiert wird ein Übergangshaushalt bis etwa März. Demokraten wollen damit Druck auf Präsident Trump ausüben, den Iran-Krieg zurückzufahren; umstritten sind zusätzliche Mittel für das Pentagon und Grenzen für weitere Militäreinsätze.",
+    "Auch einzelne Republikaner wie Senator Josh Hawley unterstützen, die Finanzierung offensiver Einsätze zu stoppen. Die republikanische Führung im Repräsentantenhaus lehnt es ab, dem Präsidenten so die Hände zu binden."
+   ],
+   "why": "Ein Shutdown würde US-Konjunkturdaten verzögern und die Märkte in einer ohnehin nervösen Woche zusätzlich verunsichern.",
+   "sources": [
+    {
+     "name": "USA Today",
+     "url": "https://www.yahoo.com/news/politics/articles/where-does-congress-stand-avoiding-211231379.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Sachsen-Anhalt",
+   "title": "Heute Ministerpräsidentenwahl in Magdeburg – SPD und Grüne stützen Zieschang",
+   "summary": "Der Landtag in Sachsen-Anhalt wählt heute einen neuen Ministerpräsidenten. AfD-Fraktionschef Ulrich Siegmund tritt gegen CDU-Innenministerin Tamara Zieschang und Linken-Fraktionschefin Eva von Angern an; SPD und Grüne unterstützen nun Zieschang.",
+   "details": [
+    "Neu seit gestern: SPD-Kandidatin Petra Grimm-Benne hat ihre Kandidatur zurückgezogen, damit sich die Stimmen gegen Siegmund bündeln. Der Landtag hat 83 Sitze: AfD 39, CDU 15, SPD, Grüne und Linke je 8, BSW 5. Das BSW will sich enthalten.",
+    "In den ersten beiden Wahlgängen sind 42 Stimmen nötig; Siegmund fehlen also drei Stimmen über seine Fraktion hinaus. Im dritten Wahlgang genügt die einfache Mehrheit, dann könnte die AfD mit ihren 39 Stimmen vorne liegen, falls sich die übrigen Stimmen aufteilen. Nach den ersten beiden Wahlgängen könnte der Landtag stattdessen seine Auflösung beschließen, was Neuwahlen bedeuten würde.",
+    "Der Verfassungsschutz des Landes stuft die AfD in Sachsen-Anhalt als gesichert rechtsextrem ein. In Magdeburg sind Gegendemonstrationen angekündigt, an denen sich auch SPD, Grüne und Linke beteiligen."
+   ],
+   "why": "Ein AfD-Ministerpräsident wäre eine Zäsur in der Bundesrepublik und könnte nach Spekulationen in der Union auch die Bundeskoalition belasten.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-ministerpraesidentenwahl-spd-und-gruene-stuetzen-zieschang/100275794.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s6",
+   "section": "deutschland",
+   "kicker": "Rente",
+   "title": "Rentenreform kommt erst 2027 ins Kabinett – als Gesamtpaket mit Kapitalrente",
+   "summary": "Die Koalition verschiebt den Kabinettsbeschluss zur Rentenreform ins nächste Jahr; Kanzler Merz wollte ihn noch vor Weihnachten. Das Paket soll nun zusammen mit der neuen Kapitalrente beschlossen werden, die weiter zum 1. Januar 2028 starten soll.",
+   "details": [
+    "Neu seit gestern: Nach Gesprächen im Kanzleramt zwischen Gesundheitsministerin Warken (CDU), Arbeitsminister Schweitzer (SPD) und Innenminister Dobrindt (CSU) gibt es keinen Beschluss vor Weihnachten. Damit geht die Koalition auf die Kritik der Jungen Union ein, die beide Teile gemeinsam verabschieden wollte.",
+    "Die Kapitalrente sieht vor, dass ab 2028 zunächst 0,5 %, später 2 % des Bruttolohns zusätzlich von Arbeitgebern und Beschäftigten am Kapitalmarkt angelegt werden. Die abschlagsfreie Rente nach 45 Beitragsjahren soll laut Eckpunkten künftig nur noch ein statt zwei Jahre vor dem regulären Rentenalter möglich sein, nach einer Übergangszeit bis 2047."
+   ],
+   "why": "Für Berufseinsteiger wie Mauritz ist vor allem die Kapitalrente wichtig: Sie würde einen Teil der Altersvorsorge automatisch am Aktienmarkt anlegen.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/deutschland/rente-reform-verschoben-schwarz-rote-koalition-100.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s7",
+   "section": "deutschland",
+   "kicker": "Steuern",
+   "title": "Karlsruhe entscheidet heute über die Verrechnung von Aktienverlusten",
+   "summary": "Das Bundesverfassungsgericht verkündet um 9:30 Uhr, ob Verluste aus Aktienverkäufen weiterhin nur mit Gewinnen aus Aktienverkäufen verrechnet werden dürfen. Der Bundesfinanzhof hält diese Sonderregel für verfassungswidrig.",
+   "details": [
+    "Bisher dürfen Anleger Verluste aus Aktien nicht mit anderen Kapitalerträgen wie Zinsen, Fondsgewinnen oder Dividenden verrechnen. Im Ausgangsfall wollte ein Ehepaar aus Schleswig-Holstein 4.819 € Aktienverlust aus dem Jahr 2012 mit rund 3.400 € anderen Kapitalerträgen verrechnen, was das Finanzamt ablehnte.",
+    "Der Bundesfinanzhof legte die Frage 2020 vor, weil er einen Verstoß gegen den Gleichheitssatz sieht. Karlsruhe kann die Regel für nichtig erklären, eine Frist für eine Neuregelung setzen oder sie bestätigen."
+   ],
+   "why": "Wer wie Mauritz ETFs hält, ist nicht direkt betroffen, denn ETF-Verluste sind bereits allgemein verrechenbar; ein Urteil würde aber Besitzer einzelner Aktien besserstellen.",
+   "sources": [
+    {
+     "name": "dpa (news.de)",
+     "url": "https://www.news.de/wirtschaft/860252809/karlsruhe-entscheidet-zu-aktienbesteuerung-worum-geht-es-bundesverfassungsgericht-news-der-dpa-aktuell-zu-verfassung-gesetz-prozess-gericht-und-finanzen/1/"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s8",
+   "section": "hessen",
+   "kicker": "Bahn",
+   "title": "Bahngipfel: Über 2 Mrd. € für Hessens Schienen – 2027 neue Großbaustellen",
+   "summary": "Die Bahn hat 2026 mehr als 2 Mrd. € in das hessische Schienennetz investiert, teilten Land und Bahn nach dem Bahngipfel in Wiesbaden mit. 2027 liegen die Schwerpunkte unter anderem auf der Main-Weser-Bahn, Fulda–Bebra und dem Kinzigtal.",
+   "details": [
+    "Ab August 2027 wird die Strecke Hanau–Fulda im Kinzigtal bis Anfang Februar 2028 generalsaniert, das heißt über Monate gebündelt erneuert und dafür weitgehend gesperrt. Arbeiten sind 2027 auch auf der Main-Weser-Bahn (Frankfurt–Friedberg–Gießen–Kassel), am Kasseler Knoten und auf der Schnellfahrstrecke Köln–Rhein/Main geplant.",
+    "Bei den Ausbauprojekten soll die Nordmainische S-Bahn einen 15-Minuten-Takt Frankfurt–Hanau ermöglichen, die Wallauer Spange (Baubeginn 2028) die Fahrzeit Wiesbaden–Flughafen auf 16 Minuten halbieren. Für den Frankfurter Fernbahntunnel soll 2027 die Vorzugsvariante feststehen. Verkehrsminister Mansoori schlug den Frankfurter Hauptbahnhof als Modellstandort für Zugangskontrollen vor."
+   ],
+   "why": "Für Pendler auf der Main-Weser-Bahn, etwa nach Friedberg, sind 2027 Einschränkungen zu erwarten; Details zu Sperrzeiten stehen noch aus.",
+   "sources": [
+    {
+     "name": "Land Hessen",
+     "url": "https://hessen.de/presse/bahn-investiert-zwei-milliarden-ins-schienennetz"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s9",
+   "section": "wirtschaft",
+   "kicker": "Märkte",
+   "title": "Fed-Sitzung beginnt – KI-Sorgen drücken die Nasdaq erneut",
+   "summary": "Die US-Notenbank Fed beginnt heute ihre zweitägige Sitzung; Anleger rechnen zu 95 % mit einer Zinserhöhung um 0,25 Punkte auf 4,00–4,25 % am Mittwoch. Am Montag fiel der Nasdaq 100 um 1,6 %, der S&P 500 um 1,0 % und der DAX um 0,5 %.",
+   "details": [
+    "Belastet haben erneut Zweifel am KI-Boom: Nvidia verlor 5,6 %, weil sich der Quartalsbericht verzögert und Lieferungen nach Taiwan auf die Einhaltung von US-Exportregeln geprüft werden. Infineon gab im DAX 3,5 % nach. Nach Bloomberg-Berechnungen dürften spezialisierte KI-Cloud-Anbieter bis 2030 rund 40 % weniger in Rechenleistung investieren als bisher erwartet.",
+    "Grund für die erwartete Zinserhöhung ist die hohe Inflation: Der Preisindex PCE lag im Oktober bei 3,8 %, für die US-Verbraucherpreise am Donnerstag wird rund 3,7 % erwartet. Präsident Trump fordert dagegen eine kräftige Zinssenkung. Wichtig wird, wie viele weitere Erhöhungen die Fed-Mitglieder für 2027 signalisieren; Terminmärkte preisen zwei ein.",
+    "In Asien erholten sich die Börsen am Dienstag leicht (Nikkei +0,2 %, Kospi +0,9 %), die US-Futures stiegen. Die Rendite zehnjähriger US-Staatsanleihen liegt bei 5,0 %."
+   ],
+   "why": "Das Welt-Portfolio ist stark von US-Technologiewerten abhängig; höhere Zinsen und Zweifel an KI-Gewinnen belasten es doppelt.",
+   "sources": [
+    {
+     "name": "dpa (Ariva)",
+     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-nasdaq-mit-weiterem-12233514"
+    },
+    {
+     "name": "AP",
+     "url": "https://www.wsls.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s10",
+   "section": "wirtschaft",
+   "kicker": "Autoindustrie",
+   "title": "Audi will laut Betriebsrat weitere 12.500 Stellen in Deutschland streichen",
+   "summary": "Audi plant nach Angaben des Gesamtbetriebsrats, zusätzlich zu den bereits vereinbarten 7.500 Stellen weitere 12.500 in Deutschland abzubauen. Zudem fordere das Management Lohnkürzungen von bis zu 20 %.",
+   "details": [
+    "Der Betriebsrat stellte die Zahlen auf einer Betriebsversammlung in Ingolstadt vor; Audi selbst hat sie weder bestätigt noch dementiert. Laut Betriebsrat will die Unternehmensleitung außerdem Tariferhöhungen dauerhaft aussetzen, die Arbeitszeit senken, die Erfolgsbeteiligung und eine Betriebsrente streichen. Betriebsratschef Jörg Schlagbauer sprach von einer „Operation Kahlschlag“.",
+    "Am selben Tag genehmigte der Aufsichtsrat ein eigenes Audi-Werk in den USA. Für das gefährdete Werk Neckarsulm sagte Audi ein E-Auto zu, wenn die Kosten dort deutlich und dauerhaft sinken."
+   ],
+   "why": "Der Fall zeigt, wie stark die deutsche Autoindustrie unter Kostendruck und Zöllen Produktion ins Ausland verlagert; das belastet Industriestandorte und Zulieferer.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/wirtschaft/unternehmen/audi-stellenabbau-gehalt-reduzierung-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s11",
+   "section": "tech",
+   "kicker": "Musk-Konzerne",
+   "title": "Tesla und SpaceX brechen Fusionsgespräche ab – Tesla-Aktie fällt um 10 %",
+   "summary": "Tesla und SpaceX haben ihre monatelangen Gespräche über einen Zusammenschluss beendet, weil sie sich nicht auf eine Bewertung einigen konnten. Die Tesla-Aktie verlor am Montag 10,4 %.",
+   "details": [
+    "Es wäre die größte Fusion der Geschichte gewesen: Tesla war vor der Nachricht an der Börse rund 1,6 Bio. $ wert, SpaceX rund 1,8 Bio. $. SpaceX gehört inzwischen auch die KI-Firma xAI. Beide Firmen hatten im Oktober Sonderausschüsse gebildet, in denen Elon Musk wegen möglicher Interessenkonflikte nicht saß; diese wurden nun aufgelöst.",
+    "Als Hürde galt neben dem Preis die Kontrolle: Musk hält bei SpaceX über 80 % der Stimmrechte, bei Tesla nur rund ein Fünftel der Aktien. Tesla hatte in den zwei Monaten zuvor auf Fusionshoffnungen fast 10 % zugelegt."
+   ],
+   "why": "Tesla ist eines der größten Unternehmen in Welt-ETFs; der Kurssturz kam zusammen mit den Nvidia-Verlusten und belastete das Portfolio zusätzlich.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.investing.com/news/stock-market-news/tesla-spacex-end-merger-talks-5070553"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Frankfurt: Vor einem Club in der Brönnerstraße nahe der Zeil wurde in der Nacht zum Sonntag ein 36-Jähriger nach einem Streit zweier Gruppen erstochen; der Täter ist flüchtig, die Polizei sucht Zeugen.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/panorama/mann-vor-club-in-frankfurter-innenstadt-getoetet-v1,frankfurt-toter-104.html"
+    }
+   ]
+  },
+  {
+   "text": "Frankreich: Nach monatelangen Schüler- und Studentenprotesten kündigt Premier Lecornu 60.000 neue Studienplätze und 100.000 zusätzliche Stipendien an, Kosten rund 2 Mrd. €; der größte Studierendenverband will die Proteste beenden.",
+   "sources": [
+    {
+     "name": "AFP",
+     "url": "https://de.nachrichten.yahoo.com/protesten-frankreich-stellt-mehr-studienpl%C3%A4tze-162808081.html"
+    }
+   ]
+  },
+  {
+   "text": "China: Die Exporte stiegen im November um 30 % zum Vorjahr, die Importe um 42 %; der Handelsüberschuss erreichte in elf Monaten 1,16 Bio. $, was den Druck aus den USA und der EU erhöht.",
+   "sources": [
+    {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/china/balance-of-trade/news/607655"
+    }
+   ]
+  },
+  {
+   "text": "Pharma: Eli Lilly legte neue Studiendaten zum Abnehmwirkstoff Retatrutid und ein Aktienrückkaufprogramm vor; die Aktie stieg leicht.",
+   "sources": [
+    {
+     "name": "dpa (Ariva)",
+     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-nasdaq-mit-weiterem-12233514"
+    }
+   ]
+  },
+  {
+   "text": "Umwelt: In Abu Dhabi beginnt heute die dreitägige UN-Wasserkonferenz mit mehr als 7.000 Teilnehmern, ausgerichtet von den Emiraten und Senegal.",
+   "sources": [
+    {
+     "name": "dpa (news.de)",
+     "url": "https://www.news.de/panorama/860252821/8-dezember-2026-news-themen-des-tages-was-passiert-heute-in-deutschland-und-der-welt-das-ist-heute-am-08-12-2026-wichtig-in-den-nachrichten-aus-politik-wirtschaft-sport-und-co/1/"
+    }
+   ]
+  },
+  {
+   "text": "Fußball: In der Champions League empfängt Bayern München heute Slavia Prag, RB Leipzig spielt bei Manchester United (jeweils 21 Uhr).",
+   "sources": [
+    {
+     "name": "dpa (news.de)",
+     "url": "https://www.news.de/panorama/860252821/8-dezember-2026-news-themen-des-tages-was-passiert-heute-in-deutschland-und-der-welt-das-ist-heute-am-08-12-2026-wichtig-in-den-nachrichten-aus-politik-wirtschaft-sport-und-co/1/"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Asien und US-Futures erholen sich leicht, doch vor dem Fed-Entscheid am Mittwoch und mit den Nvidia-Unsicherheiten dürften Anleger zurückhaltend bleiben.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neg",
+    "label": "Leicht schwächer",
+    "text": "Eine erwartete Fed-Erhöhung, die US-Inflation am Donnerstag, der drohende US-Shutdown am Freitag und Nvidias offener Quartalsbericht sprechen eher für Druck auf die KI-lastigen US-Werte.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "neg",
+   "label": "Abgabedruck bei Tech",
+   "text": "Seit Freitag verloren der Nasdaq 100 rund 4 % und der S&P 500 rund 2,5 %, getrieben von Zweifeln an KI-Gewinnen, Nvidias Problemen und dem Tesla-Kurssturz; der DAX hielt sich mit 25.799 Punkten besser. Der Euro-Dollar-Kurs blieb bei rund 1,087 stabil, das Welt-Portfolio dürfte daher in Euro ähnlich nachgegeben haben.",
+   "sources": [
+    {
+     "name": "dpa (Ariva)",
+     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-nasdaq-mit-weiterem-12233514"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Steigende Leitzinsen bei US-Inflation um 3,7 % und zehnjährige Renditen um 5 % machen hoch bewertete Tech-Aktien weniger attraktiv; dazu kommen Zweifel an den KI-Investitionen.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Entscheidend ist, ob die KI-Investitionen Gewinne bringen und ob sich Iran-Konflikt und Ölpreis beruhigen; gelingt das, gilt eine Erholung als möglich, sonst drohen weitere Bewertungsabschläge.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Der Ölpreis ist von über 93 $ auf rund 89,50 $ je Barrel Brent gefallen, was den Inflationsdruck etwas mindert.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.wsls.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+     }
+    ]
+   },
+   {
+    "text": "Weniger KI-lastige Märkte wie Europa halten sich besser; der DAX gewann in der Vorwoche knapp 2 %, was im breit gestreuten Portfolio einen Teil der US-Verluste abfedert.",
+    "sources": []
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Die Fed dürfte am Mittwoch zum zweiten Mal in diesem Jahr die Zinsen erhöhen; Terminmärkte erwarten 2027 zwei weitere Schritte.",
+    "sources": [
+     {
+      "name": "Kiplinger",
+      "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+     }
+    ]
+   },
+   {
+    "text": "Nvidia, einer der größten Werte im Portfolio, steht wegen verspätetem Quartalsbericht, Kontrollschwächen und geprüfter Taiwan-Lieferungen unter Druck.",
+    "sources": [
+     {
+      "name": "dpa (Ariva)",
+      "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-nasdaq-mit-weiterem-12233514"
+     }
+    ]
+   },
+   {
+    "text": "Ein möglicher US-Shutdown ab Samstag und die anhaltenden Angriffe auf Tanker bei Hormus erhöhen die Unsicherheit.",
+    "sources": []
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "−1,0 %",
+    "tone": "neg",
+    "note": "Mo., 7.223 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "−0,5 %",
+    "tone": "neg",
+    "note": "Mo., 25.799 Punkte"
+   },
+   {
+    "label": "Nasdaq 100",
+    "value": "−1,6 %",
+    "tone": "neg",
+    "note": "Mo., 26.454 Punkte"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,50 %",
+    "note": "Sitzung 17.12."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "3,75–4,00 %",
+    "note": "Entscheid Mi., 9.12."
+   },
+   {
+    "label": "Ölpreis Brent",
+    "value": "≈ 89,5 $",
+    "note": "je Barrel, Di. früh"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "MP-Wahl Sachsen-Anhalt; BVerfG zur Verlustverrechnung (9:30); Industrieproduktion; Thyssenkrupp; Fed-Sitzung beginnt"
+   },
+   {
+    "when": "Mi.",
+    "text": "Fed-Zinsentscheid (Erhöhung auf 4,00–4,25 % erwartet) und Pressekonferenz von Fed-Chef Warsh"
+   },
+   {
+    "when": "Do.",
+    "text": "US-Inflation für November; Huang-Anhörung im Geheimdienstausschuss des Repräsentantenhauses"
+   },
+   {
+    "when": "Fr.",
+    "text": "Frist für den US-Haushalt, sonst Shutdown; möglicher Gefangenenaustausch Russland–Ukraine bis Wochenende"
+   },
+   {
+    "when": "13. Dez.",
+    "text": "Fahrplanwechsel, rechte Rheinstrecke wieder im Regionalverkehr"
+   },
+   {
+    "when": "14. Dez.",
+    "text": "Spätester Termin der Knesset-Abstimmung über Eisenkots Regierung; G20-Gipfel in Miami (bis 15. Dez.)"
+   },
+   {
+    "when": "17. Dez.",
+    "text": "Zinsentscheid der EZB; EU-Gipfel in Brüssel (bis 18. Dez.)"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
