@@ -1,0 +1,503 @@
+{
+ "date": "2026-12-09",
+ "meta": {
+  "note": "Der Fed-Zinsentscheid fällt erst heute Abend (20 Uhr MEZ); Stand ist der frühe Morgen. MSCI-World-Schlusswert nicht ermittelbar. Einige Meldungen stützen sich auf Agenturtexte bei anderen Portalen. Keine Anlageberatung.",
+  "generated": "2026-12-09T06:51+01:00"
+ },
+ "glance": [
+  {
+   "text": "Erstmals regiert die AfD ein Bundesland: Der Landtag in Magdeburg wählte Ulrich Siegmund im zweiten Wahlgang mit 44 Stimmen, fünf mehr als die AfD-Fraktion hat.",
+   "story": "s4"
+  },
+  {
+   "text": "Scheitert der US-Haushalt bis Freitag, will Verteidigungsminister Hegseth die Militärhilfe für die Ukraine stoppen und Truppen aus Europa abziehen.",
+   "story": "s1"
+  },
+  {
+   "text": "Die Fed entscheidet heute Abend; erwartet wird eine Zinserhöhung um 0,25 Punkte auf 4,00 bis 4,25 %, weil die US-Inflation hoch bleibt.",
+   "story": "s8"
+  },
+  {
+   "text": "Karlsruhe kippt die Sonderregel für Aktienverluste: Bis Ende 2027 muss der Gesetzgeber die Verrechnung mit anderen Kapitalerträgen neu regeln.",
+   "story": "s5"
+  },
+  {
+   "text": "Katar macht Iran für den Angriff auf seinen Flüssiggastanker Umm Slal verantwortlich; Iran selbst legt das Land heute wegen Gasmangels still.",
+   "story": "s2"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "USA",
+   "title": "Shutdown-Drohung: Pentagon plant Ukraine-Hilfestopp und Abzug aus Europa",
+   "summary": "Findet der US-Kongress bis Freitag keine Einigung über den Haushalt, will Verteidigungsminister Pete Hegseth die gesamte Militärhilfe für die Ukraine stoppen und einen Teil der US-Truppen aus Europa abziehen. Präsident Trump drohte zudem mit dem Ende aller Auslandshilfe.",
+   "details": [
+    "Das geht aus einem Memo Hegseths an die Pentagon-Führung hervor, über das CBS berichtet. Wie viele der rund 80.000 in Europa stationierten US-Soldaten betroffen wären, nennt es nicht. Trump schrieb, im Fall eines Shutdowns würden US-Streitkräfte aus Asien, Europa, Afrika und anderen Regionen verlegt. Die republikanischen Vorsitzenden der Verteidigungsausschüsse, Wicker und Rogers, äußerten Bedenken.",
+    "Ein Shutdown ist der Stillstand von Bundesbehörden, wenn der Kongress kein Geld bewilligt; die Finanzierung läuft in der Nacht zum Samstag aus. Das Repräsentantenhaus legte am Dienstag einen Übergangshaushalt bis zum 19. März vor. Streitpunkt ist der Krieg gegen Iran: Die Demokraten wollen Pentagon-Mittel dafür auf Verteidigung beschränken; Senats-Mehrheitsführer Thune signalisierte Offenheit für Begrenzungen."
+   ],
+   "why": "Ein Ausfall der US-Hilfe würde die Ukraine mitten im Winter treffen, ein Truppenabzug die Sicherheitslage in Europa und Deutschland verändern; ob die Drohung vor allem Verhandlungsdruck ist, bleibt offen.",
+   "sources": [
+    {
+     "name": "NZZ",
+     "url": "https://nzz.ch/international/trump-droht-mit-truppenrueckzug-aus-europa-bei-us-shutdown-ld.10086461"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Iran",
+   "title": "Katar beschuldigt Iran des Angriffs auf LNG-Tanker – Iran ruft Gasnotstand aus",
+   "summary": "Katar macht Iran für den Treffer auf seinen Flüssiggastanker Umm Slal in der Straße von Hormus verantwortlich und behält sich Gegenmaßnahmen vor. Iran selbst hat für heute einen landesweiten Feiertag angeordnet, um Gas zu sparen.",
+   "details": [
+    "Der Tanker der katarischen Reederei Nakilat wurde am Sonntagabend von einem Geschoss getroffen und geriet in Brand; verletzt wurde niemand. Katar nannte den Angriff einen feindseligen Akt, der Golf-Kooperationsrat forderte den UN-Sicherheitsrat zum Handeln auf. Bemerkenswert ist das, weil Katar bisher zwischen Iran und den USA vermittelt. Irans Revolutionsgarden meldeten zudem weitere Minentreffer bei Öltankern, unabhängig bestätigt ist das nicht.",
+    "Den Feiertag begründet die Regierung mit Grippewelle und Gasmangel. Die Gasversorgung leidet unter Angriffen auf die Infrastruktur seit Kriegsbeginn im Februar; nach Angaben der staatlichen Gasgesellschaft fehlen an Spitzentagen bis zu 300 Mio. Kubikmeter täglich. In Saudi-Arabien verletzte ein Drohnenangriff der Huthi-Miliz auf eine Tankstelle vier Arbeiter."
+   ],
+   "why": "Angriffe auf LNG-Tanker treffen den Weltmarkt für Flüssiggas, aus dem auch Europa Gas bezieht; der Ölpreis Brent liegt mit rund 90 $ weiter hoch.",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/qatar-condemns-iranian-attack-on-its-lng-tanker-in-gulf-3015623"
+    },
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/iran-declares-wednesday-public-holiday-to-conserve-fuel-3015652"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Russische Angriffe verursachen Stromausfälle – Selenskyj sorgt sich um Zusammenhalt",
+   "summary": "Russische Angriffe haben am Dienstag in Dnipro und Tschernihiw Hunderttausende Menschen vom Strom abgeschnitten. Präsident Selenskyj sagte, er fürchte, dass die Moral der Bevölkerung in diesem Winter nicht hält und das Land gespalten werden könnte.",
+   "details": [
+    "Seit September greift Russland verstärkt Städte und die Energieversorgung an; Moskau und Kiew bestreiten jeweils, gezielt Zivilisten anzugreifen. In einem Interview mit einer finnischen Zeitung sagte Selenskyj, er habe seit dem Treffen der Koalition der Willigen in Berlin keinen direkten Kontakt mehr zu Trump gehabt. Die Präsenz von US-Truppen in Europa nannte er entscheidend für die Abschreckung Russlands.",
+    "Die US-Gesandten Kushner und Witkoff verhandeln nach Reuters-Angaben mit dem Kreml über den Abschluss eines großen Gefangenenaustauschs."
+   ],
+   "why": "Die Äußerungen fallen mit der US-Drohung zusammen, die Militärhilfe zu stoppen; die Ukraine ist im Winter besonders auf Luftabwehr und Energiehilfe angewiesen.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://kfgo.com/2026/12/08/zelenskiy-says-he-is-worried-about-public-morale-through-a-tough-winter/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s4",
+   "section": "deutschland",
+   "kicker": "Sachsen-Anhalt",
+   "title": "Ulrich Siegmund ist erster AfD-Ministerpräsident – mit Stimmen aus anderen Fraktionen",
+   "summary": "Der Landtag in Magdeburg hat AfD-Fraktionschef Ulrich Siegmund im zweiten Wahlgang mit 44 von 83 Stimmen zum Ministerpräsidenten gewählt. Damit führt die AfD erstmals ein Bundesland, obwohl ihre Fraktion nur 39 Sitze hat.",
+   "details": [
+    "Im ersten Wahlgang fehlte Siegmund mit 41 Stimmen eine Stimme zur absoluten Mehrheit; CDU-Kandidatin Tamara Zieschang erhielt 26, Linken-Kandidatin Eva von Angern 10 Stimmen. Der zweite Wahlgang folgte nach einer Pause sofort. Die Wahl ist geheim; wer aus CDU, BSW oder anderen Fraktionen für Siegmund stimmte, ist unklar. Vereidigt wurde er während eines Feueralarms, Linke und Grüne hatten den Saal verlassen.",
+    "Siegmund ernannte acht Minister, alle Männer, darunter den früheren Berliner CDU-Finanzsenator Peter Kurth für Finanzen und Wirtschaft. Es ist eine Minderheitsregierung, die für Gesetze Stimmen anderer Fraktionen braucht. Der Verfassungsschutz des Landes stuft die AfD als rechtsextremistisch ein. Nach Medienberichten wollen zehn Länder ein AfD-Verbotsverfahren prüfen lassen.",
+    "Kanzler Merz sprach von einer tiefen Zäsur, die Institutionen seien wehrhaft. Verteidigungsminister Pistorius (SPD) sagte, das Ergebnis dürfe die Bundeskoalition nicht belasten. Die Grünen fordern, Siegmund nicht zur Ministerpräsidentenkonferenz am Donnerstag einzuladen. In Magdeburg und in mehreren hessischen Städten protestierten Tausende, in Frankfurt rund 700 Menschen."
+   ],
+   "why": "Die Wahl verändert die Lage im Bundesrat und belastet das Verhältnis von CDU und SPD im Bund; offen ist, wie die AfD-Regierung ohne eigene Mehrheit Gesetze und einen Haushalt durchbringt.",
+   "sources": [
+    {
+     "name": "NZZ",
+     "url": "https://www.nzz.ch/deutschland/politik/wahl-in-sachsen-anhalt-ulrich-siegmund-ist-deutschlands-erster-afd-ministerpraesident-ld.10085488"
+    },
+    {
+     "name": "Landtag LSA",
+     "url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Steuern",
+   "title": "Verfassungsgericht kippt Sonderregel für Aktienverluste",
+   "summary": "Das Bundesverfassungsgericht hält es für verfassungswidrig, dass Verluste aus Aktienverkäufen nur mit Gewinnen aus Aktienverkäufen verrechnet werden dürfen. Der Gesetzgeber muss bis Ende 2027 eine Neuregelung schaffen, bis dahin gilt die alte Regel weiter.",
+   "details": [
+    "Wer heute mit Aktien Verlust macht, kann ihn nicht mit Zinsen, Fondserträgen oder Gewinnen aus Zertifikaten verrechnen. Das verstößt nach Ansicht des Zweiten Senats gegen den Gleichheitssatz des Grundgesetzes: Aktien, Aktienfonds und Aktienzertifikate seien vergleichbaren Verlustrisiken ausgesetzt.",
+    "Vorgelegt hatte den Fall der Bundesfinanzhof im Jahr 2020. Ein Ehepaar wollte rund 4.800 € Aktienverluste aus 2012 mit anderen Kapitalerträgen verrechnen. Die bisherige Regel darf nur noch auf Kapitalerträge bis Ende 2027 angewendet werden."
+   ],
+   "why": "Nach einer Neuregelung könnten Anleger Aktienverluste breiter verrechnen und so Steuern sparen; für ETF-Sparpläne ändert sich bis dahin nichts.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/steuern-verfassungsgericht-kippt-beschraenkte-verrechnung-von-aktienverlusten/100275574.html"
+    },
+    {
+     "name": "t-online",
+     "url": "https://www.t-online.de/finanzen/aktuelles/id_101566588/aktienverluste-verfassungsgericht-erklaert-steuerregelung-fuer-ungueltig.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s6",
+   "section": "hessen",
+   "kicker": "Frankfurt",
+   "title": "Frankfurt droht 2027 ein Defizit von 325 Mio. € – trotz Rekord-Gewerbesteuer",
+   "summary": "Die Stadt Frankfurt rechnet für 2027 mit einem Haushaltsloch von rund 325 Mio. €, obwohl sie Rekordeinnahmen von etwa 3,4 Mrd. € aus der Gewerbesteuer erwartet. Kämmerin Susanne Serke (CDU) nennt den Entwurf in dieser Form nicht genehmigungsfähig.",
+   "details": [
+    "Die geplanten Ausgaben steigen um mehr als eine halbe Milliarde Euro; Einnahmen und Ausgaben übersteigen erstmals 6 Mrd. €. Fast die Hälfte entfällt auf Bildung und Soziales, rund 1,27 Mrd. € sind für Investitionen etwa in Schulen vorgesehen. Auch 2026 fällt das Defizit mit rund 380 Mio. € deutlich höher aus als die geplanten 93 Mio. €.",
+    "Eine Haushaltskommission soll verbindliche Sparvorschläge machen, alle Dezernate müssen kürzen. Teure Großprojekte wie der Neubau der Städtischen Bühnen und eine Multifunktionshalle stehen nicht im Entwurf. Die Stadtverordneten beraten ihn am Donnerstag, beschlossen werden soll im März; die Rücklage wäre bis 2028 aufgebraucht."
+   ],
+   "why": "Für Bürger könnten Kürzungen bei freiwilligen Leistungen oder höhere Gebühren folgen; konkrete Maßnahmen sind noch nicht benannt.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/politik/rekordeinnahmen-reichen-nicht-aus-frankfurt-hat-ein-loch-im-haushalt-von-325-millionen-v1,haushalt-frankfurt-108.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "hessen",
+   "kicker": "Rundfunk",
+   "title": "Landtag beschließt neues hr-Gesetz: Eine Radiowelle fällt bis 2030 weg",
+   "summary": "Der hessische Landtag hat neue Vorgaben für den Hessischen Rundfunk beschlossen: Bis 2030 muss der hr ein weiteres Radioprogramm einstellen, das Gehalt der Intendanz wird gedeckelt.",
+   "details": [
+    "Welches Programm wegfällt, ist offen; der hr betreibt derzeit hr1, hr2-kultur, hr3 und hr4 sowie Gemeinschaftsprogramme mit SWR und SR. Künftige Intendanten dürfen nicht mehr verdienen als ein hessischer Minister, rund 210.000 € brutto im Jahr. Rundfunkrat und Verwaltungsrat erhalten mehr Kontrollrechte, die Berichterstattung soll ausgewogen und unparteiisch sein.",
+    "CDU, SPD und FDP stimmten zu, AfD und Grüne enthielten sich. Die Grünen kritisieren, Medienpolitik werde zum Kulturkampf; der Journalistenverband DJV befürchtet weniger regionale Berichterstattung."
+   ],
+   "why": "Hessen geht beim Sparen über den bundesweiten Reformstaatsvertrag hinaus, der alle vier hr-Wellen erlaubt hätte.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/politik/landtag/landtag-beschliesst-neue-vorgaben-fuer-den-hr--eine-radiowelle-faellt-weg-v1,verabschiedung-hr-gesetz-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s8",
+   "section": "wirtschaft",
+   "kicker": "Zinsen",
+   "title": "Fed entscheidet heute – Zinserhöhung auf 4,00 bis 4,25 % erwartet",
+   "summary": "Die US-Notenbank Fed gibt heute um 20 Uhr MEZ ihren Zinsentscheid bekannt; Terminmärkte rechnen zu rund 96 % mit einer Erhöhung um 0,25 Punkte auf 4,00 bis 4,25 %. Am Dienstag erholten sich die US-Börsen leicht, der S&P 500 stieg um 0,5 %.",
+   "details": [
+    "Grund ist die hartnäckige Inflation: Die von der Fed bevorzugte Kerninflation (PCE ohne Energie und Lebensmittel) stieg im Oktober auf 3,3 %, den höchsten Stand seit drei Jahren. Fed-Gouverneur Waller wirbt sogar für 0,5 Punkte. Wichtig sind auch die neuen Zinsprognosen der Notenbanker; erwartet werden zwei weitere Erhöhungen 2027. Fed-Chef Kevin Warsh spricht um 20:30 Uhr.",
+    "Microsoft trieb die Erholung am Dienstag mit einem Plus von 4 %, die Nasdaq gewann 0,8 %. Der DAX schloss dagegen 0,2 % tiefer bei 25.759 Punkten. Am Morgen deuten die US-Futures auf leichte Verluste, in Asien gaben Japan, Südkorea und Taiwan nach."
+   ],
+   "why": "Höhere US-Zinsen machen vor allem hoch bewertete Tech-Aktien weniger attraktiv, die im Welt-Portfolio stark gewichtet sind; am Donnerstag folgen die US-Inflationsdaten für November.",
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/economy/policy/articles/wednesday-fed-rate-hike-could-120228701.html"
+    },
+    {
+     "name": "AP",
+     "url": "https://www.news4jax.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s9",
+   "section": "wirtschaft",
+   "kicker": "Konjunktur",
+   "title": "Deutsche Industrieproduktion fällt im Oktober um 2,8 % – Autobau bricht ein",
+   "summary": "Die Produktion im produzierenden Gewerbe ist im Oktober um 2,8 % zum Vormonat gesunken; Ökonomen hatten Stagnation erwartet. Die Autoindustrie produzierte 12,3 % weniger.",
+   "details": [
+    "Der September wurde auf ein Plus von 1,2 % nach oben korrigiert. Neben der Autobranche wirkten Konkurrenz aus China, US-Zölle und niedrige Rheinpegel, die Zulieferungen erschwerten. Der Maschinenbau legte dagegen um 2,5 % zu.",
+    "Nach Angaben der DIHK liegt die Produktion auf dem tiefsten Stand seit der Corona-Pandemie. Mehrere Ökonomen halten ein Schrumpfen der Wirtschaft im vierten Quartal für möglich; für 2027 setzen manche auf Aufträge aus Rüstung und Infrastruktur."
+   ],
+   "why": "Die Schwäche betrifft vor allem Autohersteller und Zulieferer, die bereits Stellen abbauen; für ein weltweit gestreutes Portfolio spielt der deutsche Anteil nur eine kleine Rolle.",
+   "sources": [
+    {
+     "name": "WiWo",
+     "url": "https://www.wiwo.de/unternehmen/auto/konjunktur-schwache-autobranche-belastet-die-deutsche-industrieproduktion/100275921.html"
+    },
+    {
+     "name": "Destatis",
+     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_426_421.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s10",
+   "section": "tech",
+   "kicker": "KI-Regulierung",
+   "title": "Microsoft fordert Gesetz, das gefährliche KI-Modelle stoppen kann",
+   "summary": "Microsoft-Präsident Brad Smith fordert den US-Kongress auf, bis Mitte 2027 ein KI-Sicherheitsgesetz zu beschließen, das dem Staat erlaubt, die Veröffentlichung zu gefährlicher KI-Modelle zu verhindern. KI entgleite zunehmend der Kontrolle, schreibt er.",
+   "details": [
+    "Vorgeschlagen werden staatliche Tests der leistungsfähigsten Modelle vor ihrer Veröffentlichung, gesetzliche Grenzen für besonders gefährliche Fähigkeiten, Meldepflichten bei schweren KI-Vorfällen binnen 72 Stunden und Kundenprüfungen bei Cloud-Anbietern. Eine Behörde soll ähnlich wie die Arzneimittelaufsicht FDA Standards setzen. Kleinere und offen verfügbare Modelle sollen ausgenommen sein.",
+    "Die Trump-Regierung lehnt KI-Regulierung bisher ab und argumentiert, sie nütze China. Die Microsoft-Aktie stieg am Dienstag um rund 4 %."
+   ],
+   "why": "Dass einer der größten KI-Anbieter selbst strengere Regeln fordert, verändert die Debatte in Washington; ein Gesetz gilt unter der jetzigen Regierung dennoch als unsicher.",
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s11",
+   "section": "tech",
+   "kicker": "Cloud",
+   "title": "EU stellt Cloud-Dienste von Amazon und Microsoft unter strengere Regeln",
+   "summary": "Die EU-Kommission hat Amazons AWS und Microsofts Azure als erste Cloud-Dienste zu sogenannten Gatekeepern nach dem Gesetz über digitale Märkte (DMA) erklärt. Sie müssen nun zusätzliche Wettbewerbspflichten erfüllen.",
+   "details": [
+    "Gatekeeper sind Plattformen, die so mächtig sind, dass Kunden kaum ausweichen können; sie dürfen eigene Angebote etwa nicht bevorzugen und müssen den Wechsel zu Konkurrenten erleichtern. Beide Konzerne haben sechs Monate Zeit, die Regeln umzusetzen.",
+    "Amazon hält die Entscheidung für falsch und will vor EU-Gerichten klagen. Microsoft kritisiert, dass Google Cloud nicht erfasst wird; die Marktanteile liegen laut Microsoft bei 26 % für AWS, 19 % für Azure und 16 % für Google."
+   ],
+   "why": "Für Unternehmen in Europa könnte der Wechsel zwischen Cloud-Anbietern einfacher und günstiger werden.",
+   "sources": [
+    {
+     "name": "EU-Kommission",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act"
+    },
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Israel: Der amtierende Premier Netanjahu ruft für heute zu einer Kundgebung vor der Knesset gegen die geplante Regierung von Gadi Eisenkot auf; die Vertrauensabstimmung muss bis 14. Dezember stattfinden.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster"
+    }
+   ]
+  },
+  {
+   "text": "Schweiz: Der Ständerat hat das Stromabkommen mit der EU, Teil des neuen Vertragspakets, mit 21 zu 19 Stimmen abgelehnt; nun entscheidet der Nationalrat.",
+   "sources": [
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/schweiz/teil-des-pakets-schweiz-eu-nach-marathondiskussion-staenderat-lehnt-stromabkommen-mit-eu-ab"
+    }
+   ]
+  },
+  {
+   "text": "Cyberangriffe: Munich Re und ihre Tochter Ergo haben nach einem Hackerangriff ihre Onlinedienste tagelang abgeschaltet und fahren sie schrittweise wieder hoch; auch Nestlé meldet einen Cybersicherheitsvorfall.",
+   "sources": [
+    {
+     "name": "dpa (onvista)",
+     "url": "https://www.onvista.de/news/2026/12-08-hackerangriff-auf-munich-re-und-ergo-geschaeft-laeuft-grundsaetzlich-weiter-0-10-26588570"
+    }
+   ]
+  },
+  {
+   "text": "Luftfahrt: Der Branchenverband IATA erwartet für 2027 einen Gewinn der Fluggesellschaften von 13,9 Mrd. $, mehr als ein Drittel weniger als 2026.",
+   "sources": [
+    {
+     "name": "dpa-AFX (Ariva)",
+     "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-vom-08-12-2026-15-15-uhr-12234526"
+    }
+   ]
+  },
+  {
+   "text": "Porsche ruft weltweit mehr als 51.000 Fahrzeuge der Modelle 911 und Panamera zurück, weil eingeklemmte Kabel den Airbag auslösen könnten; in Deutschland sind 7.637 Autos betroffen.",
+   "sources": [
+    {
+     "name": "dpa-AFX (Ariva)",
+     "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-vom-08-12-2026-15-15-uhr-12234526"
+    }
+   ]
+  },
+  {
+   "text": "Fußball: Bayern München verlor in der Champions League zu Hause überraschend 3:5 gegen Slavia Prag; heute spielt Borussia Dortmund gegen Inter Mailand (21 Uhr).",
+   "sources": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/fussball/championsleague/abwehr-debakel-des-fc-bayern-gegen-slavia-prag,spielbericht-bayern-muenchen-slavia-prag-100.html"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neg",
+    "label": "Leicht schwächer",
+    "text": "US-Futures liegen am Morgen rund 0,4 bis 0,5 % im Minus und Asien gibt nach; der Fed-Entscheid fällt erst am Abend, bis dahin dürften Anleger vorsichtig bleiben.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Fed-Entscheid und Zinsprognosen, die US-Inflation am Donnerstag und die Shutdown-Frist am Freitag können die Kurse in beide Richtungen bewegen; die Lage ist unklar.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "neg",
+   "label": "Tech-Druck, leichte Erholung",
+   "text": "Nach deutlichen Verlusten der Tech-Werte in den Vortagen (Nasdaq 100 am Montag −1,6 %) wegen Zweifeln an KI-Gewinnen und Nvidias Problemen erholten sich die US-Börsen am Dienstag leicht (S&P 500 +0,5 %, Nasdaq +0,8 %). Der DAX gab leicht nach, der Euro blieb bei rund 1,086 $ stabil.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.news4jax.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+    },
+    {
+     "name": "dpa-AFX (finanzen.at)",
+     "url": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-schluss-dax-schwachelt-vor-zinsentscheidung-in-den-usa-1036833489"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Steigende US-Leitzinsen und zehnjährige US-Renditen um 5 % belasten hoch bewertete Tech-Aktien; dazu kommen Zweifel an den KI-Investitionen und die Risiken am Golf.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Entscheidend ist, ob die Inflation nachlässt, die KI-Investitionen Gewinne bringen und sich der Iran-Konflikt beruhigt; dann gilt eine Erholung als möglich, sonst drohen weitere Abschläge.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Software- und Tech-Werte erholten sich am Dienstag, angeführt von Microsoft mit rund 4 % Plus; das zeigt, dass Anleger nach den Verlusten wieder zugreifen.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.news4jax.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+     }
+    ]
+   },
+   {
+    "text": "Der Euro-Dollar-Kurs ist mit rund 1,086 $ stabil, sodass Kursbewegungen in den USA im Euro-Portfolio nicht zusätzlich verstärkt werden.",
+    "sources": []
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Die Fed dürfte heute die Zinsen erhöhen, die Kerninflation liegt bei 3,3 %; Fed-Gouverneur Waller wirbt sogar für einen größeren Schritt.",
+    "sources": [
+     {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/wednesday-fed-rate-hike-could-120228701.html"
+     }
+    ]
+   },
+   {
+    "text": "Nvidia, einer der größten Werte im Portfolio, bleibt wegen des verspäteten Quartalsberichts und der Kongress-Befragungen von Chef Jensen Huang unter Druck.",
+    "sources": [
+     {
+      "name": "Bloomberg (Swissinfo)",
+      "url": "https://swissinfo.ch/eng/asian-stocks-decline,-bonds-steady-in-runup-to-fed:-markets-wrap/92509541"
+     }
+    ]
+   },
+   {
+    "text": "Ein möglicher US-Shutdown ab Samstag und die Angriffe auf Öl- und Gastanker am Golf erhöhen die Unsicherheit und halten den Ölpreis bei rund 90 $.",
+    "sources": []
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "+0,5 %",
+    "tone": "pos",
+    "note": "Di., 7.257 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "−0,2 %",
+    "tone": "neg",
+    "note": "Di., 25.759 Punkte"
+   },
+   {
+    "label": "Nasdaq-100-Futures",
+    "value": "−0,5 %",
+    "tone": "neg",
+    "note": "Mi. früh"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,50 %",
+    "note": "Sitzung 17.12."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "3,75–4,00 %",
+    "note": "Entscheid heute, 20 Uhr"
+   },
+   {
+    "label": "Ölpreis Brent",
+    "value": "≈ 90,5 $",
+    "note": "je Barrel, Mi. früh"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "Fed-Zinsentscheid (20 Uhr MEZ) und Pressekonferenz von Fed-Chef Warsh; Kundgebung vor der Knesset"
+   },
+   {
+    "when": "Do.",
+    "text": "US-Inflation für November (14:30 Uhr); Ministerpräsidentenkonferenz; Frankfurter Haushaltsentwurf im Stadtparlament"
+   },
+   {
+    "when": "Fr.",
+    "text": "Frist für den US-Haushalt, sonst Shutdown ab Samstag"
+   },
+   {
+    "when": "13. Dez.",
+    "text": "Fahrplanwechsel, rechte Rheinstrecke wieder im Regionalverkehr"
+   },
+   {
+    "when": "14. Dez.",
+    "text": "Spätester Termin für die Knesset-Abstimmung über Eisenkots Regierung; G20-Gipfel in Miami (bis 15. Dez.)"
+   },
+   {
+    "when": "17. Dez.",
+    "text": "Zinsentscheid der EZB; EU-Gipfel in Brüssel (bis 18. Dez.)"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
