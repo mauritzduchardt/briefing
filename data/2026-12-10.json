@@ -1,0 +1,554 @@
+{
+ "date": "2026-12-10",
+ "meta": {
+  "note": "Einige Seiten (u. a. NZZ, Tagesschau, CNBC) waren nicht abrufbar; mehrere Meldungen stützen sich daher auf Nachrichtenagenturen (AP, dpa) über Partnerseiten.",
+  "generated": "2026-12-10T07:08+01:00"
+ },
+ "glance": [
+  {
+   "text": "Die Knesset stimmt heute über die Minderheitsregierung von Gadi Eisenkot ab; bei einer Mehrheit wäre Netanjahu sofort abgelöst.",
+   "story": "s1"
+  },
+  {
+   "text": "Die Fed hat den Leitzins auf 4,00 bis 4,25 % erhöht und stellt für 2027 weitere Erhöhungen in Aussicht; US-Futures geben nach.",
+   "story": "s10"
+  },
+  {
+   "text": "Das US-Repräsentantenhaus hat einen Übergangshaushalt beschlossen, im Senat scheiterte ein Paket am Streit über den Iran-Krieg; Frist ist Freitag.",
+   "story": "s2"
+  },
+  {
+   "text": "Der Bundestag hat die Widerspruchslösung bei der Organspende beschlossen: Ab 2030 gilt als Spender, wer nicht widerspricht.",
+   "story": "s5"
+  },
+  {
+   "text": "Putin will ganz Saporischschja erobern, US-Außenminister Rubio nennt Selenskyj „undankbar“ und sieht kein baldiges Kriegsende.",
+   "story": "s3"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Israel",
+   "title": "Knesset stimmt heute über Eisenkots Regierung ab – Netanjahu droht die Ablösung",
+   "summary": "Das israelische Parlament entscheidet heute ab 16:30 Uhr MEZ über eine Minderheitsregierung unter Gadi Eisenkot. Erhält sie eine einfache Mehrheit, wird Eisenkot sofort vereidigt und löst den geschäftsführenden Premier Benjamin Netanjahu ab.",
+   "details": [
+    "Eisenkots Bündnis besteht aus fünf Parteien: seiner Partei Jaschar, Jesch Atid, Jisrael Beitenu, den Demokraten und dem ultraorthodoxen Vereinigten Thora-Judentum, das im Gegenzug Regelungen zur Wehrdienstbefreiung strenggläubiger Männer erhält. Nach Berechnungen der Times of Israel dürften mindestens 58 Abgeordnete zustimmen und 49 bis 50 dagegen stimmen.",
+    "Zur Mehrheit von 61 der 120 Sitze reicht es nicht; die Regierung ist auf Enthaltungen bzw. Duldung arabisch geprägter Parteien angewiesen. Einzelne Abgeordnete aus Jaschar und dem Thora-Judentum gelten als unsicher.",
+    "Netanjahu bezeichnet das Bündnis als „Regierung des Desasters“. Vor der Knesset protestierten am Mittwochabend etwa 1.000 seiner Anhänger; er selbst sprach per Video. Bei der Wahl im Oktober hatte keine Partei eine Mehrheit erzielt."
+   ],
+   "why": "Ein Regierungswechsel nach mehr als neun Monaten Krieg mit Iran könnte Israels Kurs in der Region verändern; eine Minderheitsregierung ohne eigene Mehrheit gilt allerdings als instabil.",
+   "sources": [
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "USA",
+   "title": "US-Haushalt: Repräsentantenhaus stimmt zu, Senat blockiert – Streit um Iran-Krieg",
+   "summary": "Das Repräsentantenhaus hat mit 344 zu 74 Stimmen einen Übergangshaushalt bis 19. März beschlossen. Im Senat scheiterte ein größeres Paket der Republikaner mit 45 zu 50 Stimmen; ohne Einigung bis Freitagnacht droht ein Shutdown.",
+   "details": [
+    "Ein Shutdown bedeutet, dass Teile der Bundesverwaltung mangels Haushalt den Betrieb einstellen. Im Senat sind für den Haushalt 60 Stimmen nötig, die Republikaner brauchen also Demokraten. Diese verlangen, dass bereits bewilligtes Geld nicht für Angriffe auf Iran verwendet werden darf, solange der Kongress sie nicht erlaubt.",
+    "Strittig ist auch die Höhe zusätzlicher Pentagon-Mittel: Die Demokratin Tammy Duckworth zeigt sich offen für rund 48 Mrd. $ zum Auffüllen von Waffenbeständen, Republikaner rechnen mit eher 100 Mrd. $. Mehrheitsführer Thune erwägt, den Entwurf des Repräsentantenhauses zu übernehmen oder eine Überbrückung von etwa einer Woche zu beschließen.",
+    "Präsident Trump und Verteidigungsminister Hegseth haben angekündigt, bei einem Shutdown die Ukraine-Hilfe zu stoppen und Truppen aus Europa abzuziehen."
+   ],
+   "why": "Gelingt bis Freitag keine Einigung, wären Ukraine-Hilfe und US-Truppenpräsenz in Europa unmittelbar betroffen; mit dem Beschluss des Repräsentantenhauses liegt aber ein Ausweg auf dem Tisch.",
+   "sources": [
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/business/2026/12/09/house-votes-avert-shutdown-senate-still-pursuing-separate-plan/"
+    },
+    {
+     "name": "Spectrum News",
+     "url": "https://spectrumlocalnews.com/nc/triad/politics/2026/12/09/house-cr-vote"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Putin will ganz Saporischschja erobern – Rubio nennt Selenskyj „undankbar“",
+   "summary": "Russlands Präsident Putin hat angekündigt, die gesamte Region Saporischschja einnehmen zu wollen; sein Generalstabschef meldet die Eroberung der Stadt Orichiw, was ukrainische Karten widerlegen. US-Außenminister Rubio sieht den Krieg „nicht kurz vor einer Lösung“.",
+   "details": [
+    "Generalstabschef Gerassimow sagte, russische Truppen bereiteten einen Sturm auf die Großstadt Saporischschja vor. Die ukrainische Kartenplattform DeepState und das US-Institut ISW zeigen Orichiw weiter unter ukrainischer Kontrolle; CIA-Chef Ratcliffe spricht von einer strategischen Pattsituation und erwartet ernsthafte Verhandlungen frühestens im Frühjahr 2027.",
+    "Rubio reagierte auf Selenskyjs Aussage im Magazin Politico, die US-Regierung wolle keinen ukrainischen Sieg. Das sei „undankbar“, die USA hätten mehr geholfen als jedes andere Land. Die US-Vermittler Kushner und Witkoff wollen bis Weihnachten einen großen Gefangenenaustausch erreichen."
+   ],
+   "why": "Die Spannungen zwischen Kiew und Washington fallen mit der Drohung zusammen, die US-Hilfe bei einem Shutdown zu stoppen; Europa müsste dann mehr Last tragen.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://euronews.com/2026/12/09/russia-vows-to-seize-all-of-zaporizhzhia-as-us-pushes-for-peace-talks"
+    },
+    {
+     "name": "AP (Boston Globe)",
+     "url": "https://www.bostonglobe.com/2026/12/09/nation/rubio-calls-zelensky-ungrateful-offers-grim-view-talks-russia-ukraine-war/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s4",
+   "section": "welt",
+   "kicker": "Iran",
+   "title": "USA verschärfen Iran-Sanktionen – Angriffe auf Schiffe weiten sich aus",
+   "summary": "Das US-Finanzministerium hat 11 Personen und 21 Firmen eines Netzwerks sanktioniert, das iranisches Öl an der US-Seeblockade vorbei transportiert haben soll. Iran greift inzwischen auch Schiffe im Golf von Oman an, außerhalb der Straße von Hormus.",
+   "details": [
+    "Finanzminister Bessent kündigte für die kommenden 100 Tage eine „Abrechnung“ an. Die USA blockieren seit Juli iranische Ölexporte; laut Washington hat Iran seit Ende August kein Öl mehr auf Schiffe verladen. Der Rial ist auf rund 3 Mio. je Dollar gefallen, am Mittwoch blieben Behörden wegen Gasmangels und einer Grippewelle geschlossen.",
+    "Nach Angaben des Schifffahrts-Lagezentrums JMIC griff Iran in zwei Wochen sechs Schiffe im Golf von Oman an, wo Tanker Ladung umschlagen, um Hormus zu umgehen. Das Zentrum hob die Gefahrenstufe an; einige Tanker drehten ab."
+   ],
+   "why": "Die Ausweitung der Angriffe gefährdet die Umwege, über die die Golfstaaten Öl und Flüssiggas exportieren; der Ölpreis Brent liegt mit knapp 90 $ weiter hoch.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target"
+    },
+    {
+     "name": "Bloomberg (Insurance Journal)",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Organspende",
+   "title": "Bundestag beschließt Widerspruchslösung bei der Organspende",
+   "summary": "Wer einer Organspende zu Lebzeiten nicht widerspricht, gilt künftig nach dem Tod als möglicher Spender. Der Bundestag stimmte mit 359 zu 226 Stimmen bei 10 Enthaltungen für einen fraktionsübergreifenden Gesetzentwurf; die Regel soll ab 2030 gelten.",
+   "details": [
+    "Bisher gilt die Entscheidungslösung: Organe dürfen nur entnommen werden, wenn der Verstorbene oder die Angehörigen zugestimmt haben. Künftig muss ein Widerspruch, etwa im seit 2024 bestehenden Online-Register, vor jeder Entnahme geprüft werden. Vorher sind Informationskampagnen geplant.",
+    "Im vergangenen Jahr spendeten in Deutschland 985 Menschen nach ihrem Tod Organe, rund 8.200 Schwerkranke standen Ende 2025 auf Wartelisten. Ein ähnlicher Vorstoß war 2020 im Bundestag gescheitert. Kritiker wie der CDU-Abgeordnete Michael Brand sagen, Schweigen dürfe nicht als Zustimmung gelten."
+   ],
+   "why": "Jeder Erwachsene sollte bis 2030 entscheiden und gegebenenfalls widersprechen; die Befürworter erhoffen sich deutlich mehr Spenderorgane.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/gesundheit-bundestag-stimmt-fuer-widerspruchsloesung-bei-organspenden/100275585.html"
+    },
+    {
+     "name": "Bundestag",
+     "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s6",
+   "section": "deutschland",
+   "kicker": "SPD",
+   "title": "Manuela Schwesig kandidiert für den SPD-Vorsitz",
+   "summary": "Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig will als Teil einer Doppelspitze SPD-Vorsitzende werden. Sie begründet das mit dem Erstarken der AfD, deren Kandidat Siegmund am Dienstag Ministerpräsident in Sachsen-Anhalt wurde.",
+   "details": [
+    "Gewählt wird auf einem Parteitag im Januar in Bremen; dort wird auch entschieden, ob es eine Einzel- oder Doppelspitze gibt. Schwesig gilt als sehr wahrscheinlich gewählt und will Ministerpräsidentin bleiben.",
+    "Der bisherige Parteichef und Finanzminister Lars Klingbeil hat noch nicht erklärt, ob er erneut antritt; in der Partei gibt es Unzufriedenheit mit ihm. Der frühere Arbeitsminister Hubertus Heil hatte seine Kandidatur bereits erklärt. Klingbeil spricht von einer „neuen Teamaufstellung“."
+   ],
+   "why": "Als Parteichefin säße Schwesig im Koalitionsausschuss; sie hat die schwarz-rote Koalition und Kanzler Merz wiederholt kritisiert, was die Abstimmung in der Regierung erschweren könnte.",
+   "sources": [
+    {
+     "name": "Tagesspiegel",
+     "url": "https://www.tagesspiegel.de/politik/manuela-schwesig-kandidiert-fur-den-spd-parteivorsitz-16389762.html"
+    },
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/deutschland/manuela-schwesig-spd-parteivorsitz-kandidatur-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "deutschland",
+   "kicker": "Spritpreise",
+   "title": "Koalition will die 12-Uhr-Regel an Tankstellen zum Jahreswechsel abschaffen",
+   "summary": "Tankstellen dürfen ihre Preise seit April nur einmal täglich um 12 Uhr erhöhen. Union und SPD wollen diese Regel zum 1. Januar wieder streichen, weil sie die Preise nicht gesenkt habe und die Kontrolle aufwendig sei.",
+   "details": [
+    "Eine Studie des Forschungsinstituts ZEW ergab, dass die Marge bei Superbenzin nach Einführung im Schnitt um rund 6 Cent je Liter stieg. Die Länder gingen Tausenden Verstößen nach; ADAC und freie Tankstellen begrüßen das Aus.",
+    "Die Änderung hängt am Gesetz für den Spritpreisdeckel, der ab Januar gelten soll, nach Plänen der Koalition für vier statt drei Monate. Der Tankrabatt läuft Ende Dezember aus. Der Bundestag könnte noch diese Woche entscheiden, danach muss der Bundesrat zustimmen."
+   ],
+   "why": "Für Autofahrer ändert sich im Januar einiges: Der Rabatt fällt weg, dafür greift der Preisdeckel; Preiserhöhungen wären dann wieder jederzeit erlaubt.",
+   "sources": [
+    {
+     "name": "WiWo",
+     "url": "https://www.wiwo.de/politik/deutschland/12-uhr-regel-beim-tanken-koalition-will-aus-zum-jahreswechsel/100276330.html"
+    },
+    {
+     "name": "Tagesspiegel",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-tankstellen-koalition-will-12-uhr-regel-beim-tanken-wieder-abschaffen-16385519.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s8",
+   "section": "hessen",
+   "kicker": "Landespolitik",
+   "title": "Landtag beschließt Hessens Haushalt 2027 mit 1,6 Mrd. € neuen Schulden",
+   "summary": "Der hessische Landtag hat mit den Stimmen von CDU und SPD den Haushalt für 2027 beschlossen: rund 41,7 Mrd. € Ausgaben, davon 1,6 Mrd. € über neue Kredite, etwa 300 Mio. € weniger als 2026.",
+   "details": [
+    "Größter Posten ist Bildung mit 6,5 Mrd. € und mehr Lehrerstellen; für Polizei sind rund 1,6 Mrd. € vorgesehen, für Kommunen 7,5 Mrd. € im Finanzausgleich. Finanzminister Alexander Lorz (CDU) will die Zahl der Landesbediensteten vor allem in der Verwaltung auf 161.500 senken; Polizei, Lehrkräfte und Justiz sind ausgenommen.",
+    "AfD, Grüne und FDP stimmten dagegen. Die Grünen werfen der Regierung Kürzungen bei Kitas, Schulen und Hochschulen vor, die FDP sieht ein strukturelles Ausgabenproblem."
+   ],
+   "why": "Das Land setzt auf Personalabbau in der Verwaltung und Rücklagen; für Kommunen wie Frankfurt, die selbst Defizite erwarten, bleibt der Spielraum eng.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/politik/hessischer-haushalt-fuer-2027-wo-investiert-und-wo-gespart-werden-soll-v1,haushalt-land-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s9",
+   "section": "hessen",
+   "kicker": "Rechenzentren",
+   "title": "Rechenzentrum in Groß-Gerau für 2,5 Mrd. € endgültig geplatzt",
+   "summary": "Der Betreiber Vantage Data Centers hat seine Pläne für ein Rechenzentrum mit 160 Megawatt Leistung in Groß-Gerau zurückgezogen, kurz bevor das Stadtparlament erneut darüber abstimmen sollte. Er nennt fehlende Planungs- und Investitionssicherheit.",
+   "details": [
+    "Das Stadtparlament hatte das Projekt auf einer 14 Hektar großen Gewerbefläche im Februar abgelehnt; Kritiker verwiesen auf Größe und Umweltfolgen, Befürworter auf Millionen an Steuereinnahmen. Ein überarbeitetes, niedrigeres Konzept fand ebenfalls keine Mehrheit.",
+    "Rhein-Main ist der größte Rechenzentrumsstandort Deutschlands, wegen des hohen Strombedarfs wächst dort aber der Widerstand. Was mit der Fläche geschieht, ist offen."
+   ],
+   "why": "Der Fall zeigt den Konflikt zwischen dem Ausbau digitaler Infrastruktur, etwa für KI, und den Belastungen für Stromnetze und Kommunen in der Region.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/wirtschaft/rechenzentrum-in-gross-gerau-endgueltig-vom-tisch-investor-zieht-angebot-zurueck-v1,gross-gerau-rechenzentrum-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s10",
+   "section": "wirtschaft",
+   "kicker": "Zinsen",
+   "title": "Fed erhöht Leitzins auf 4,00 bis 4,25 % – weitere Schritte 2027 erwartet",
+   "summary": "Die US-Notenbank hat ihren Leitzins einstimmig um 0,25 Punkte angehoben, die zweite Erhöhung seit September. Die meisten Notenbanker rechnen für 2027 mit zwei bis drei weiteren Erhöhungen; die Börsen reagierten kaum, US-Futures geben am Morgen nach.",
+   "details": [
+    "Von 18 Fed-Mitgliedern erwarten neun 2027 zwei weitere Zinsschritte, acht drei und eines Senkungen. Die Inflation sehen sie Ende 2026 bei 3,7 %, die Kernrate ohne Energie und Lebensmittel bei 3,3 %; das Ziel von 2 % werde erst nach 2028 erreicht.",
+    "Fed-Chef Kevin Warsh sagte, man setze die Mittel gegen die Inflation ein, während die Wirtschaft nahe der Vollbeschäftigung sei. Präsident Trump hatte eine „gewaltige“ Senkung gefordert und Fed-Mitgliedern laut Berichten per E-Mail geschrieben.",
+    "S&P 500 und Dow schlossen nahezu unverändert, die Nasdaq stieg um 0,2 %. Heute um 14:30 Uhr folgen die US-Inflationsdaten für November."
+   ],
+   "why": "Höhere US-Zinsen belasten vor allem hoch bewertete Tech-Aktien, die im Welt-Portfolio stark gewichtet sind; die heutigen Inflationsdaten entscheiden mit über das Tempo weiterer Schritte.",
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/economy/policy/article/fed-raises-interest-rates-by-quarter-percentage-point-projects-at-least-2-more-hikes-next-year-205600290.html"
+    },
+    {
+     "name": "AP",
+     "url": "https://www.wsbtv.com/news/business/asian-stocks-climb/TYIJN2SOBM3L7OH3UXEVTVGW7U/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s11",
+   "section": "wirtschaft",
+   "kicker": "Konjunktur",
+   "title": "Deutsche Exporte sinken im Oktober um 2,1 % – stärker als erwartet",
+   "summary": "Die deutschen Ausfuhren sind im Oktober zum Vormonat um 2,1 % auf 138,2 Mrd. € gefallen, so stark wie seit über zwei Jahren nicht. Ökonomen hatten nur ein Minus von 0,1 % erwartet.",
+   "details": [
+    "Vor allem die Nachfrage aus anderen EU-Staaten und aus China ging zurück, die Importe stiegen leicht um 0,4 %. Bereits zuvor hatte das Statistische Bundesamt einen Rückgang der Industrieproduktion um 2,8 % gemeldet.",
+    "Die Wirtschaft war im dritten Quartal nur um 0,1 % gewachsen; hohe Energiepreise dämpfen den Konsum. Für das Gesamtjahr wird dank staatlicher Ausgaben für Infrastruktur und Verteidigung dennoch ein Wachstum von etwas über 1 % erwartet."
+   ],
+   "why": "Der schwache Start ins vierte Quartal trifft die exportabhängige Industrie; für ein weltweit gestreutes Portfolio spielt Deutschland nur eine kleine Rolle.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/konjunktur/konjunktur-deutsche-exporte-sinken-unerwartet-deutlich/100276257.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s12",
+   "section": "tech",
+   "kicker": "Nvidia",
+   "title": "Nvidia warnt vor möglichen hohen Strafen wegen Chiplieferungen über Taiwan",
+   "summary": "Nvidia hat seinen verspäteten Quartalsbericht kurz vor Fristende vorgelegt und warnt erstmals, dass erhebliche Strafen wegen möglicher Verstöße gegen US-Exportregeln „vernünftigerweise möglich“ seien. Es geht um Lieferungen an einen Kunden über Taiwan.",
+   "details": [
+    "Die US-Börsenaufsicht, das Justiz- und das Handelsministerium untersuchen, ob regulierte KI-Chips über Umwege nach China gelangten, außerdem Beziehungen von Konzernchef Jensen Huang. Eine Schätzung möglicher Verluste nennt Nvidia nicht. Kunden aus Taiwan standen im Quartal für rund 30 Mrd. $, mehr als ein Viertel des Umsatzes.",
+    "Huang erhält bis 2028 nur 1 $ Grundgehalt und keine Boni. Die Aktie stieg nachbörslich um gut 2 %, liegt seit Jahresbeginn aber rund 29 % im Minus."
+   ],
+   "why": "Nvidia gehört zu den größten Werten in Welt-ETFs; dass der Bericht vorliegt, nimmt etwas Unsicherheit, die Ermittlungen bleiben aber ein Risiko.",
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-000157919.html"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s13",
+   "section": "tech",
+   "kicker": "KI",
+   "title": "Google öffnet seinen KI-Assistenten für Firmen auch für Konkurrenzmodelle",
+   "summary": "Google bringt seinen „Gemini Agent“ für Unternehmen weltweit auf den Markt. Er wählt je nach Aufgabe selbst ein KI-Modell und kann neben Googles Gemini auch Claude von Anthropic nutzen; OpenAI-Modelle sollen ab 14. Dezember getestet werden.",
+   "details": [
+    "Der Assistent arbeitet in Google Workspace und kann an Microsoft 365, Salesforce und Slack angebunden werden. Zusätzlich startet Google „Minis“: spezialisierte KI-Helfer, die etwa Kundenbriefings vorbereiten oder Spesen erfassen und eigene Firmen-E-Mail-Adressen erhalten."
+   ],
+   "why": "Dass Google Modelle direkter Konkurrenten einbindet, zeigt, wie stark der Wettbewerb um KI im Firmenalltag ist; für Kunden steigt die Auswahl.",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Steuern: Kanzler Merz bietet der SPD an, zunächst nur einen Teil der Einkommensteuerreform zu beschließen, damit vor allem Familien ab 1. Januar 2027 entlastet werden; Streitpunkt bleiben Reichensteuer und Arbeitsmarktreformen.",
+   "sources": [
+    {
+     "name": "dpa-AFX (Investing)",
+     "url": "https://de.investing.com/news/general-news/merz-teil-der-steuerreform-kann-verabschiedet-werden-3805040"
+    }
+   ]
+  },
+  {
+   "text": "Kanada: Die Notenbank hat den Leitzins um 0,25 Punkte auf 2,75 % erhöht, um die hohe Inflation zu bekämpfen.",
+   "sources": [
+    {
+     "name": "dpa-AFX (onvista)",
+     "url": "https://www.onvista.de/news/2026/12-09-dpa-afx-ueberblick-konjunktur-vom-09-12-2026-17-00-uhr-0-10-26589593"
+    }
+   ]
+  },
+  {
+   "text": "Ausbildung: Die Zahl neuer Ausbildungsverträge ist um 3,5 % auf 459.459 gesunken, in Industrie und Handel um 6,6 %; Betriebe boten 25.300 Lehrstellen weniger an.",
+   "sources": [
+    {
+     "name": "dpa-AFX (onvista)",
+     "url": "https://www.onvista.de/news/2026/12-09-dpa-afx-ueberblick-konjunktur-vom-09-12-2026-17-00-uhr-0-10-26589593"
+    }
+   ]
+  },
+  {
+   "text": "Hessen: Das Referendariat für angehende Lehrkräfte wird ab 2027 von 21 auf 18 Monate verkürzt; die Opposition kritisiert den Schritt.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/politik/hessen-verkuerzt-referendariat-fuer-angehende-lehrkraefte-v3,referendariats-reform-hessen-100.html"
+    }
+   ]
+  },
+  {
+   "text": "Schweiz: Die Bundesversammlung hat Marco Chiesa (SVP) mit 132 Stimmen als Nachfolger von Guy Parmelin in die Landesregierung gewählt.",
+   "sources": [
+    {
+     "name": "Tages-Anzeiger",
+     "url": "https://www.tagesanzeiger.ch/nachfolge-guy-parmelin-wer-wird-neuer-svp-bundesrat-7-468921088293"
+    }
+   ]
+  },
+  {
+   "text": "Fußball: Borussia Dortmund gewann in der Champions League 2:1 gegen Inter Mailand, Maximilian Beier traf in der Nachspielzeit; der BVB ist Sechster der Ligaphase.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/sport/fussball-champions-league/fussball-champions-league-dortmund-inter-mailand-100.html"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neg",
+    "label": "Leicht schwächer",
+    "text": "US-Futures liegen nach dem Fed-Signal weiterer Zinserhöhungen am Morgen rund 0,6 bis 0,8 % im Minus, während Asien fester ist; die US-Inflation um 14:30 Uhr kann den Tag drehen.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Inflationsdaten, die Shutdown-Frist am Freitag und der EZB-Entscheid am 17. Dezember können die Kurse in beide Richtungen bewegen; eine klare Richtung ist nicht erkennbar.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "neu",
+   "label": "Schwankend nach Tech-Verlusten",
+   "text": "Nach deutlichen Tech-Verlusten zu Wochenbeginn (Nasdaq 100 am Montag −1,6 %) erholten sich die US-Börsen am Dienstag und hielten sich nach dem Fed-Entscheid nahezu unverändert. Der DAX stieg am Mittwoch um 0,8 % auf 25.975 Punkte.",
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-dow-p-500-futures-042457925.html"
+    },
+    {
+     "name": "Aktiencheck",
+     "url": "https://aktiencheck.de/artikel/was-macht-der-dax-morgen-nach-dem-fed-zinsentscheid-10-dezember-2026"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Die Fed stellt für 2027 weitere Zinserhöhungen in Aussicht und zehnjährige US-Renditen liegen knapp unter 5 %; das belastet hoch bewertete Tech-Aktien.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Entscheidend ist, ob die Inflation nachlässt, KI-Investitionen Gewinne bringen und sich die Lage am Golf beruhigt; dann gilt eine Erholung als möglich, sonst drohen weitere Abschläge.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Broadcom übertraf mit 35,4 Mrd. $ Quartalsumsatz die Erwartungen und stellte für das nächste Quartal 38,7 Mrd. $ in Aussicht; das stützt die Hoffnung auf anhaltende KI-Nachfrage.",
+    "sources": [
+     {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-dow-p-500-futures-042457925.html"
+     }
+    ]
+   },
+   {
+    "text": "Asiens Börsen legten am Donnerstag zu, angeführt von Chipwerten (Kospi +2 %, Nikkei +0,9 %), und der DAX schloss am Mittwoch fester.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.wsbtv.com/news/business/asian-stocks-climb/TYIJN2SOBM3L7OH3UXEVTVGW7U/"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Die Mehrheit der Fed-Mitglieder erwartet 2027 zwei bis drei weitere Zinserhöhungen; im September war die Hälfte noch von keiner Erhöhung ausgegangen.",
+    "sources": [
+     {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/article/fed-raises-interest-rates-by-quarter-percentage-point-projects-at-least-2-more-hikes-next-year-205600290.html"
+     }
+    ]
+   },
+   {
+    "text": "Software-Werte stehen unter Druck: Adobe fiel nachbörslich um mehr als 4,5 %, weil der Ausblick für 2027 wegen KI-Konkurrenz enttäuschte; Nvidia warnt vor möglichen Strafen.",
+    "sources": [
+     {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-dow-p-500-futures-042457925.html"
+     }
+    ]
+   },
+   {
+    "text": "Ein möglicher US-Shutdown ab Samstag und Angriffe auf Tanker am Golf erhöhen die Unsicherheit und halten den Ölpreis bei knapp 90 $.",
+    "sources": []
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "±0,0 %",
+    "note": "Mi., 7.258 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "+0,8 %",
+    "tone": "pos",
+    "note": "Mi., 25.975 Punkte"
+   },
+   {
+    "label": "Nasdaq-100-Futures",
+    "value": "≈ −0,8 %",
+    "tone": "neg",
+    "note": "Do. früh, ungefähr"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,50 %",
+    "note": "Sitzung 17.12."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "4,00–4,25 %",
+    "note": "nächste Sitzung Ende Jan."
+   },
+   {
+    "label": "Ölpreis Brent",
+    "value": "≈ 89,7 $",
+    "note": "je Barrel, Do. früh"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "US-Inflation (14:30 Uhr); Knesset-Abstimmung (ab 16:30 Uhr); Ministerpräsidentenkonferenz; Haushaltsentwurf im Römer"
+   },
+   {
+    "when": "Fr.",
+    "text": "Frist für den US-Haushalt, sonst Shutdown ab Samstag"
+   },
+   {
+    "when": "13. Dez.",
+    "text": "Fahrplanwechsel, rechte Rheinstrecke wieder im Regionalverkehr"
+   },
+   {
+    "when": "14. Dez.",
+    "text": "G20-Gipfel in Miami (bis 15. Dez.)"
+   },
+   {
+    "when": "17. Dez.",
+    "text": "Zinsentscheid der EZB; EU-Gipfel in Brüssel (bis 18. Dez.)"
+   },
+   {
+    "when": "Januar",
+    "text": "SPD-Parteitag in Bremen mit Wahl der Parteispitze"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
