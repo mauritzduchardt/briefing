@@ -1,0 +1,549 @@
+{
+ "date": "2026-12-11",
+ "meta": {
+  "note": "Mehrere Qualitätsmedien (NZZ, Reuters, CNBC, Washington Post) waren nicht direkt abrufbar; Agenturmeldungen von AP und Reuters sind teils über Partnerseiten verlinkt.",
+  "generated": "2026-12-11T06:57+01:00"
+ },
+ "glance": [
+  {
+   "text": "Zins- und KI-Sorgen lassen die Wall Street einbrechen: S&P 500 −2,9 %, Dow −3,1 %; Asien folgt am Freitag mit Verlusten bis über 4 %.",
+   "story": "s10"
+  },
+  {
+   "text": "Gadi Eisenkot ist neuer Ministerpräsident Israels: Die Knesset bestätigte seine Minderheitsregierung mit 58 zu 50 Stimmen, Netanjahus Amtszeit endet.",
+   "story": "s1"
+  },
+  {
+   "text": "Ein US-Shutdown ist wohl abgewendet: Der Senat will heute den Übergangshaushalt bis März beschließen; das Repräsentantenhaus fordert zugleich ein Ende des Iran-Kriegs.",
+   "story": "s2"
+  },
+  {
+   "text": "Der EU-Gipfel zum nächsten Langzeithaushalt ist abgesagt, weil Spaniens geschäftsführender Premier nicht verhandeln will; neuer Anlauf in der zweiten Januarhälfte.",
+   "story": "s3"
+  },
+  {
+   "text": "Der Bundestag stimmt heute über die Pflegereform ab: Kinderlose zahlen ab Januar 4,5 % Pflegebeitrag, neue Pflegebedürftige erhalten weniger Zusatzleistungen.",
+   "story": "s5"
+  },
+  {
+   "text": "Die Bundeswehr soll um 150 Verbände wachsen; neuer Standort für Cyber-Verteidigung wird unter anderem Friedberg.",
+   "story": "s6"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Israel",
+   "title": "Knesset wählt Eisenkot zum Premier – Netanjahus Amtszeit endet",
+   "summary": "Das israelische Parlament hat die Minderheitsregierung von Gadi Eisenkot mit 58 zu 50 Stimmen bestätigt; Eisenkot und sein 23-köpfiges Kabinett wurden direkt vereidigt. Damit endet die Regierungszeit von Benjamin Netanjahu.",
+   "details": [
+    "Die Koalition aus sechs Parteien, darunter Yesh Atid, Yisrael Beiteinu und das ultraorthodoxe Vereinigte Torah-Judentum, hat keine eigene Mehrheit von 61 Sitzen. Sie kam durch, weil die acht Abgeordneten der arabischen Partei Ra'am zustimmten und die Vereinte Liste sich enthielt. Mehrere Abgeordnete aus dem eigenen Lager stimmten dagegen, darunter Ex-Premier Naftali Bennett.",
+    "Verteidigungsminister wird Avigdor Lieberman, Außenminister Ex-Premier Yair Lapid, Finanzministerin Liran Avisar Ben Horin als erste Frau in diesem Amt. Eisenkot, früher Generalstabschef der Armee, will Ultraorthodoxe, die nicht Vollzeit Tora studieren, zum Wehrdienst verpflichten, eine staatliche Untersuchungskommission zum 7. Oktober 2023 einsetzen und die Gesetze der Justizreform zurücknehmen.",
+    "Netanjahu wirft Eisenkot Wortbruch vor, weil er sich auf arabische Abgeordnete stützt, und kündigte an, die Regierung zu stürzen. Den 20-Punkte-Plan von US-Präsident Trump für Gaza will Eisenkot weiter umsetzen."
+   ],
+   "why": "Der Wechsel beendet eine lange Ära in Israel; weil die Regierung auf die Duldung arabischer Parteien angewiesen ist, gilt sie aber als instabil. In der Gaza-Politik setzt Eisenkot auf Kontinuität mit dem US-Plan.",
+   "sources": [
+    {
+     "name": "NZZ",
+     "url": "https://www.nzz.ch/international/gadi-eisenkot-loest-benjamin-netanyahu-als-israels-ministerpraesident-ab-ld.10089165"
+    },
+    {
+     "name": "JNS",
+     "url": "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "USA",
+   "title": "US-Shutdown wohl abgewendet – Repräsentantenhaus fordert Ende des Iran-Kriegs",
+   "summary": "Der Senat will heute den Übergangshaushalt des Repräsentantenhauses bis 19. März beschließen, nachdem Demokraten-Führer Schumer zugestimmt hat. Zudem hat das Repräsentantenhaus mit 213 zu 208 Stimmen eine Resolution verabschiedet, die Präsident Trump auffordert, den Krieg gegen Iran zu beenden.",
+   "details": [
+    "Mehrheitsführer John Thune gab sein größeres Haushaltspaket auf, das am Mittwoch mit 45 zu 50 Stimmen gescheitert war. Die Frist endet um Mitternacht Ortszeit (6 Uhr MEZ am Samstag); weil einzelne Senatoren das Verfahren verzögern können, fällt die Abstimmung womöglich erst kurz davor.",
+    "Der Übergangshaushalt enthält weder Geld für den Iran-Krieg noch die von Demokraten geforderten Einschränkungen. Veteranenbehörde, Militärbau und Parlament erhalten Geld für das ganze Haushaltsjahr, dazu kommen Mittel für Marine-Schiffbau sowie militärische Cyber- und KI-Programme.",
+    "Die Kriegsresolution ist die vierte dieser Art; vier Republikaner stimmten mit den Demokraten. Sie müsste auch den Senat passieren, der ähnliche Vorstöße bisher abgelehnt hat. Das Pentagon beziffert die bisherigen Kriegskosten auf rund 48,3 Mrd. $."
+   ],
+   "why": "Mit dem Übergangshaushalt wären die für einen Shutdown angedrohten Stopps der Ukraine-Hilfe und ein Teilabzug aus Europa vorerst vom Tisch; der Streit über den Iran-Krieg verschiebt sich ins neue Jahr.",
+   "sources": [
+    {
+     "name": "Newsmax",
+     "url": "https://www.yahoo.com/news/politics/articles/thune-scuttles-megabill-senate-votes-210824299.html"
+    },
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/house/4830536/house-passes-iran-war-powers-resolution-trump/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "EU",
+   "title": "EU-Haushaltsgipfel abgesagt – Einigung frühestens im Januar",
+   "summary": "EU-Ratspräsident António Costa hat den für nächste Woche geplanten Gipfel zum nächsten Langzeithaushalt der EU kurzfristig abgesagt. Spaniens geschäftsführender Premier Pedro Sánchez will nach seiner Wahlniederlage nicht verhandeln; die Gespräche sollen in der zweiten Januarhälfte stattfinden.",
+   "details": [
+    "Es geht um den mehrjährigen Finanzrahmen, also die Ausgabenobergrenzen der EU für die Jahre ab 2028. Sánchez verweist auf spanisches Recht, nach dem eine geschäftsführende Regierung keine Entscheidungen treffen darf, die ihre Nachfolger wesentlich binden. Wahlsieger Alberto Núñez Feijóo soll erst im Januar vereidigt werden.",
+    "Damit verzögern sich auch Gespräche über einen Kredit von 45 Mrd. € für die Ukraine, der mit dem Haushalt verknüpft war. Statt des Gipfels gibt es nur ein Abendessen mit Indiens Premier Narendra Modi. Kanzler Merz nannte die Verschiebung bedauerlich, aber verantwortungsvoll."
+   ],
+   "why": "Der Zeitplan wird enger: Damit EU-Fördergeld ab 2028 fließen kann, müssen 2027 die Umsetzungsregeln beschlossen werden. Frankreichs Präsident Macron hatte zuvor mit dem Ausstieg aus den Verhandlungen gedroht, falls es bis Monatsende keine Einigung gibt.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/international/eu-gipfel-eu-vertagt-entscheidung-ueber-haushalt-auf-januar/100276769.html"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s4",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Russische Raketen treffen Kiewer Brücke – Drohnen setzen Ölhafen Ust-Luga in Brand",
+   "summary": "Russland hat Kiew am Donnerstagabend mit ballistischen Raketen angegriffen und die Südbrücke über den Dnipro getroffen; drei Menschen wurden verletzt, Teile der Stadt waren ohne Wasser und Strom. In der Nacht brannte nach einem Drohnenangriff der russische Ostseehafen Ust-Luga.",
+   "details": [
+    "In Saporischschja wurden bei einem Angriff auf ein Wohngebiet 16 Menschen verletzt. Russland greift seit Wochen gezielt die Energieversorgung an, während der Ukraine Patriot-Abfangraketen fehlen.",
+    "Ust-Luga ist einer der größten russischen Häfen für den Export von Rohöl und Ölprodukten. Der Gouverneur des Gebiets Leningrad meldete 69 abgeschossene Drohnen; unabhängig überprüft ist das nicht.",
+    "Nach Angaben des Kyiv Independent ist zudem der Chef der ukrainischen Nationalbank zurückgetreten, mit Verweis auf ein angespanntes Verhältnis zu Präsident Selenskyj. Selenskyj und Frankreichs Präsident Macron wollen am 16. Dezember in Paris eine Koalition zur Abwehr ballistischer Raketen einberufen."
+   ],
+   "why": "Die Angriffe auf Energie und Brücken erhöhen im Winter den Druck auf die Bevölkerung; die Ukraine zielt ihrerseits auf Russlands Öleinnahmen.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://whtc.com/2026/12/10/russian-ballistic-missiles-attack-kyiv-hit-infrastructure-target-mayor-says/"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/fires-reported-at-russian-baltic-sea-port-near-chemical-plant-amid-overnight-drone-attacks/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Pflege",
+   "title": "Bundestag stimmt heute über Spargesetz für die Pflegeversicherung ab",
+   "summary": "Der Bundestag entscheidet heute über die Pflegereform von Gesundheitsminister Carsten Linnemann (CDU), die eine für 2027 erwartete Lücke von 7,6 Mrd. € weitgehend schließen soll. Kinderlose zahlen ab Januar 4,5 statt 4,2 % Pflegebeitrag; der Satz von 3,6 % für Eltern bleibt.",
+   "details": [
+    "Die Maßnahmen sollen 2027 rund 6,25 Mrd. € bringen, davon 3,3 Mrd. € über den höheren Zuschlag für Kinderlose. Zudem steigt die Beitragsbemessungsgrenze, also das Einkommen, bis zu dem Beiträge fällig werden, um 300 €. Für Engpässe kann der Bund zinslose Kredite bis 1,5 Mrd. € geben.",
+    "Union und SPD haben Einschnitte kurz vor der Abstimmung abgeschwächt: Die Verhinderungspflege, eine Ersatzpflege bei Ausfall der Angehörigen, bleibt mit Obergrenzen von 1.100 bis 3.000 € im Jahr. Den Entlastungsbetrag von 131 € im Monat behalten bisherige Bezieher bis Mitte 2028, neue Fälle erhalten ihn erst ab Pflegegrad 2. Die Punkteschwellen für die Pflegegrade 1 bis 3 steigen, das Pflegegeld wächst erst 2028 um 9 €.",
+    "Patientenschützer sprechen von einer herben Enttäuschung für die häusliche Pflege, der DGB vermisst Entlastung für Heimbewohner. Eine größere Reform soll 2027 folgen."
+   ],
+   "why": "Für Beitragszahler ohne Kinder wird es ab Januar teurer; wer neu pflegebedürftig wird, muss höhere Hürden für einen Pflegegrad nehmen und erhält weniger Zusatzleistungen.",
+   "sources": [
+    {
+     "name": "dpa",
+     "url": "https://de.nachrichten.yahoo.com/bundestag-erste-hilfe-f%C3%BCr-pflege-031505684.html"
+    },
+    {
+     "name": "Altenheim",
+     "url": "https://www.altenheim.net/pflegeneuordnungsgesetz-darueber-entscheidet-am-freitag-der-bundestag/"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s6",
+   "section": "deutschland",
+   "kicker": "Bundeswehr",
+   "title": "Pistorius plant 150 neue Verbände – Friedberg wird Bundeswehrstandort",
+   "summary": "Verteidigungsminister Boris Pistorius will die Bundeswehr in drei Jahren um 150 neue Verbände und Dienststellen erweitern und bis 2029 auf bis zu 230.000 Dienstposten bringen. Zu den neuen Standorten gehört Friedberg in der Wetterau.",
+   "details": [
+    "Ende Oktober zählte die Bundeswehr rund 190.600 Soldaten. Wachsen sollen 15 Standorte; neu entstehen zunächst Gütersloh, Ehra-Lessien, Emden, Sigmaringen und Friedberg. Geplant sind auch weitreichende Präzisionswaffen, unbemannte Systeme und KI-Unterstützung.",
+    "In Friedberg sollen Einheiten des Cyber- und Informationsraums stationiert werden, die Hackerangriffe abwehren und Desinformation bekämpfen. Schon im ersten Halbjahr 2027 zieht ein Heimatschutzbataillon mit rund 180 Soldaten in die früheren Ray Barracks, langfristig sollen es rund 700 sein. Auf dem 74 Hektar großen Gelände war ursprünglich ein neuer Stadtteil für 5.000 Menschen geplant. In Hessen wachsen außerdem Fritzlar und Stadtallendorf."
+   ],
+   "why": "Der Ausbau soll die Abschreckung gegenüber Russland stärken. In Friedberg bringt er mehrere hundert Soldaten in die Stadt und konkurriert mit den früheren Plänen für neuen Wohnraum.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/deutschland/bundeswehr-neuaufstellung-waffen-verbaende-100.html"
+    },
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/gesellschaft/bundeswehr-ausbau-in-hessen-friedberg-wird-standort-fuer-cyber-verteidigung-v1,bundeswehr-ausbau-hessen-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "deutschland",
+   "kicker": "Sachsen-Anhalt",
+   "title": "AfD-geführte Regierung in Sachsen-Anhalt verhängt Haushaltssperre",
+   "summary": "Einen Tag nach Amtsantritt hat Sachsen-Anhalts Finanzminister Peter Kurth (parteilos) eine Haushaltssperre verhängt: Das Land darf nur noch rechtlich zwingende Ausgaben leisten, Neueinstellungen sind gestoppt. Ministerpräsident Ulrich Siegmund (AfD) nennt das Land überschuldet.",
+   "details": [
+    "Kurth verweist auf einen absehbaren Fehlbetrag für 2026, nennt aber keine Summe. Freiwillige Leistungen dürfen nicht neu bewilligt werden, Ausnahmen sind im Einzelfall möglich. Siegmund kündigte einen Kassensturz an; der Wohlfahrtsverband Paritätischer sieht soziale Projekte akut bedroht.",
+    "Am Donnerstag nahm Siegmund erstmals an der Ministerpräsidentenkonferenz teil. Die anderen Länderchefs schließen eine politische Zusammenarbeit mit seiner Regierung aus, wollen in Sachfragen aber sachlich mit ihr umgehen. Für Samstag sind Proteste an rund 40 Orten bundesweit angekündigt."
+   ],
+   "why": "Die Sperre trifft vor allem Vereine sowie Sozial- und Kulturprojekte, die auf freiwillige Landesmittel angewiesen sind; wie lange sie gilt, hängt vom angekündigten Kassensturz ab.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-haushaltssperre-afd-100.html"
+    },
+    {
+     "name": "Berliner Zeitung",
+     "url": "https://www.berliner-zeitung.de/article/liveticker-zur-afd-regierung-in-sachsen-anhalt-finanzminister-verhaengt-haushaltssperre-10687678"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s8",
+   "section": "hessen",
+   "kicker": "Frankfurt",
+   "title": "Goethe-Uni: Studierende besetzen Hörsaal gegen Streichung von 60 Professuren",
+   "summary": "Studierende haben am Donnerstag den Hörsaal 4 auf dem Frankfurter Campus Westend besetzt. Sie protestieren gegen Pläne der Universitätsleitung, 60 Professuren zu streichen und die Zahl der Fachbereiche um neun zu verringern.",
+   "details": [
+    "Die Universität begründet die Kürzungen mit den Sparvorgaben des Hessischen Hochschulpakts, der Vereinbarung zwischen Land und Hochschulen über deren Grundfinanzierung. Seit Montag werden Lehrveranstaltungen bestreikt; zur Besetzung aufgerufen hatte das Bündnis „Unis gegen Krieg Frankfurt“, das sich auch gegen Rüstungskooperationen wendet.",
+    "Die Uni-Leitung erklärte, sie respektiere die Proteste und teile die Kritik an den Kürzungen, erwarte aber, dass andere Studierende ihre Veranstaltungen besuchen können. Am Abend lief die Besetzung noch, Polizei war nicht vor Ort. In Kassel hatte die Polizei im November eine Hörsaalbesetzung geräumt."
+   ],
+   "why": "Die Kürzungen verändern das Studienangebot an Hessens größter Universität; die Sparvorgaben des Hochschulpakts haben bereits im November Proteste in Frankfurt, Gießen und Kassel ausgelöst.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/panorama/proteste-gegen-sparplaene-studierende-besetzen-hoersaal-in-frankfurt-v1,hoersaal-besetzt-100.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s9",
+   "section": "hessen",
+   "kicker": "Grundsteuer",
+   "title": "Bundesfinanzhof bestätigt Hessens Grundsteuermodell",
+   "summary": "Der Bundesfinanzhof hält das hessische Grundsteuergesetz für verfassungsgemäß und hat die Klage einer Hauseigentümerin abgewiesen. Das seit 2025 geltende Flächen-Faktor-Modell bleibt damit bestehen.",
+   "details": [
+    "Hessen berechnet die Grundsteuer nicht nach dem Bundesmodell, sondern nach Grundstücks- und Gebäudefläche, Nutzung und einem Lagefaktor auf Basis der Bodenrichtwerte. Das Finanzamt setzt den Messbetrag fest, die Gemeinde multipliziert ihn mit ihrem Hebesatz.",
+    "Beispiel: 140 m² Wohnfläche auf 500 m² Grundstück ergeben einen Messbetrag von rund 56 €, bei einem Hebesatz von 400 % sind das etwa 224 € im Jahr. Geklagt hatte die Eigentümerin eines Zweifamilienhauses; das Hessische Finanzgericht hatte die Klage schon im Januar 2025 abgewiesen."
+   ],
+   "why": "Eigentümer und über die Nebenkosten auch Mieter müssen sich auf das bestehende Modell einstellen; wie hoch die Steuer ausfällt, bestimmt vor allem der Hebesatz der jeweiligen Gemeinde.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/wirtschaft/bundesfinanzhof-neuregelung-der-grundsteuer-in-hessen-ist-rechtmaessig-v3,bundesfinanzhof-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s10",
+   "section": "wirtschaft",
+   "kicker": "Börsen",
+   "title": "Kurssturz an der Wall Street: Dow verliert 1.587 Punkte, Asien folgt",
+   "summary": "Zinssorgen und Zweifel an der Finanzierung des KI-Booms haben am Donnerstag die US-Börsen einbrechen lassen: Der S&P 500 fiel um 2,9 %, der Dow Jones um 3,1 %. Am Freitag verloren in Asien der Nikkei 3 % und der koreanische Kospi 4,3 %.",
+   "details": [
+    "Auslöser war unter anderem die US-Inflation: Die Verbraucherpreise lagen im November 3,7 % über dem Vorjahr, die Kerninflation ohne Energie und Lebensmittel stieg auf 2,9 %. Das bestärkte die Erwartung weiterer Zinserhöhungen der Fed, die ihren Leitzins erst am Mittwoch angehoben hatte.",
+    "Zugleich fielen Tech-Werte: Nvidia verlor 5,5 %, während Konzernchef Jensen Huang erneut vor einem Kongressausschuss zu mutmaßlich nach China gelangten Chips aussagte; der Rechenzentrumsbetreiber Nscale stoppte ein Großprojekt (siehe Tech). Alle elf Branchen des S&P 500 gaben nach, der Index liegt nun rund 9,9 % unter seinem Rekord.",
+    "Der DAX schloss 1,4 % tiefer bei 25.605 Punkten, SAP verlor 3,4 %. Späte Indikationen deuteten auf weitere Abgaben zum Handelsstart am Freitag hin."
+   ],
+   "why": "Für Welt-ETFs mit hohem US- und Tech-Anteil ist das ein deutlicher Rückschlag; ein Minus von rund 10 % vom Hoch gilt an der Börse als Korrektur.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.wsls.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
+    },
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-12237770"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s11",
+   "section": "wirtschaft",
+   "kicker": "Welthandel",
+   "title": "EU macht Weg frei für Freihandelsabkommen mit Indien",
+   "summary": "Die EU-Staaten haben die Unterzeichnung des Freihandelsabkommens mit Indien genehmigt; Premier Modi soll es am 16. Dezember in Brüssel unterzeichnen. Indien öffnet seinen Markt damit für rund 97 % der heutigen EU-Exporte.",
+   "details": [
+    "Indien schafft Zölle auf 93 % der heutigen EU-Einfuhren ganz ab und senkt sie auf weitere 3,6 %; die EU öffnet sich für fast 99 % der Einfuhren aus Indien. Die meisten Senkungen gelten sofort, andere schrittweise über drei bis sieben Jahre. EU-Exporteure sollen rund 4 Mrd. € Zölle im Jahr sparen.",
+    "Der Handel umfasste 2025 rund 118 Mrd. € bei Waren und 67 Mrd. € bei Dienstleistungen. Politisch geeinigt hatten sich beide Seiten im Januar 2026. Nach der Unterzeichnung muss das Europäische Parlament zustimmen; der Rat erlaubte bereits eine vorläufige Anwendung."
+   ],
+   "why": "Für die exportabhängige deutsche Industrie öffnet sich einer der größten Wachstumsmärkte; in der EU gilt das Abkommen als Mittel, Abhängigkeiten von den USA und China zu verringern.",
+   "sources": [
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s12",
+   "section": "tech",
+   "kicker": "KI",
+   "title": "Finanzierung fehlt: Nscale stoppt Bau eines Rechenzentrums für Anthropic",
+   "summary": "Der Londoner KI-Cloud-Anbieter Nscale fährt den Bau eines großen Rechenzentrums in West Virginia herunter, weil die Finanzierung fehlt. Anthropic, Entwickler des KI-Assistenten Claude, hat zugesagt, dort über sechs Jahre 45 Mrd. $ für Rechenleistung auszugeben.",
+   "details": [
+    "Nscale baut Rechenzentren und vermietet deren Rechenleistung an KI-Firmen; Nvidia ist Investor. Das Unternehmen verhandelt über einen Überbrückungskredit mit Garantien von Nvidia und erwartet den Abschluss im ersten Quartal 2027, danach soll der Bau weitergehen.",
+    "Die Nachricht verstärkte Zweifel, ob sich der teure Ausbau der KI-Infrastruktur finanzieren lässt. Aktien ähnlicher Anbieter wie CoreWeave und Nebius fielen um 3 bis 6 %; Nvidia hatte bereits eingeräumt, dass Partner bei der Finanzierung Verzögerungen erleben."
+   ],
+   "why": "Der KI-Ausbau treibt seit Jahren die Kurse großer US-Tech-Werte und damit auch Welt-ETFs; Finanzierungsprobleme gelten deshalb als Risiko für die ganze Branche.",
+   "sources": [
+    {
+     "name": "AFP",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nscale-funding-squeeze-halts-giant-040414614.html"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-anthropic-data-center-160000050.html"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Spritpreise: Der Bundestag entscheidet heute über den Spritpreisdeckel, der ab 6. Januar staatliche Höchstpreise ermöglicht, und über das Aus der 12-Uhr-Regel; der Tankrabatt von knapp 17 Cent je Liter endet Ende Dezember.",
+   "sources": [
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ariva.de/news/bundestag-entscheidet-ueber-spritpreisdeckel-12238074"
+    }
+   ]
+  },
+  {
+   "text": "Verwaltung: Bund und Länder wollen die Schriftform im Behördenverkehr weitgehend durch E-Mail ersetzen; die digitale Brieftasche „D-You“ für Ausweis und Führerschein auf dem Smartphone soll Anfang Januar starten.",
+   "sources": [
+    {
+     "name": "Ad-hoc-News",
+     "url": "https://www.ad-hoc-news.de/politik/bund-laender-treffen-merz-kuendigt-d-you-ab-januar-an/70663675"
+    }
+   ]
+  },
+  {
+   "text": "Hessen: Im Landtag gibt es keine Mehrheit für die Prüfung eines AfD-Verbotsverfahrens, weil CDU und SPD in der Frage uneins sind.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/politik/landtag/cduspd-koalition-uneinig-keine-mehrheit-im-landtag-fuer-pruefung-eines-afd-verbotsverfahrens-v1,debatte-landtag-afd-verbot-100.html"
+    }
+   ]
+  },
+  {
+   "text": "Hessen: Das Land übernimmt ab 2027 die Betriebskosten von Frauenhäusern und Beratungsstellen, rund 30 Mio. € im Jahr; der Landtag beschloss das Gesetz mit den Stimmen von CDU und SPD.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/politik/mehr-schutz-vor-gewalt-land-uebernimmt-finanzierung-von-frauenhaeusern-v2,frauenhilfe-finanzierung-100.html"
+    }
+   ]
+  },
+  {
+   "text": "Versicherer: Munich Re erwartet für 2027 einen Gewinnrückgang, der aber geringer ausfällt als befürchtet; die Aktie stieg leicht, Siemens Energy verlor 2,6 %.",
+   "sources": [
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-12237770"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neg",
+    "label": "Schwächer",
+    "text": "Nach dem Kurssturz in New York fallen die Börsen in Asien um bis zu 5 %, späte Indikationen sehen den DAX rund 200 Punkte tiefer; die US-Futures geben nur leicht nach.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Ein abgewendeter US-Shutdown könnte stützen, EZB-Entscheid (17. Dez.) und großer Verfallstag (18. Dez.) dürften für Schwankungen sorgen; eine klare Richtung ist nicht erkennbar.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "neg",
+   "label": "Deutliche Verluste",
+   "text": "Nach der Zinserhöhung der Fed und hartnäckiger Inflation fiel der S&P 500 am Donnerstag um 2,9 % und liegt rund 10 % unter seinem Rekord; der DAX gab 1,4 % auf 25.605 Punkte ab. Besonders belastet sind KI- und Software-Werte.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.wsls.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
+    },
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-12237770"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Die Fed stellt für 2027 weitere Zinserhöhungen in Aussicht und die Kerninflation steigt; zusammen mit Zweifeln an der KI-Finanzierung belastet das hoch bewertete Tech-Aktien.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Entscheidend ist, ob die Inflation nachlässt, KI-Investitionen Gewinne bringen und sich die Lage am Golf beruhigt; nach einer Korrektur von rund 10 % gilt eine Erholung als möglich, aber nicht gesichert.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Broadcom übertraf die Erwartungen und legte gegen den Trend um 2 % zu; das zeigt, dass die Nachfrage nach KI-Chips weiter hoch ist.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.wsls.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
+     }
+    ]
+   },
+   {
+    "text": "Der Ölpreis sinkt (Brent −2,1 % auf 88,33 $) und Benzin wurde im November deutlich billiger, was die Inflation dämpft.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.wsls.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
+     }
+    ]
+   },
+   {
+    "text": "Ein US-Shutdown ist nach der Zustimmung der Demokraten zum Übergangshaushalt wohl abgewendet.",
+    "sources": [
+     {
+      "name": "Newsmax",
+      "url": "https://www.yahoo.com/news/politics/articles/thune-scuttles-megabill-senate-votes-210824299.html"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Die US-Kerninflation stieg im November auf 2,9 %; Anleger rechnen deshalb mit weiteren Zinserhöhungen der Fed im neuen Jahr.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.wsls.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
+     }
+    ]
+   },
+   {
+    "text": "Der Baustopp bei Nscale und Nvidias Ärger um Chiplieferungen nach China nähren Zweifel am KI-Boom, dem wichtigsten Kurstreiber der US-Tech-Werte.",
+    "sources": [
+     {
+      "name": "AFP",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nscale-funding-squeeze-halts-giant-040414614.html"
+     }
+    ]
+   },
+   {
+    "text": "Der Euro steigt leicht auf 1,077 $, was die in Dollar erzielten Gewinne des Portfolios in Euro etwas schmälert.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.wsls.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "−2,9 %",
+    "tone": "neg",
+    "note": "Do."
+   },
+   {
+    "label": "DAX",
+    "value": "−1,4 %",
+    "tone": "neg",
+    "note": "Do., 25.605 Punkte"
+   },
+   {
+    "label": "Nasdaq-100-Futures",
+    "value": "≈ −0,4 %",
+    "tone": "neg",
+    "note": "Do. spät, ungefähr"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,50 %",
+    "note": "Sitzung 17.12."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "4,00–4,25 %",
+    "note": "nächste Sitzung Ende Jan."
+   },
+   {
+    "label": "Ölpreis Brent",
+    "value": "≈ 88,3 $",
+    "tone": "neg",
+    "note": "je Barrel, Fr. früh"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "Bundestag: Pflegereform und Spritpreisdeckel; Fraport-Verkehrszahlen; US-Haushaltsfrist (6 Uhr MEZ am Samstag)"
+   },
+   {
+    "when": "14. Dez.",
+    "text": "G20-Gipfel in Miami (bis 15. Dez.)"
+   },
+   {
+    "when": "16. Dez.",
+    "text": "Unterzeichnung des EU-Indien-Freihandelsabkommens in Brüssel"
+   },
+   {
+    "when": "17. Dez.",
+    "text": "Zinsentscheid der EZB (der EU-Haushaltsgipfel ist abgesagt)"
+   },
+   {
+    "when": "18. Dez.",
+    "text": "Bundesrat zu Spritpreisdeckel und Energiegesetzen; großer Verfallstag an den Börsen"
+   },
+   {
+    "when": "Januar",
+    "text": "EU-Haushaltsgipfel (zweite Monatshälfte); SPD-Parteitag in Bremen"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
