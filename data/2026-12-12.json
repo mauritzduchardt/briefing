@@ -1,0 +1,588 @@
+{
+ "date": "2026-12-12",
+ "meta": {
+  "note": "Samstag: Die Börsen sind geschlossen, die Marktdaten stammen vom Freitag. MSCI-World-Schlusswert nicht ermittelbar. NZZ, Reuters und Tagesschau waren nicht direkt abrufbar; mehrere Meldungen stützen sich auf Agenturtexte (dpa, AP, AFP, Reuters) bei Partnerseiten. Keine Anlageberatung.",
+  "generated": "2026-12-12T07:05+01:00"
+ },
+ "glance": [
+  {
+   "text": "Bei zwei russischen Angriffen auf Busse in Saporischschja sind mindestens 25 Menschen getötet worden; heute ist dort Trauertag.",
+   "story": "s1"
+  },
+  {
+   "text": "Der US-Senat hat den Übergangshaushalt mit 82 zu 14 Stimmen beschlossen – ein Shutdown ist abgewendet, der Streit um den Iran-Krieg vertagt.",
+   "story": "s2"
+  },
+  {
+   "text": "Der Bundestag hat die Pflegereform beschlossen: Kinderlose zahlen ab Januar 4,5 statt 4,2 % Pflegebeitrag, Minijob-Arbeitgeber erstmals Beiträge.",
+   "story": "s5"
+  },
+  {
+   "text": "Der Ölpreis fiel am Freitag um 6 % auf 84,77 $ je Barrel, den tiefsten Stand seit August – Anleger setzen auf eine Entspannung im Iran-Krieg.",
+   "story": "s11"
+  },
+  {
+   "text": "Die Goethe-Uni zieht ihr Sparkonzept mit 60 gestrichenen Professuren zurück; heute ziehen zwei Gen-Z-Demos durch die Frankfurter Innenstadt.",
+   "story": "s8"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Russische Angriffe auf Busse in Saporischschja: mindestens 25 Tote",
+   "summary": "Russland hat am Freitag in der südostukrainischen Großstadt Saporischschja einen Stadtbus und einen Minibus getroffen; mindestens 25 Menschen starben, nach späteren ukrainischen Angaben 26. Präsident Selenskyj spricht von einem gezielten Angriff auf Zivilisten.",
+   "details": [
+    "Im Stadtbus starben nach Angaben von Militärgouverneur Mychajlo Semikin mindestens 20 Menschen, bereits am Morgen war ein Minibus mit mindestens fünf Toten getroffen worden. Insgesamt gab es Dutzende Verletzte. Für heute wurde in der Region Saporischschja ein Trauertag ausgerufen. Welche Waffe eingesetzt wurde, ist nicht bekannt; Russland äußerte sich zu den Bussen nicht.",
+    "Saporischschja liegt nahe der Front. Russlands Generalstabschef Gerassimow behauptet, die Armee stehe zwei Kilometer vor der Stadt, unabhängige Beobachter schätzen rund 20 Kilometer. Russland will die Gebietshauptstadt erobern. Parallel trafen russische Raketen erneut die Südbrücke in Kiew und eine Brücke in Dnipro.",
+    "Selenskyj sagte, Russland habe gewusst, was es treffe, und forderte, jede Verzögerung bei Hilfe für die Ukraine als Mittäterschaft zu werten. Kanadas Premier Mark Carney nannte die Angriffe auf Zivilisten in Bussen „nicht zu rechtfertigen“."
+   ],
+   "why": "Die Angriffe fallen in eine Phase, in der die USA auf Verhandlungen drängen und Washington und Kiew über die Bedingungen streiten; sie dürften den Druck auf Europa erhöhen, die Luftverteidigung der Ukraine weiter zu stärken.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/international/krieg-gegen-die-ukraine-ukraine-25-tote-bei-angriffen-auf-busse-im-nahverkehr/100277142.html"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "USA",
+   "title": "Shutdown abgewendet: Senat beschließt Übergangshaushalt bis 19. März",
+   "summary": "Wenige Stunden vor Fristablauf hat der US-Senat den Übergangshaushalt des Repräsentantenhauses mit 82 zu 14 Stimmen beschlossen; Präsident Trump will ihn unterzeichnen. Die Forderung der Demokraten, Geld für den Iran-Krieg zu begrenzen, ist damit vertagt.",
+   "details": [
+    "Der Übergangshaushalt (Continuing Resolution) finanziert die meisten Bundesbehörden bis 19. März. Das Veteranenministerium, militärische Bauvorhaben und das Parlament erhalten ein volles Jahresbudget. Ohne Beschluss wären um Mitternacht Teile der Verwaltung stillgelegt worden.",
+    "Mehrere Demokraten stimmten dagegen, weil das Gesetz keine Grenzen für Ausgaben für offensive Einsätze im Iran-Krieg enthält. Senatorin Tammy Duckworth wollte eine Abstimmung darüber erzwingen, der Republikaner John Barrasso blockierte das. Am Mittwoch hatte das Repräsentantenhaus Trump in einer Resolution aufgefordert, den Krieg zu beenden.",
+    "Am 3. Januar übernehmen die Demokraten in beiden Kammern die Mehrheit. Bis zur Frist im März steht damit ein neuer Haushaltsstreit unter veränderten Machtverhältnissen an."
+   ],
+   "why": "Ein Shutdown hätte Konjunkturdaten verzögert und die Märkte zusätzlich verunsichert; mit demokratischen Mehrheiten im Kongress dürfte der Druck auf Trump wegen des Iran-Kriegs ab Januar zunehmen.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-12/senate-passes-bill-to-avert-shutdown-delaying-fight-on-iran-war"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "G20",
+   "title": "G20-Gipfel in Miami am Montag: Xi kommt, Putin und Selenskyj nicht",
+   "summary": "Die Staats- und Regierungschefs der 20 größten Volkswirtschaften treffen sich am Montag in Trumps Golfresort Doral bei Miami. China hat bestätigt, dass Xi Jinping anreist; ein Treffen mit Trump gilt als wahrscheinlich, Russland schickt nur Außenminister Lawrow.",
+   "details": [
+    "Die USA haben die Tagesordnung auf drei Themen verkürzt: weniger Regulierung, sichere Energie-Lieferketten und Führung bei KI und neuen Technologien. Die G20 ist das wichtigste Forum großer Industrie- und Schwellenländer, darunter auch Deutschland und die EU. Südafrika ist nach einem Streit mit Washington nicht eingeladen.",
+    "Xi will laut chinesischem Außenministerium in einer Rede Chinas Position zu Wachstum darlegen. Es wäre das vierte Treffen mit Trump in diesem Jahr; Trump erwartet eine Verlängerung der Handelswaffenruhe, hat aber zuletzt mit Zöllen von 20 % auf chinesische Waren gedroht. Selenskyj ist nicht eingeladen; Trump sagte, er werde eingeladen, „wenn er den Krieg beendet“.",
+    "Nach Einschätzung des Chicago Council on Global Affairs dürfte es statt einer gemeinsamen Abschlusserklärung nur eine Erklärung des Gastgebers geben – auf Ebene der Staatschefs wäre das ein Novum."
+   ],
+   "why": "Eine Einigung zwischen den USA und China im Handelsstreit würde Märkte und exportabhängige deutsche Unternehmen entlasten; neue Zölle würden vor allem Tech-Werte belasten.",
+   "sources": [
+    {
+     "name": "SCMP",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3377716/china-confirms-xi-jinping-will-travel-miami-g20-summit-latest-donald-trump-meeting"
+    },
+    {
+     "name": "Chicago Council",
+     "url": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s4",
+   "section": "welt",
+   "kicker": "Jemen",
+   "title": "Huthi feuern Raketen auf Riad – Krieg im Jemen eskaliert",
+   "summary": "Die von Iran unterstützten Huthi-Milizen haben in der Nacht zwei ballistische Raketen auf die saudische Hauptstadt Riad abgefeuert, die abgefangen wurden. Bei saudischen Luftangriffen im Jemen und Kämpfen um die Stadt Taiz starben am Freitag nach vorläufigen Angaben mehr als 150 Menschen.",
+   "details": [
+    "Die saudisch geführte Militärkoalition meldete kurz nach Mitternacht den Abschuss der Raketen sowie einer Drohne über dem Westen des Landes. Die Huthi hatten zuvor zur Räumung des Finanzviertels von Riad und der Stadt Dschidda aufgerufen; in den vergangenen Tagen waren dort bereits zwei Hochhäuser beschädigt worden.",
+    "Saudische Angriffe auf Sanaa, Saada und Hodeida töteten laut Behörden und Huthi-Medien mehr als 50 Menschen, bei Kämpfen nahe Taiz starben laut AFP-Quellen über 100. Die Huthi kontrollieren seit 2014 die Hauptstadt Sanaa; nach vier Jahren Waffenruhe flammten die Kämpfe im Juli wieder auf.",
+    "Der Konflikt gilt als Teil des größeren Kriegs in Nahost, der Ende Februar mit Angriffen der USA und Israels auf Iran begann."
+   ],
+   "why": "Angriffe auf Saudi-Arabien, den größten Ölexporteur der Welt, sind ein Risiko für die Ölversorgung; bisher setzen die Märkte aber eher auf eine Entspannung am Golf.",
+   "sources": [
+    {
+     "name": "AFP",
+     "url": "https://www.malaymail.com/news/world/2026/12/12/saudi-led-coalition-shoots-down-two-houthi-missiles-targeting-riyadh/246894"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Pflege",
+   "title": "Bundestag beschließt Pflegereform: Höhere Beiträge für Kinderlose",
+   "summary": "Der Bundestag hat die Pflegereform von Gesundheitsminister Carsten Linnemann (CDU) mit 305 zu 269 Stimmen beschlossen. Sie soll eine für 2027 erwartete Lücke von rund 7,6 Mrd. € in der Pflegeversicherung weitgehend schließen – vor allem durch höhere Einnahmen.",
+   "details": [
+    "Kinderlose zahlen ab Januar 4,5 statt 4,2 % ihres Bruttolohns, für Eltern bleibt es bei 3,6 %. Die Beitragsbemessungsgrenze, bis zu der Einkommen beitragspflichtig ist, steigt um 300 € im Monat. Arbeitgeber von Minijobbern zahlen erstmals Beiträge, und die kostenlose Mitversicherung von Ehepartnern endet 2028 mit Ausnahmen, etwa bei kleinen Kindern im Haushalt.",
+    "Nach Protesten wurde der Entwurf entschärft: Wer bis Jahresende Pflegegrad 1 hat, behält den Entlastungsbetrag von 131 € im Monat bis Mitte 2028. Die Verhinderungspflege, mit der Angehörige eine Vertretung bezahlen können, bleibt als eigener Anspruch erhalten. Die für 2028 geplante Erhöhung der Leistungen entfällt; ab 2029 sollen sie an die Inflation angepasst werden.",
+    "Die Reform soll zum 1. Januar 2027 gelten. Ohne weitere Schritte könnte die Finanzlücke laut Berichten bis 2030 auf über 15 Mrd. € wachsen."
+   ],
+   "why": "Für kinderlose Beschäftigte und Gutverdiener steigen die Sozialabgaben ab Januar spürbar; die grundlegende Finanzierungsfrage der Pflege bleibt nach Einschätzung vieler Beobachter ungelöst.",
+   "sources": [
+    {
+     "name": "Bundestag",
+     "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-pflegeneuordnung-1243524"
+    },
+    {
+     "name": "Berliner Zeitung",
+     "url": "https://www.berliner-zeitung.de/article/bundestag-beschliesst-pflegereform-10691239"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s6",
+   "section": "deutschland",
+   "kicker": "Spritpreise",
+   "title": "Spritpreisdeckel beschlossen – 12-Uhr-Regel fällt zum Jahreswechsel",
+   "summary": "Der Bundestag hat einen staatlichen Spritpreisdeckel beschlossen, der ab 6. Januar greifen könnte. Zugleich fällt zum 1. Januar die Regel, nach der Tankstellen ihre Preise nur einmal täglich um 12 Uhr erhöhen dürfen.",
+   "details": [
+    "Den Höchstpreis legt die Bundesregierung per Verordnung fest; die Länder können abweichende Höchstpreise bestimmen. Die Verordnungen gelten jeweils vier Monate und können verlängert werden, längstens bis Ende 2027. Der Bundesrat muss am 18. Dezember noch zustimmen.",
+    "Hintergrund: Ende Dezember läuft der Tankrabatt von knapp 17 Cent je Liter aus, Preissprünge drohen. Wirtschaftsministerin Katherina Reiche (CDU) betonte, der Deckel sei keine vergleichbare Entlastung. Die 12-Uhr-Regel gilt seit April; laut SPD hat sie sich nicht bewährt, weil Tankstellen mittags einen Preispuffer einbauten.",
+    "Die Opposition kritisierte, dass die Regeln kurzfristig an ein anderes Gesetz angehängt wurden. Die Grünen halten den Deckel für wirkungslos oder schädlich für den Wettbewerb."
+   ],
+   "why": "Autofahrer müssen nach dem Ende des Tankrabatts mit höheren Preisen rechnen; der Deckel soll vor allem extreme Ausschläge verhindern. Der gesunkene Ölpreis könnte den Anstieg dämpfen.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/spritpreise-bundestag-beschliesst-spritpreisdeckel/100277074.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s7",
+   "section": "deutschland",
+   "kicker": "CDU",
+   "title": "CDU will Mohring ausschließen – Merz nennt Treffen mit Siegmund „Zäsur“",
+   "summary": "Der CDU-Bundesvorstand hat einstimmig den Parteiausschluss von Mike Mohring beantragt, der Finanzstaatssekretär in der AfD-geführten Landesregierung von Sachsen-Anhalt geworden ist. Kanzler Merz nannte die erste Ministerpräsidentenkonferenz mit AfD-Regierungschef Ulrich Siegmund eine „Zäsur“.",
+   "details": [
+    "Mohring war früher CDU-Landesvorsitzender in Thüringen. Die Parteispitze wirft ihm parteischädigendes Verhalten vor; entscheiden muss das zuständige Parteigericht, Mohring kann in Berufung gehen. Er sagt, er arbeite „für das Land – nicht für die AfD“, und hält einen Ausschluss für rechtlich nicht begründbar.",
+    "Bei der Konferenz der Ministerpräsidenten mit dem Kanzler am Donnerstag plädierte Siegmund laut Teilnehmern für ein Ende der Ukraine-Hilfe. Laut „Spiegel“ bot er an, mit dem russischen Botschafter zu sprechen; Merz wies ihn zurecht, Außenpolitik sei Sache des Bundes. Siegmund sprach von „Kindergarten“, will aber 2,6 Mrd. € Investitionshilfen des Bundes annehmen.",
+    "Siegmund ist seit dieser Woche erster AfD-Ministerpräsident; der AfD-Landesverband gilt dem Verfassungsschutz als gesichert rechtsextremistisch."
+   ],
+   "why": "Der Fall zeigt, wie schwer der Union die Abgrenzung zur AfD im Osten fällt; die Zusammenarbeit zwischen Bund und Sachsen-Anhalt dürfte konfliktreich werden.",
+   "sources": [
+    {
+     "name": "Tagesspiegel",
+     "url": "https://www.tagesspiegel.de/politik/dpa-cdu-vorstand-einstimmig-fur-parteiausschluss-mohrings-16394898.html"
+    },
+    {
+     "name": "Tagesspiegel",
+     "url": "https://www.tagesspiegel.de/politik/bericht-uber-ukraine-streit-als-siegmund-ein-gesprach-mit-dem-russischen-botschafter-anbietet-wird-merz-deutlich-16394128.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s8",
+   "section": "hessen",
+   "kicker": "Goethe-Uni",
+   "title": "Nach Protesten: Goethe-Uni zieht Sparkonzept mit 60 Professuren zurück",
+   "summary": "Das Präsidium der Frankfurter Goethe-Universität hat seinen Entwurf zurückgenommen, rund 60 der über 600 Professuren zu streichen und die 16 Fachbereiche auf sieben zu verringern. Zuvor hatte der Senat das Konzept abgelehnt, Studierende hatten einen Hörsaal besetzt.",
+   "details": [
+    "Das Präsidium räumte ein, „missverständlich kommuniziert“ zu haben, und respektiert das Votum des Senats, des wichtigsten Gremiums der Hochschulselbstverwaltung. Studierende hatten seit Wochenbeginn Lehrveranstaltungen bestreikt und am Donnerstag den Hörsaal 4 auf dem Campus Westend besetzt; auch Lehrende, AStA und Gewerkschaft GEW kritisierten die Pläne.",
+    "Am Sparbedarf ändert sich nichts: Weil das Land die Hochschulfinanzierung im Hochschulpakt gekürzt hat, fehlen der Uni ab 2028 rund 50 Mio. € pro Jahr. Professuren und Studiengänge würden wegfallen, betriebsbedingte Kündigungen soll es aber nicht geben. Das Präsidium sieht Wissenschaftsminister Timon Gremmels (SPD) in der Pflicht."
+   ],
+   "why": "Der Konflikt um die Hochschulfinanzierung verlagert sich damit an die Landesregierung; für Studierende ist offen, welche Fächer langfristig wegfallen.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/gesellschaft/goethe-uni-frankfurt-praesidium-zieht-sparkonzept-nach-protesten-zurueck-v1,uni-frankfurt-ruecknahme-reformplaene-100.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s9",
+   "section": "hessen",
+   "kicker": "Frankfurt",
+   "title": "Zwei Gen-Z-Demos in der Innenstadt – Polizei erwartet Behinderungen",
+   "summary": "Heute ab 14 Uhr ziehen zwei Demonstrationen junger Menschen gegen Sozialabbau und eine mögliche Wehrpflicht durch die Frankfurter Innenstadt. Die Polizei ist mit einem Großaufgebot im Einsatz und rät, die Innenstadt zu meiden oder Bus und Bahn zu nutzen.",
+   "details": [
+    "„Gen Z regelt“ startet an der Festhalle und zieht über Taunusanlage und Eschersheimer Landstraße zum Friedberger Platz (Abschluss gegen 18 Uhr); die Behörden erwarten rund 500 Teilnehmer, die Veranstalter deutlich mehr. Der zweite Zug unter dem Motto „Jugend organisiert gegen Krieg und Krise – Friedrich Merz muss weg!“ beginnt an der Gallusanlage, führt über die Zeil und am Weihnachtsmarkt vorbei bis zum Alfred-Brehm-Platz; erwartet werden rund 300 Menschen.",
+    "Die Stadt hat Alkohol, Glasflaschen und Pyrotechnik verboten und ein Vermummungsverbot verhängt. Bei der Gen-Z-Demo Ende Oktober war es auf der Zeil zu Plünderungen gekommen, die vor allem anderen Gruppen zugerechnet wurden; die Demo im November blieb friedlich. Bundesweit sind Proteste in mehr als 60 Städten angekündigt."
+   ],
+   "why": "Wer heute in die Innenstadt will, muss ganztägig mit Sperrungen rechnen; nach den Ausschreitungen im Oktober gilt der Einsatz auch als Bewährungsprobe für Stadt und Polizei.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/gesellschaft/frankfurt-gen-z-ruft-am-samstag-zu-protesten-auf--grosseinsatz-der-polizei-v2,demos-hessen-100.html"
+    },
+    {
+     "name": "Radio Frankfurt",
+     "url": "https://radiofrankfurt.de/samstag-wirds-laut-in-der-innenstadt-zwei-gen-z-demos-mit-routen-und-auflagen/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s10",
+   "section": "wirtschaft",
+   "kicker": "Börsen",
+   "title": "Verlustwoche an den Börsen – Chipwerte erholen sich am Freitag",
+   "summary": "Nach dem Kurssturz vom Donnerstag haben sich US-Tech-Werte am Freitag teilweise erholt: Der Nasdaq stieg um 1,1 %, der S&P 500 um 0,3 %. Auf Wochensicht verlor der S&P 500 rund 3,2 %, der DAX schloss am Freitag 1,1 % tiefer und büßte in der Woche 2,3 % ein.",
+   "details": [
+    "Treiber der Erholung waren Halbleiterwerte: Der Chip-Index legte 4,5 % zu, Broadcom nach einem zuversichtlichen Ausblick für KI-Chips 8,7 %. Fluggesellschaften wie United profitierten vom fallenden Ölpreis, Energiewerte verloren dagegen über 4 %. Der Dow Jones schloss 0,3 % im Minus.",
+    "Der DAX ging mit 25.316 Punkten aus dem Handel, bevor die Erholung in New York voll einsetzte; er hielt sich knapp über der 200-Tage-Linie, einem viel beachteten Trendsignal. Belastend wirkten Sorgen über die Schuldenfinanzierung von KI-Firmen und die Zinserhöhung der Fed. BMW stieg um 2,8 %, die Deutsche Börse fiel um 2,8 %."
+   ],
+   "why": "Für das Welt-ETF-Portfolio war es eine schwache Woche; die Erholung am Freitag zeigt, dass Anleger den Ausverkauf bei KI-Werten teils für übertrieben halten.",
+   "sources": [
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-12239006"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.marketscreener.com/news/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery-ce7850d9d98cf726"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s11",
+   "section": "wirtschaft",
+   "kicker": "Öl",
+   "title": "Ölpreis fällt um 6 % auf tiefsten Stand seit August",
+   "summary": "Der Preis für Rohöl der Sorte Brent ist am Freitag um 6 % auf 84,77 $ je Barrel gefallen, US-Öl (WTI) auf 77,20 $. Auslöser sind die Resolution des US-Repräsentantenhauses gegen den Iran-Krieg und der Machtwechsel in Israel.",
+   "details": [
+    "Auf Wochensicht verlor Brent mehr als 6 %, WTI mehr als 7 % – die zweite Verlustwoche in Folge. Analysten sehen nach dem Abgang von Benjamin Netanjahu ein geringeres Risiko eines israelischen Alleingangs gegen Iran. Ein Analyst sagte, die Märkte preisten „die Möglichkeit von Frieden ein, nicht den Frieden selbst“.",
+    "Zusätzlich drücken die straffere US-Geldpolitik, ein starker Dollar und Sorgen um die Nachfrage 2027: Chinas Rohölimporte sanken in den ersten elf Monaten des Jahres um 14 %."
+   ],
+   "why": "Billigeres Öl dämpft die Inflation und könnte den Preissprung an der Tankstelle nach dem Ende des Tankrabatts abmildern; bei einer neuen Eskalation am Golf kann sich das schnell umkehren.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://live.euronext.com/en/financial-news/oil-falls-us-house-vote-curb-iran-war-netanyahu-departure"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.brecorder.com/news/40453137/oil-falls-5-after-us-house-vote-to-curb-iran-war-netanyahu-ouster"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s12",
+   "section": "wirtschaft",
+   "kicker": "Zinsen",
+   "title": "EZB vor dritter Zinserhöhung: Alle befragten Ökonomen erwarten 2,75 %",
+   "summary": "Die Europäische Zentralbank wird ihren Einlagensatz am Donnerstag nach einhelliger Erwartung von 71 von Reuters befragten Ökonomen um 0,25 Punkte auf 2,75 % anheben. Eine Mehrheit hält das für den letzten Schritt.",
+   "details": [
+    "Der Einlagensatz ist der Zins, den Banken für bei der EZB geparktes Geld erhalten; er steuert die Zinsen für Kredite und Sparanlagen im Euroraum. Seit September liegt er bei 2,5 %. 46 der Ökonomen sehen mit 2,75 % den Höhepunkt erreicht, 25 erwarten eine weitere Erhöhung im ersten Quartal 2027.",
+    "Die US-Notenbank Fed hatte ihren Leitzins am Mittwoch auf 4,00 bis 4,25 % angehoben und für 2027 weitere Schritte signalisiert. In derselben Woche entscheiden auch die Bank of England (Donnerstag) und die Bank of Japan (Freitag)."
+   ],
+   "why": "Höhere Zinsen machen Tagesgeld attraktiver, belasten aber Aktienbewertungen; entscheidend für die Märkte dürfte sein, ob die EZB weitere Schritte andeutet.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.cash-online.de/a/dritte-ezb-zinserhoehung-erwartet-fuer-46-von-71-oekonomen-ist-dann-schluss-733260/"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s13",
+   "section": "tech",
+   "kicker": "Nvidia",
+   "title": "Nvidia-Chef Huang erneut vor dem Kongress – Abgeordnete bleiben besorgt",
+   "summary": "Nvidia-Chef Jensen Huang musste sich zum dritten Mal in diesem Monat Fragen des US-Kongresses zum mutmaßlichen Schmuggel von KI-Chips nach China stellen. Abgeordnete beider Parteien zeigten sich nach der geheimen Anhörung im Geheimdienstausschuss unzufrieden.",
+   "details": [
+    "Im Mittelpunkt steht der Cloud-Anbieter Megaspeed aus Singapur, über den Nvidia-Chips nach China gelangt sein sollen; Megaspeed bestreitet das. Huang nannte seine Beziehung zu einer Managerin des Unternehmens, die im Verdacht steht, Kontakte zum chinesischen Geheimdienst zu haben, einen „schweren persönlichen Fehler“. Zuvor hatte Nvidia vor möglichen hohen Strafen wegen Lieferungen über Taiwan gewarnt.",
+    "Nvidia will kleineren ausländischen Cloud-Anbietern keine Chips mehr verkaufen, sondern komplette Systeme nur noch vermieten, damit sie unter eigener Kontrolle bleiben. Abgeordnete erwägen eine breitere Untersuchung der Exportkontrollen; Handelsminister Howard Lutnick soll kommende Woche im Senat aussagen."
+   ],
+   "why": "Nvidia ist eines der schwersten Unternehmen im MSCI World; die Affäre und mögliche Strafen nähren die Zweifel am KI-Boom, dem wichtigsten Kurstreiber der vergangenen Jahre.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.wunc.org/2026-12-11/lawmakers-call-nvidia-scandal-a-counterintelligence-catastrophe-after-hearing"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s14",
+   "section": "tech",
+   "kicker": "KI",
+   "title": "Time kürt Anthropic-Chef Dario Amodei zur Person des Jahres",
+   "summary": "Das US-Magazin Time hat Dario Amodei, Mitgründer und Chef des KI-Unternehmens Anthropic, zur Person des Jahres 2026 gewählt. Anthropic, Entwickler des KI-Assistenten Claude, war im November mit einem Erlös von rund 93,5 Mrd. $ an die Börse gegangen.",
+   "details": [
+    "Time begründet die Wahl mit Anthropics wirtschaftlichem Erfolg und Amodeis Einfluss auf die Debatte über die Zukunft der KI; er verkörpere auch deren Widersprüche. Das Magazin verweist zudem darauf, dass Amodei sich im Februar dagegen stellte, Anthropics Modelle für Massenüberwachung im Inland und vollautonome Waffen einzusetzen.",
+    "Die Anthropic-Aktie war am 19. November zu 83 $ je Aktie ausgegeben worden, über der erwarteten Spanne. Die Auszeichnung geht seit fast 100 Jahren an die Person, die das Jahr nach Ansicht der Redaktion am stärksten geprägt hat – im positiven wie im negativen Sinn."
+   ],
+   "why": "Die Wahl unterstreicht, welches Gewicht KI-Firmen inzwischen in Wirtschaft und Politik haben – gerade in einer Woche, in der Zweifel an der Finanzierung des KI-Booms die Börsen belasten.",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://www.thewrap.com/media-platforms/journalism/time-person-of-the-year-2026-dario-amodei/"
+    },
+    {
+     "name": "Forbes",
+     "url": "https://www.forbes.com/sites/conormurray/2026/12/10/time-names-anthropics-billionaire-ceo-dario-amodei-person-of-the-year/"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Israel: Der neue Premier Gadi Eisenkot will die Kriege in Gaza, im Libanon und gegen Iran fortführen, aber stärker gegen Siedlergewalt vorgehen; seine Minderheitsregierung hängt von der Duldung arabischer und ultraorthodoxer Parteien ab.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.ksat.com/news/world/2026/12/11/world-leaders-congratulate-israels-new-prime-minister-as-challenges-loom-on-his-first-day-in-office/"
+    }
+   ]
+  },
+  {
+   "text": "Klima: Der britische Wetterdienst Met Office erwartet, dass 2027 mit rund 1,7 Grad über dem vorindustriellen Niveau sehr wahrscheinlich das wärmste Jahr seit Beginn der Messungen wird; das Wetterphänomen El Niño verstärkt den Trend.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/10/el-nino-is-peaking-so-why-is-2027-very-likely-to-become-the-hottest-year-on-record"
+    }
+   ]
+  },
+  {
+   "text": "Flughafen Frankfurt: Im November nutzten rund 4,6 Mio. Passagiere den Flughafen, 5,4 % weniger als vor einem Jahr; Fluggesellschaften haben ihr Angebot in Europa wegen hoher Kosten und Kerosinpreise gekürzt, innerdeutsch sank der Verkehr um 15,2 %.",
+   "sources": [
+    {
+     "name": "aero.de",
+     "url": "https://www.aero.de/news-54386/Aufkommen-am-Flughafen-Frankfurt-stark-ruecklaeufig.html"
+    }
+   ]
+  },
+  {
+   "text": "Chemie: In der ostdeutschen Chemie- und Pharmaindustrie sind binnen eines Jahres rund 2.600 Stellen weggefallen, 5,4 % der Beschäftigten; der Arbeitgeberverband spricht von einem Verlust industrieller Substanz.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/unternehmen/industrie/industrie-ost-chemie-baut-binnen-eines-jahres-2600-stellen-ab/100276970.html"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neu",
+    "label": "Kein Handel",
+    "text": "Samstag: Die Börsen sind geschlossen. Ausgangslage für Montag: US-Techwerte haben sich am Freitag teils erholt, der DAX hatte vor dieser Erholung 1,1 % verloren.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Der G20-Gipfel mit Trump und Xi (Mo.), die erwartete EZB-Zinserhöhung (Do.), die Bank of Japan und der große Verfallstag (Fr.) dürften für Ausschläge sorgen; eine klare Richtung ist nicht erkennbar.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "neg",
+   "label": "Deutliche Wochenverluste",
+   "text": "Nach der Zinserhöhung der Fed und Zweifeln an der Finanzierung des KI-Booms verlor der S&P 500 in der Woche rund 3,2 %, der Dow Jones 3,5 % und der DAX 2,3 %. Am Freitag erholten sich Chipwerte, der DAX liegt aber rund 6 % unter seinem Rekord von Mitte November.",
+   "sources": [
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-12239006"
+    },
+    {
+     "name": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-spread-oil-slide-and-ai-jitters-fuel-us-bond-rally-dollar-extends-longest-streak-since-2024/cN5pyUpR9z2"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Fed und voraussichtlich auch EZB erhöhen die Zinsen, die Fed stellt für 2027 weitere 0,5 Punkte in Aussicht; zusammen mit der Nvidia-Affäre und Zweifeln an der KI-Finanzierung belastet das hoch bewertete Tech-Aktien.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Ein sinkender Ölpreis und eine mögliche Entspannung im Iran-Krieg könnten die Inflation dämpfen und Zinssorgen lindern; ob KI-Investitionen ausreichend Gewinne bringen, bleibt die zentrale offene Frage.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Der Ölpreis ist auf den tiefsten Stand seit August gefallen (Brent 84,77 $); das dämpft die Inflation und senkt die Kosten vieler Unternehmen.",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://live.euronext.com/en/financial-news/oil-falls-us-house-vote-curb-iran-war-netanyahu-departure"
+     }
+    ]
+   },
+   {
+    "text": "Chipwerte erholten sich am Freitag kräftig, Broadcom stieg nach einem starken Ausblick um 8,7 % – ein Zeichen, dass die Nachfrage nach KI-Chips hoch bleibt.",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://www.marketscreener.com/news/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery-ce7850d9d98cf726"
+     }
+    ]
+   },
+   {
+    "text": "Der Dollar stieg die siebte Woche in Folge, der Euro fiel zeitweise auf ein 20-Monats-Tief nahe 1,075 $; das wertet Dollar-Anlagen in Euro gerechnet auf. Zudem ist der US-Shutdown abgewendet.",
+    "sources": [
+     {
+      "name": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-spread-oil-slide-and-ai-jitters-fuel-us-bond-rally-dollar-extends-longest-streak-since-2024/cN5pyUpR9z2"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Nach der Fed-Zinserhöhung preisen Anleger zu 83 % einen weiteren Schritt im Januar ein; die US-Rendite für zehnjährige Anleihen liegt trotz leichtem Rückgang bei rund 4,9 %.",
+    "sources": [
+     {
+      "name": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-spread-oil-slide-and-ai-jitters-fuel-us-bond-rally-dollar-extends-longest-streak-since-2024/cN5pyUpR9z2"
+     }
+    ]
+   },
+   {
+    "text": "Die Nvidia-Affäre um Chiplieferungen nach China und der Baustopp bei Nscale nähren Zweifel an der Finanzierung des KI-Booms, der die US-Tech-Werte trägt.",
+    "sources": [
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+     }
+    ]
+   },
+   {
+    "text": "Die EZB dürfte am Donnerstag die Zinsen zum dritten Mal anheben; auch die Bank of Japan entscheidet, was weltweit für höhere Renditen sorgen kann.",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://www.cash-online.de/a/dritte-ezb-zinserhoehung-erwartet-fuer-46-von-71-oekonomen-ist-dann-schluss-733260/"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "+0,3 %",
+    "tone": "pos",
+    "note": "Fr., 7.066 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "−1,1 %",
+    "tone": "neg",
+    "note": "Fr., 25.316 Punkte"
+   },
+   {
+    "label": "Nasdaq",
+    "value": "+1,1 %",
+    "tone": "pos",
+    "note": "Fr., 23.588 Punkte"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,50 %",
+    "note": "Sitzung 17.12."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "4,00–4,25 %",
+    "note": "nächste Sitzung Ende Jan."
+   },
+   {
+    "label": "Ölpreis Brent",
+    "value": "84,8 $",
+    "tone": "neg",
+    "note": "je Barrel, Fr. −6 %"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "Gen-Z-Demonstrationen in der Frankfurter Innenstadt ab 14 Uhr"
+   },
+   {
+    "when": "Mo.",
+    "text": "G20-Gipfel in Miami mit Trump und Xi"
+   },
+   {
+    "when": "16. Dez.",
+    "text": "Unterzeichnung des EU-Indien-Freihandelsabkommens in Brüssel"
+   },
+   {
+    "when": "17. Dez.",
+    "text": "Zinsentscheide von EZB (Erhöhung auf 2,75 % erwartet) und Bank of England"
+   },
+   {
+    "when": "18. Dez.",
+    "text": "Bank of Japan; Bundesrat zum Spritpreisdeckel; großer Verfallstag an den Börsen"
+   },
+   {
+    "when": "3. Jan.",
+    "text": "Neuer US-Kongress mit demokratischen Mehrheiten in beiden Kammern"
+   },
+   {
+    "when": "6. Jan.",
+    "text": "Spritpreisdeckel kann frühestens greifen"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
