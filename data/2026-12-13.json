@@ -1,0 +1,567 @@
+{
+ "date": "2026-12-13",
+ "meta": {
+  "note": "Sonntagsausgabe: Börsen geschlossen, Marktwerte vom Freitag. MSCI-World-Schlusswert nicht ermittelbar. Einige Meldungen stützen sich auf Agenturtexte (dpa, AP, Reuters) bei anderen Portalen. Keine Anlageberatung.",
+  "generated": "2026-12-13T07:00+01:00"
+ },
+ "glance": [
+  {
+   "text": "Russland und die Ukraine stimmen Feiertags-Waffenruhen über Neujahr und das orthodoxe Weihnachtsfest zu; der bisher größte Gefangenenaustausch mit 3.404 Menschen soll diese Woche folgen.",
+   "story": "s1"
+  },
+  {
+   "text": "Explosionen in einer Sprengstofffabrik bei Belgrad töten mindestens 11 Menschen und verletzen mehr als 1.700; Serbien beginnt heute eine dreitägige Staatstrauer.",
+   "story": "s2"
+  },
+  {
+   "text": "Rund 130.000 Menschen protestieren bundesweit gegen die erste AfD-Landesregierung; Kanzler Merz will vor einem Gerichtsurteil im März keine Schritte zu einem AfD-Verbot.",
+   "story": "s5"
+  },
+  {
+   "text": "Iran will Schiffe, die ab Januar israelische Häfen anlaufen, bis zu zwei Jahre aus der Straße von Hormus aussperren – ein Signal für eine lange Konfrontation.",
+   "story": "s3"
+  },
+  {
+   "text": "Union und SPD streiten kurz vor Weihnachten weiter über die Einkommensteuerreform; ob Entlastungen von bis zu 600 € für Familien pünktlich zum 1. Januar kommen, ist offen.",
+   "story": "s6"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Waffenruhen über die Feiertage und größter Gefangenenaustausch des Kriegs",
+   "summary": "Nach Angaben von US-Präsident Trump hat Wladimir Putin zwei befristeten Waffenruhen zugestimmt: vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar. Präsident Selenskyj unterstützt diese und eine dritte vom 24. bis 26. Dezember; zudem sollen beide Seiten je 1.702 Gefangene austauschen.",
+   "details": [
+    "Trump verkündete die Einigung nach einem rund 45-minütigen Telefonat mit Putin, das laut Kreml-Berater Juri Uschakow auf russische Initiative zustande kam. Moskau stellt es so dar, dass Putin die Pausen zu Neujahr und zum orthodoxen Weihnachtsfest (7. Januar) selbst vorgeschlagen habe. Über eine Waffenruhe zum westlichen Weihnachtsfest wird laut Trump noch beraten.",
+    "Der Austausch von insgesamt 3.404 Gefangenen wäre der größte seit Kriegsbeginn; nach ukrainischen Angaben gab es seit Februar 2022 bereits 77 solcher Austausche. Putin schlug laut Kreml den 15. und 16. Dezember vor, der US-Sondergesandte Witkoff spricht von dieser Woche. Zuvor hatte Moskau Kiew Verzögerungen bei den Namenslisten vorgeworfen.",
+    "Frühere Feuerpausen hielten kaum: Während der Osterwaffenruhe im April zählte der ukrainische Generalstab rund 10.700 russische Verstöße in etwa 32 Stunden. Auch in den vergangenen Tagen griff Russland mit Raketen und Drohnen an, am Freitag starben in Saporischschja mindestens 25 Menschen."
+   ],
+   "why": "Befristete Waffenruhen beenden den Krieg nicht, gelten aber als Gradmesser dafür, ob die von den USA vermittelten Gespräche tragen; der G20-Gipfel am Montag ist die nächste Gelegenheit für Gespräche über die Ukraine.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-ukraine-krieg-auch-selenskyj-unterstuetzt-waffenruhen/100277191.html"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Serbien",
+   "title": "Explosion in Sprengstofffabrik bei Belgrad: 11 Tote, über 1.700 Verletzte",
+   "summary": "In der Sprengstofffabrik Prva Iskra im Ort Barič, rund 30 km südwestlich von Belgrad, sind in der Nacht zu Samstag mehr als zehn Explosionen erfolgt. Mindestens 11 Menschen starben, darunter ein Feuerwehrmann, mehr als 1.700 wurden verletzt; der ganze Ort mit rund 6.000 Einwohnern wurde evakuiert.",
+   "details": [
+    "Die erste Detonation gab es gegen 3:40 Uhr, binnen 15 Minuten folgten weitere; Messstationen registrierten ein Beben der Stärke 2,8. Unter den Verletzten sind 41 Kinder. Das Trinkwasser in der Umgebung ist verunreinigt, die Luft gilt als unbedenklich.",
+    "Die Ursache ist unklar. Der Werksleiter vermutet eine Kettenreaktion im Lager für große Mengen Sprengstoff; Verteidigungsminister Bratislav Gašić schließt auch Sabotage nicht aus, der frühere Präsident Aleksandar Vučić nannte die Explosionen „sehr verdächtig“. Die Staatsanwaltschaft für organisierte Kriminalität ermittelt.",
+    "Die 1938 gegründete Fabrik stellt nach eigenen Angaben hochexplosive Sprengstoffe mit eigener Technologie her. Serbien ist ein bedeutender Waffen- und Munitionsexporteur; serbische Munition soll über Zwischenhändler auch in die Ukraine gelangt sein. Ab heute gilt eine dreitägige Staatstrauer."
+   ],
+   "why": "Das Unglück gilt als eines der schwersten in Europas Industrie seit Jahren; sollte sich ein Sabotageverdacht erhärten, bekäme der Fall wegen Serbiens Rüstungsexporten eine sicherheitspolitische Dimension.",
+   "sources": [
+    {
+     "name": "PBS (AP)",
+     "url": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700"
+    },
+    {
+     "name": "RFE/RL",
+     "url": "https://www.rferl.org/a/explosions-baric-serbia-factory/33918339.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Iran-Krieg",
+   "title": "Iran droht Schiffen mit Israel-Bezug zwei Jahre Hormus-Sperre an",
+   "summary": "Irans Behörde für die Meerenge hat angekündigt, Schiffe, die ab 1. Januar 2027 israelische Häfen anlaufen, bis zu 24 Monate nicht mehr durch die Straße von Hormus fahren zu lassen. Das gilt auch für Schiffe, die über Herkunft, Ziel, Eigentümer oder Charter mit Israel verbunden sind.",
+   "details": [
+    "Schiffe unter israelischer Flagge oder in israelischem Besitz sind bereits ausgeschlossen. Die neue Regel würde Reedereien aller Länder treffen. Wie Iran sie durchsetzen will, ist offen; die USA und Israel reagierten zunächst nicht.",
+    "Hintergrund ist der Krieg, den die USA und Israel am 28. Februar mit Angriffen auf Iran begonnen haben. Iran sperrte die Meerenge im März weitgehend, die USA blockieren seit April iranische Häfen; eine im Juni vereinbarte Absichtserklärung zerbrach nach wenigen Wochen. Iran verlangt unter anderem ein Ende der Blockade und der Sanktionen, die USA zuerst Zusagen zum Atomprogramm.",
+    "In der Woche bis 6. Dezember passierten nur 118 Schiffe die Meerenge, rund 21 % weniger als in der Vorwoche. Großbritannien und europäische Staaten verurteilen die iranische Sperre, beteiligen sich aber nicht an der US-Blockade und fordern eine Waffenruhe."
+   ],
+   "why": "Durch die Straße von Hormus läuft ein großer Teil der Öl- und Flüssiggasexporte aus dem Golf; nach Einschätzung des Iran-Experten Ali Vaez (International Crisis Group) zeigt die Zweijahresfrist, dass Teheran sich auf eine lange Konfrontation einstellt.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s4",
+   "section": "welt",
+   "kicker": "Spanien",
+   "title": "Puigdemont nach neun Jahren Exil zurück in Barcelona",
+   "summary": "Der katalanische Separatistenführer Carles Puigdemont ist am Samstag aus Belgien nach Barcelona zurückgekehrt und wurde vor dem Regionalparlament von Tausenden Anhängern empfangen. Er kündigte für den 17. Dezember einen neuen Plan für die Unabhängigkeit Kataloniens an.",
+   "details": [
+    "Puigdemont war 2017 nach dem vom Verfassungsgericht verbotenen Unabhängigkeitsreferendum nach Belgien geflohen, um einer Festnahme wegen Rebellion zu entgehen. Ende November wandte der Oberste Gerichtshof das Amnestiegesetz von 2024 auf ihn an und stellte das letzte Verfahren ein. Die Amnestie war der Preis seiner Partei Junts für die Wiederwahl von Ministerpräsident Pedro Sánchez 2023.",
+    "Die Lage hat sich verändert: Die Unterstützung für die Unabhängigkeit ist laut einer Umfrage vom Oktober auf 43 % gefallen (2017 rund 50 %), Katalonien wird von dem Sozialisten Salvador Illa regiert. Nach der Parlamentswahl im November verhandeln die konservative PP und die rechtspopulistische Vox über eine Regierung; Puigdemont rief die Sozialisten auf, eine PP-Alleinregierung zu ermöglichen, um Vox fernzuhalten."
+   ],
+   "why": "Die Rückkehr kann den Katalonien-Konflikt neu beleben, gerade wenn in Madrid eine Rechtsregierung entsteht, die die Amnestie ablehnt; Beobachter sehen Puigdemont allerdings nicht mehr unangefochten an der Spitze der Bewegung.",
+   "sources": [
+    {
+     "name": "Reuters (TimesLIVE)",
+     "url": "https://www.timeslive.co.za/news/world/2026-12-12-catalan-separatist-puigdemont-returns-from-exile-vows-to-revive-independence-drive/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "AfD",
+   "title": "130.000 demonstrieren gegen AfD-Regierung – Merz bremst beim Verbot",
+   "summary": "Nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten haben am Samstag bundesweit nach Angaben von Campact rund 130.000 Menschen demonstriert, unter anderem in Hamburg, Berlin, München, Frankfurt und Magdeburg. Sie fordern, ein AfD-Verbotsverfahren zu prüfen.",
+   "details": [
+    "In Hamburg zählte die Polizei mehr als 20.000 Teilnehmer, in Berlin höchstens 8.000 (Campact: 30.000), in München 5.000 bis 6.000, in Wiesbaden rund 1.000. Aufgerufen hatten Initiativen wie Campact und „Prüf“ sowie Kirchen; Zwischenfälle wurden nicht gemeldet.",
+    "Siegmund war am Dienstag mit 44 Stimmen gewählt worden, fünf mehr, als die AfD Sitze hat; Grüne, Linke und BSW vermuten Stimmen aus der CDU, was Merz bestreitet. Der Verfassungsschutz in Sachsen-Anhalt stuft den dortigen AfD-Landesverband als gesichert rechtsextremistisch ein.",
+    "Merz will vor einer Entscheidung des Verwaltungsgerichts Köln (mündliche Verhandlung am 10. März) keine weiteren Schritte zu einem Verbotsverfahren; ähnlich äußerte sich Innenminister Dobrindt. Mehrere Länder wollen im Bundesrat eine Arbeitsgruppe einsetzen, die bis Ende 2027 die Erfolgsaussichten prüft; Hessens Ministerpräsident Boris Rhein (CDU) warnte seine Parteifreunde davor."
+   ],
+   "why": "Der Druck auf Union und Bundesregierung wächst, die Haltung zur AfD bleibt aber auch innerhalb der CDU umstritten; vor März ist eine Entscheidung über ein Verbotsverfahren auf Bundesebene unwahrscheinlich.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/nach-wahl-in-sachsen-anhalt-zehntausende-protestieren-gegen-afd-regierung/100277304.html"
+    },
+    {
+     "name": "Der Standard",
+     "url": "https://www.derstandard.at/story/3000000353890/zehntausende-protestierten-gegen-afd-regierung"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s6",
+   "section": "deutschland",
+   "kicker": "Steuern",
+   "title": "Einkommensteuerreform: Koalition streitet weiter über Zeitplan",
+   "summary": "Union und SPD sind sich über die Inhalte der Einkommensteuerreform einig, streiten aber, ob sie noch vor Jahresende beschlossen wird. Die Union will die höhere Reichensteuer nur zusammen mit der Arbeitsmarktreform beschließen, die SPD lehnt diese Koppelung ab.",
+   "details": [
+    "Die Reform soll zum 1. Januar 2027 gelten: Der Grundfreibetrag steigt von 12.348 auf 12.564 €, der Arbeitnehmer-Pauschbetrag von 1.230 auf 1.430 €, das Kindergeld auf 267 €. Gegenfinanziert werden soll das unter anderem mit einer höheren Reichensteuer (45 % ab 250.000 €, 47 % ab 280.000 € Einkommen). Eine Familie mit zwei Kindern hätte laut Finanzminister Klingbeil rund 600 € im Jahr mehr.",
+    "Kanzler Merz bietet an, vorerst nur die verfassungsrechtlich gebotenen Teile (Grund- und Kinderfreibetrag, Kindergeld) zu beschließen und den Rest später rückwirkend nachzuholen. Die SPD warnt, dass dann Entlastungen wie der höhere Pauschbetrag zunächst fehlen würden, und will die verbleibende Zeit vor Weihnachten für einen Beschluss nutzen.",
+    "Die von der Union geforderte Arbeitsmarktreform sieht unter anderem einen gelockerten Kündigungsschutz und längere Befristungen ohne Sachgrund vor (bis zu vier statt zwei Jahre); Teile davon hat das Kabinett bereits beschlossen."
+   ],
+   "why": "Für Beschäftigte und Familien entscheidet sich in den nächsten Tagen, ob die Entlastung pünktlich im Januar auf dem Lohnzettel ankommt; der Streit gilt zugleich als Belastungsprobe für die Koalition.",
+   "sources": [
+    {
+     "name": "Haufe (dpa)",
+     "url": "https://www.haufe.de/steuern/gesetzgebung-politik/schwarz-rotes-pingpong-beim-einkommensteuertarif-2027_168_704966.html"
+    },
+    {
+     "name": "FR",
+     "url": "https://de.nachrichten.yahoo.com/streit-winterpause-klingbeil-stellt-union-073207573.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s7",
+   "section": "hessen",
+   "kicker": "Frankfurt",
+   "title": "Gen-Z-Demo fällt klein aus – rund 400 bei zweitem Jugendprotest",
+   "summary": "Zur Demonstration von „Gen Z regelt“ an der Messe kamen am Samstag laut Polizei nur rund 60 statt der erwarteten 500 Menschen; der Demozug startete nicht, die Polizei erklärte die Versammlung gegen 16 Uhr für beendet. Einem zweiten Zug ab der Gallusanlage schlossen sich rund 400 Menschen an.",
+   "details": [
+    "Der zweite Protest unter dem Motto „Jugend organisiert gegen Krieg und Krise – Friedrich Merz muss weg!“ zog Richtung Innenstadt; am Kornmarkt gab es eine kurze Unterbrechung, weil ein Teilnehmer Pyrotechnik zündete. Die Straßenbahnlinien 11, 12 und 14 fielen in der Innenstadt zeitweise aus oder wurden umgeleitet.",
+    "Die Polizei war mit einem Großaufgebot bis in den Abend präsent, weil es nach der ersten Gen-Z-Demo Ende Oktober zu Plünderungen auf der Zeil gekommen war. Die Proteste richten sich gegen Sozialabbau und eine mögliche Wehrpflicht. In Wiesbaden demonstrierten am selben Tag rund 1.000 Menschen friedlich gegen Rechtsextremismus."
+   ],
+   "why": "Die befürchteten Ausschreitungen blieben aus; der geringe Zulauf deutet darauf hin, dass die Gen-Z-Bewegung in Frankfurt an Mobilisierungskraft verloren hat.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/gesellschaft/demos-in-wiesbaden-und-frankfurt-1000-menschen-bei-pruef-demo-hunderte-bei-gen-z-regelt-v1,gen-z-demos-100.html"
+    },
+    {
+     "name": "Radio Frankfurt",
+     "url": "https://radiofrankfurt.de/gen-z-demos-in-frankfurt-weniger-teilnehmer-als-erwartet-polizei-im-grosseinsatz/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s8",
+   "section": "hessen",
+   "kicker": "Verkehr",
+   "title": "Fahrplanwechsel heute: Was sich im RMV-Gebiet ändert",
+   "summary": "Ab heute gilt der neue Fahrplan im Rhein-Main-Verkehrsverbund. Zwischen Frankfurt und Siegen fährt der neue RE40 statt RE99 und der eingestellten IC-Verbindung, auf der Rheinstrecke verkehren die Regionalzüge nach der Generalsanierung mit geänderten Zeiten.",
+   "details": [
+    "Die RB10 fährt jeweils eine halbe Stunde früher oder später als bisher, etwa ab Frankfurt Hauptbahnhof um 9:23 statt 9:53 Uhr; der neue RE19 soll künftig bis Koblenz fahren. Zwischen Frankfurt und Kassel setzt der RE30 häufiger Doppelstockzüge ein, morgens entfällt aber je eine Fahrt ab Marburg und ab Gießen nach Frankfurt.",
+    "Bei den Bussen ändern sich zehn Linien größer, sechs weitere geringfügig; das Angebot bleibt insgesamt gleich. Der Verkehrsclub VCD kritisiert, dass Gießen nur noch alle zwei Stunden schnell mit Siegen verbunden ist und die Kapazität auf der Rheinstrecke zu gering sei."
+   ],
+   "why": "Pendler sollten ihre gewohnten Verbindungen heute in der Fahrplanauskunft prüfen, vor allem auf der Rheinstrecke und zwischen Mittelhessen und Frankfurt.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/wirtschaft/neuer-rmv-fahrplan-das-aendert-sich-fuer-fahrgaeste-v1,rmv-fahrplanwechsel-hessen-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s9",
+   "section": "hessen",
+   "kicker": "Energie",
+   "title": "Immer mehr Haushalten in Hessen wird Strom oder Gas abgestellt",
+   "summary": "Hessische Versorger haben 2025 bei rund 18.200 Kunden den Strom abgestellt, 23 % mehr als zwei Jahre zuvor. Die Zahl der Gassperren stieg im selben Zeitraum um 41 % auf knapp 2.200.",
+   "details": [
+    "Die Zahlen stammen nach Angaben der Verbraucherzentrale Hessen von der Bundesnetzagentur. Energieschuldenberater berichten von Nachzahlungen von teils bis zu 10.000 €.",
+    "Eine Sperre ist erst nach Mahnung und Ankündigung zulässig. Der Darmstädter Versorger Entega räumt Kunden nach eigenen Angaben bis zu sechs Wochen Zeit ein und verzichtet rund um Weihnachten ganz auf Sperren."
+   ],
+   "why": "Die steigenden Zahlen zeigen, wie stark Energiekosten viele Haushalte belasten; wer Zahlungsprobleme hat, kann sich bei der Verbraucherzentrale beraten lassen, bevor eine Sperre droht.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/wirtschaft/gas--und-stromsperren-immer-mehr-haushalten-wird-energie-abgedreht-v1,energiesperren-verbraucherzentrale-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s10",
+   "section": "wirtschaft",
+   "kicker": "Insolvenzen",
+   "title": "Firmenpleiten steigen: 19.452 Insolvenzen in neun Monaten",
+   "summary": "Von Januar bis September haben die Amtsgerichte 19.452 Unternehmensinsolvenzen gemeldet, 7,3 % mehr als im Vorjahreszeitraum. Allein im September lag die Zahl mit 2.200 um 13,4 % über dem Vorjahresmonat.",
+   "details": [
+    "Am häufigsten betroffen sind gemessen an der Zahl der Unternehmen Verkehr und Lagerei (108,9 Insolvenzen je 10.000 Unternehmen), Gastgewerbe (89,3) und Bau (80,9). Über alle Branchen lag die Quote bei 54,9.",
+    "Die Forderungen der Gläubiger sanken dagegen auf rund 29,8 Mrd. € nach 40,1 Mrd. € im Vorjahr, weil weniger große Unternehmen Insolvenz anmeldeten. Auch die Zahl der Verbraucherinsolvenzen stieg leicht um 1,9 % auf 58.929."
+   ],
+   "why": "Trotz leichter Konjunkturbelebung trifft der Kostendruck vor allem kleinere Betriebe; dass die Schadenssumme sinkt, spricht gegen eine Pleitewelle bei Großunternehmen.",
+   "sources": [
+    {
+     "name": "Destatis",
+     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_435_52411.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s11",
+   "section": "wirtschaft",
+   "kicker": "Energie",
+   "title": "Gasspeicher zu Winterbeginn nur noch zu 46 % gefüllt",
+   "summary": "Die deutschen Gasspeicher waren am Donnerstag zu 45,6 % gefüllt, vor einem Jahr waren es 64,3 %. Die Bundesnetzagentur hält das Risiko einer Mangellage derzeit für gering, beobachtet aber einen möglichen niedrigen Füllstand am Winterende.",
+   "details": [
+    "Bei durchschnittlichen Temperaturen dürften die Speicher bis zum Frühjahr auf rund 28 % sinken, schätzt der Speicherverband INES; in einem extrem kalten Winter wie 2010 könnten in einzelnen Monaten bis zu 6,6 Terawattstunden Gas fehlen. Unter etwa 20 % sinkt die Leistung, mit der Gas ausgespeichert werden kann.",
+    "Als Grund für die geringe Befüllung gilt, dass Gas im Winter 2026 kaum teurer gehandelt wurde als im Sommer; damit fehlte Händlern der Anreiz zum Einspeichern. Italien liegt zum Vergleich bei fast 80 %."
+   ],
+   "why": "Ein kalter Spätwinter könnte die Gaspreise steigen lassen, was Verbraucher und energieintensive Industrie belasten würde; akut ist die Versorgung nach Einschätzung der Behörde gesichert.",
+   "sources": [
+    {
+     "name": "dpa-AFX (onvista)",
+     "url": "https://onvista.de/news/2026/12-11-dpa-afx-ueberblick-konjunktur-vom-11-12-2026-17-00-uhr-0-10-26590917"
+    },
+    {
+     "name": "Stuttgarter Zeitung",
+     "url": "https://www.stuttgarter-zeitung.de/wirtschaft/gasspeicher-ab-diesem-fuellstand-wird-es-kritisch-79835844.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s12",
+   "section": "tech",
+   "kicker": "KI",
+   "title": "Bericht: OpenAI verfehlt im November die meisten Umsatzziele",
+   "summary": "Der ChatGPT-Entwickler OpenAI hat laut Wall Street Journal im November die meisten internen Umsatzziele verpasst, im Firmenkundengeschäft um 42 %. Der Jahresumsatz liegt hochgerechnet bei rund 50 Mrd. $ und wächst seit einigen Monaten kaum noch.",
+   "details": [
+    "Das Geschäft mit Unternehmen wuchs im Monatsvergleich nur um etwa 1 %, das mit Privatkunden um 6 %. Als Gründe gelten Preissenkungen und ein schwacher Start des Modells GPT-6.2; Chef Sam Altman räumte ein, Nutzern habe daran einiges nicht gefallen. Große Kunden wie GitHub sollen ihre Ausgaben deutlich gesenkt haben.",
+    "OpenAI setzt nun auf das gerade veröffentlichte Nachfolgemodell. Bereits Anfang Dezember hatte ein Bericht über stagnierende Umsätze für Unruhe an den Börsen gesorgt."
+   ],
+   "why": "Das schwächere Wachstum nährt Zweifel, ob sich die hohen Investitionen in KI auszahlen – ein Thema, das die großen US-Techwerte und damit auch Welt-ETFs zuletzt deutlich bewegt hat.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s13",
+   "section": "tech",
+   "kicker": "Datenleck",
+   "title": "Passdaten von Prominenten veröffentlicht – auch Steinmeier betroffen",
+   "summary": "Ein US-Sicherheitsforscher hat über Lücken in Einwanderungssystemen von sechs Ländern Pass- und Visadaten abgerufen und Bilder veröffentlicht, etwa von Prinz Harry, Sam Altman, Bill Gates und Bundespräsident Steinmeier. Betroffen sind Nigeria, Äthiopien, Fidschi, Sri Lanka, Sambia und Ghana.",
+   "details": [
+    "Eaton Zveare gibt an, allein in Nigeria Zugriff auf mehr als drei Millionen Passanträge gehabt zu haben und Visa sogar genehmigen oder ablehnen zu können; teils seien auch Fingerabdrücke und Reisepläne ungeschützt gewesen. Passnummern hat er nach eigenen Angaben geschwärzt.",
+    "Er habe die Regierungen bis zu einem Jahr vorher informiert, die Lücken seien inzwischen geschlossen. Nigeria bestätigte einen Vorfall aus dem Jahr 2025; Großbritannien prüft die Folgen für seine Bürger, eigene Systeme seien nicht betroffen."
+   ],
+   "why": "Der Fall zeigt, dass persönliche Daten auch über Visaanträge in Drittstaaten abfließen können, auf deren Schutz Reisende keinen Einfluss haben.",
+   "sources": [
+    {
+     "name": "Stuttgarter Zeitung (dpa)",
+     "url": "https://www.stuttgarter-zeitung.de/panorama/hacker-angriff-passdaten-von-harry-meghan-und-weiteren-promis-im-netz-aufgetaucht-r21041926-79847166.html"
+    },
+    {
+     "name": "AP (Boston Globe)",
+     "url": "https://www.bostonglobe.com/2026/12/11/business/passport-data-breach-hackers-celebrities-politicians-tech-leaders/"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Ukraine: Bei einer Autobombe im Zentrum von Kiew sind am Freitag vier Menschen getötet worden, darunter ein Brigadegeneral; die Ukraine ermittelt wegen Terrors und macht Russland verantwortlich.",
+   "sources": [
+    {
+     "name": "Reuters (US News)",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-11/russian-strikes-kill-six-in-ukraine-hit-a-kyiv-bridge"
+    }
+   ]
+  },
+  {
+   "text": "USA: Ein 19-Jähriger mit Hakenkreuz auf der Schutzweste hat vor einem islamischen Zentrum in Milwaukee einen Menschen erschossen und einen verletzt; ein bewaffneter Passant stoppte ihn tödlich. Die Polizei spricht von einem Angriff auf Muslime.",
+   "sources": [
+    {
+     "name": "NPR (WUSF)",
+     "url": "https://www.wusf.org/2026-12-11/milwaukee-mosque-was-targeted-in-shooting-by-a-19-year-old-gunman-authorities-say"
+    }
+   ]
+  },
+  {
+   "text": "Hessen: Nach dem Cyberangriff auf die Gemeinde Alsbach-Hähnlein (Kreis Darmstadt-Dieburg) sind mehrere Hundert Gigabyte Daten teils im Darknet aufgetaucht; die Täter fordern Lösegeld, Betroffene sollen Kontobewegungen prüfen.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/panorama/cyberangriff-auf-alsbach-haehnlein-hacker-fordern-loesegeld---daten-im-darknet-v1,cyberangriff-alsbach-haehnlein-106.html"
+    }
+   ]
+  },
+  {
+   "text": "Sprache: Die Gesellschaft für deutsche Sprache hat „Anpassungskrise“ zum Wort des Jahres 2026 gewählt.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/kultur/anpassungskrise-ist-das-wort-des-jahres-2026-v1,2026-wort-des-jahres-100.html"
+    }
+   ]
+  },
+  {
+   "text": "Gesellschaft: Die Britin Ethel Caterham, ältester Mensch der Welt, ist im Alter von 117 Jahren gestorben.",
+   "sources": [
+    {
+     "name": "Guinness World Records",
+     "url": "https://www.guinnessworldrecords.com/news/2026/12/worlds-oldest-person-ethel-caterham-dies-at-age-117-just-weeks-before-christmas"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neu",
+    "label": "Kein Handel",
+    "text": "Sonntag: Die Börsen sind geschlossen. Ausgangslage für Montag: Wochenverluste, aber Erholung der Chipwerte am Freitag; im Blick steht der G20-Gipfel mit Trump und Xi.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Erwartete Zinserhöhungen von EZB und Bank of England (Do.) und wohl der Bank of Japan (Fr.), US-Konjunkturdaten und der große Verfallstag dürften für Ausschläge sorgen.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "neg",
+   "label": "Deutliche Wochenverluste",
+   "text": "Nach der Zinserhöhung der Fed und Zweifeln an der Finanzierung des KI-Booms verlor der S&P 500 in der vergangenen Woche rund 3,2 % und der DAX 2,3 %. Am Freitag erholten sich US-Chipwerte, der Nasdaq stieg um 1,1 %.",
+   "sources": [
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-12239006"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.marketscreener.com/news/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery-ce7850d9d98cf726"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Mehrere große Notenbanken erhöhen die Zinsen, an den Märkten gilt eine weitere Fed-Erhöhung im Januar als wahrscheinlich; zugleich nähren schwächere Umsätze bei OpenAI Zweifel an den hohen KI-Bewertungen.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Ein niedrigerer Ölpreis, Signale der Entspannung in der Ukraine und ein verlängerter Handelsfrieden zwischen USA und China könnten stützen; dagegen stehen hohe Inflation, steigende Zinsen und der ungelöste Konflikt um die Straße von Hormus.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Der Ölpreis ist auf den tiefsten Stand seit August gefallen (Brent 84,77 $); das dämpft die Inflation und senkt die Kosten vieler Unternehmen.",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://live.euronext.com/en/financial-news/oil-falls-us-house-vote-curb-iran-war-netanyahu-departure"
+     }
+    ]
+   },
+   {
+    "text": "Trump hat angekündigt, den Handelsfrieden mit China zu verlängern; beim G20-Gipfel könnte er das mit Xi besiegeln.",
+    "sources": [
+     {
+      "name": "AP (WRDW)",
+      "url": "https://www.wrdw.com/2026/12/10/trump-says-he-will-extend-us-china-trade-truce/?outputType=amp"
+     }
+    ]
+   },
+   {
+    "text": "Der Dollar notiert nahe einem 21-Monats-Hoch; das wertet die US-Aktien im Portfolio in Euro gerechnet auf.",
+    "sources": [
+     {
+      "name": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Nach der Fed-Erhöhung rechnen Anleger zu rund 80 % mit einem weiteren Schritt im Januar; diese Woche dürften auch EZB, Bank of England und wohl die Bank of Japan anheben.",
+    "sources": [
+     {
+      "name": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905"
+     }
+    ]
+   },
+   {
+    "text": "OpenAI hat im November laut WSJ die meisten Umsatzziele verfehlt; das verstärkt Zweifel an der Rentabilität der KI-Investitionen, die die großen US-Techwerte tragen.",
+    "sources": [
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+     }
+    ]
+   },
+   {
+    "text": "Irans neue Drohung gegen Schiffe mit Israel-Bezug deutet auf einen langen Konflikt um die Straße von Hormus hin, was das Risiko steigender Energiepreise hoch hält.",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "+0,3 %",
+    "tone": "pos",
+    "note": "Fr., 7.066 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "−1,1 %",
+    "tone": "neg",
+    "note": "Fr., 25.316 Punkte"
+   },
+   {
+    "label": "Nasdaq",
+    "value": "+1,1 %",
+    "tone": "pos",
+    "note": "Fr., 23.588 Punkte"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,50 %",
+    "note": "Sitzung 17.12."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "4,00–4,25 %",
+    "note": "nächste Sitzung Ende Jan."
+   },
+   {
+    "label": "Ölpreis Brent",
+    "value": "84,8 $",
+    "note": "je Barrel, Fr."
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "Fahrplanwechsel bei Bahn und RMV; Beginn der dreitägigen Staatstrauer in Serbien"
+   },
+   {
+    "when": "Mo.",
+    "text": "G20-Gipfel in Miami mit Trump und Xi; Tankan-Stimmungsindex in Japan; EU-Außenminister in Brüssel"
+   },
+   {
+    "when": "15./16. Dez.",
+    "text": "Möglicher Gefangenenaustausch Russland–Ukraine; US-Erzeugerpreise (Di.), US-Einzelhandel (Mi.)"
+   },
+   {
+    "when": "16. Dez.",
+    "text": "Unterzeichnung des EU-Indien-Freihandelsabkommens in Brüssel"
+   },
+   {
+    "when": "17. Dez.",
+    "text": "Zinsentscheide von EZB (Erhöhung auf 2,75 % erwartet) und Bank of England; Puigdemonts Unabhängigkeitsplan"
+   },
+   {
+    "when": "18. Dez.",
+    "text": "Bank of Japan; Bundesrat zum Spritpreisdeckel; großer Verfallstag an den Börsen"
+   },
+   {
+    "when": "24.–26. Dez.",
+    "text": "Von der Ukraine unterstützte Weihnachtswaffenruhe – Zustimmung Russlands steht aus"
+   },
+   {
+    "when": "31. Dez.",
+    "text": "Beginn der vereinbarten Neujahrswaffenruhe in der Ukraine (bis 2. Jan.)"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
