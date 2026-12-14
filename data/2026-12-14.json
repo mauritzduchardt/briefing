@@ -1,0 +1,503 @@
+{
+ "date": "2026-12-14",
+ "meta": {
+  "note": "Montagsausgabe: US- und DAX-Werte vom Freitag, Futures und Asien vom Montagmorgen. MSCI-World-Schlusswert nicht ermittelbar. Mehrere Meldungen stützen sich auf Agenturtexte (dpa, AFP, AP, Reuters) bei Partnerportalen. Keine Anlageberatung.",
+  "generated": "2026-12-14T06:54+01:00"
+ },
+ "glance": [
+  {
+   "text": "In Miami beginnt der G20-Gipfel ohne Südafrika und die Ukraine, Putin wird per Video zugeschaltet; erstmals seit 2008 droht ein Gipfel ohne gemeinsame Abschlusserklärung.",
+   "story": "s1"
+  },
+  {
+   "text": "Iran behauptet, fünf Tanker seien in der Straße von Hormus auf Minen gelaufen; das US-Militär nennt das falsch, der Ölpreis steigt nur leicht.",
+   "story": "s2"
+  },
+  {
+   "text": "Eine Expertenkommission übergibt heute rund 30 Vorschläge zum Mietrecht: Überhöhte Mieten sollen leichter mit Bußgeld geahndet werden können.",
+   "story": "s4"
+  },
+  {
+   "text": "Die Münchner Merkur Privatbank braucht wegen Verlusten mit Bauträgerkrediten Garantien von bis zu 175 Mio. € aus dem Einlagensicherungsfonds der Banken.",
+   "story": "s7"
+  },
+  {
+   "text": "Asiens Börsen erholen sich, Tokio steigt um 2,1 %; in dieser Woche dürften EZB, Bank of England und Bank of Japan die Zinsen erhöhen.",
+   "story": "s8"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "G20",
+   "title": "G20-Gipfel in Miami beginnt – Streit um Abschlusserklärung, Putin per Video",
+   "summary": "Die Staats- und Regierungschefs der großen Industrie- und Schwellenländer treffen sich heute und morgen in Trumps Golfresort Doral bei Miami. Südafrika ist ausgeschlossen, Russlands Präsident Putin wird per Video zugeschaltet, und erstmals seit 2008 könnte es keine gemeinsame Erklärung geben.",
+   "details": [
+    "Die USA haben den G20-Vorsitz und stellen Wirtschaftsthemen in den Mittelpunkt: Wachstum, Abbau von Regulierung, Energie und KI. Brasilien hat formell Einspruch gegen den Energieteil erhoben, weil der US-Entwurf die Energiewende ausklammert; China, Brasilien und andere Schwellenländer lehnen zudem Formulierungen ab, die Regeln der Welthandelsorganisation WTO lockern würden. Ohne Einigung bliebe nur eine Erklärung des Gastgebers im eigenen Namen.",
+    "Südafrika, eigentlich G20-Mitglied, wurde nicht eingeladen; Trump begründet das mit dem unbelegten Vorwurf eines Völkermords an weißen Farmern, den Südafrikas Regierung zurückweist. Die Ukraine ist kein Mitglied und nicht eingeladen. Putin hat die persönliche Teilnahme abgesagt und schickt Außenminister Lawrow; europäische Teilnehmer wollen das Videotelefonat nutzen, um ihn mit dem Krieg zu konfrontieren.",
+    "Kanzler Merz traf am Sonntag Chinas Staatschef Xi und bat ihn, seinen Einfluss auf Moskau geltend zu machen; Xi wünscht sich nach Berichten Entgegenkommen Berlins im Handelsstreit mit der EU. Für Dienstag ist ein Abendessen von Trump und Xi geplant, ihr viertes Treffen in diesem Jahr; dabei geht es um den Handelsfrieden zwischen beiden Ländern."
+   ],
+   "why": "Ein Gipfel ohne gemeinsame Erklärung würde zeigen, wie weit die großen Volkswirtschaften bei Handel und Energie auseinanderliegen; für Märkte zählt vor allem, ob Trump und Xi ihren Handelsfrieden verlängern.",
+   "sources": [
+    {
+     "name": "dpa (Ariva)",
+     "url": "https://www.ariva.de/news/g20-gipfel-in-florida-beginnt-12239881"
+    },
+    {
+     "name": "SCMP",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3377924/g20-risks-first-summit-without-joint-declaration-china-developing-nations-defy-us"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Iran",
+   "title": "Iran meldet Minentreffer bei fünf Tankern in Hormus – USA: falsch",
+   "summary": "Irans Revolutionsgarden behaupten, seit Sonntag seien fünf Tanker in der Straße von Hormus auf Seeminen gelaufen und in Brand geraten, einige unter Begleitschutz von US-Flugzeugen. Das US-Zentralkommando Centcom nennt das falsch: Kein Schiff sei in den offiziellen Fahrrinnen auf eine Mine gestoßen.",
+   "details": [
+    "Zunächst hatten die Garden am Samstagabend von drei Tankern gesprochen, die auf von Iran nicht genehmigten Routen unterwegs gewesen seien; Namen der Schiffe oder Verletzte nannten sie nicht. Zudem wollen sie eine US-Drohne vom Typ MQ-9 abgeschossen haben. Unabhängig überprüfen ließen sich die Angaben nicht.",
+    "Centcom erklärte, US-Kräfte hätten die Hauptfahrrinnen Anfang des Jahres von Minen geräumt, sie seien weiterhin frei. Die USA führen seit Ende Februar an der Seite Israels Krieg gegen Iran; die Meerenge zwischen Iran und Oman ist einer der wichtigsten Seewege für Öl und Flüssiggas. Vergangene Woche hatte Iran angekündigt, Schiffe mit Israel-Bezug ab Januar bis zu zwei Jahre von der Durchfahrt auszuschließen."
+   ],
+   "why": "Die Märkte reagieren bisher gelassen: Brent stieg am Montagmorgen nur um rund 0,8 % auf etwa 85,5 $. Jede bestätigte Störung in Hormus könnte die Energiepreise und damit die Inflation aber schnell wieder antreiben.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
+    },
+    {
+     "name": "Al Arabiya",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/14/us-denies-any-ships-hit-after-iran-claims-mines-hit-five-tankers-in-strait-of-hormuz"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Israel",
+   "title": "Neue Regierung in Israel kehrt nach Spanien und Irland zurück",
+   "summary": "Israels neuer Außenminister Jair Lapid hat angekündigt, wieder einen Botschafter nach Madrid zu schicken und die seit Dezember 2024 geschlossene Botschaft in Dublin wieder zu öffnen. Premier Gadi Eisenkot will zudem bald Präsident Trump treffen.",
+   "details": [
+    "Israel hatte seinen Botschafter aus Spanien abgezogen, nachdem das Land im Mai 2024 einen palästinensischen Staat anerkannt hatte; die Botschaft in Irland schloss die Regierung Netanjahu wegen der aus ihrer Sicht israelfeindlichen Politik Dublins. Lapid verkündete die Kehrtwende bei seiner Vereidigung am Sonntag.",
+    "Ein Treffen Eisenkots mit Trump ist nach Angaben aus Israel ab dem 20. Dezember möglich, womöglich in Trumps Anwesen Mar-a-Lago. Neuer Botschafter in Washington soll Ron Prosor werden, bisher Israels Botschafter in Deutschland. Themen sind der Krieg mit Iran und der US-Friedensplan für Gaza."
+   ],
+   "why": "Die Schritte gelten als Signal, dass die Regierung Eisenkot das Verhältnis zu europäischen Kritikern Israels entspannen will; Berlin muss sich auf einen neuen israelischen Botschafter einstellen.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/13/israel-to-return-ambassador-to-spain-as-eisenkot-government-seeks-to-mend-ties"
+    },
+    {
+     "name": "dpa-AFX (Ariva)",
+     "url": "https://www.ariva.de/news/wdh-israels-neuer-regierungschef-will-in-kuerze-trump-treffen-12239864"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s4",
+   "section": "deutschland",
+   "kicker": "Mieten",
+   "title": "Mietrechtskommission legt Vorschläge vor – Mietwucher soll leichter strafbar werden",
+   "summary": "Eine Expertenkommission übergibt heute Justizministerin Stefanie Hubig (SPD) rund 30 Empfehlungen zum Mietrecht. Kern: Überhöhte Mieten sollen leichter als Ordnungswidrigkeit mit Bußgeldern bis 50.000 € geahndet werden können.",
+   "details": [
+    "Bisher gilt eine Miete als ordnungswidrig überhöht, wenn sie mehr als 20 % über der ortsüblichen Vergleichsmiete liegt und der Vermieter ein knappes Wohnungsangebot ausnutzt; dieser Nachweis gilt in der Praxis als schwer zu führen. Nach vorab bekannt gewordenen Empfehlungen soll er entfallen, die Schwelle dafür auf 30 % steigen.",
+    "Weitere Empfehlungen betreffen Kündigungen wegen Eigenbedarfs, die Untervermietung und Mieterhöhungen bei sehr niedrigen Mieten, die lange nicht angepasst wurden. Umstritten blieb, ob Verstöße gegen die Mietpreisbremse künftig ein Bußgeld kosten; bisher müssen Vermieter nur die zu viel verlangte Miete zurückzahlen, was Hubig für unzureichend hält.",
+    "Die Kommission wurde im September 2025 eingesetzt; ihr gehören Vertreter von Vermieter- und Immobilienverbänden sowie des Mieterbunds an. Ob die Koalition aus Union und SPD die Vorschläge vollständig umsetzt, ist offen."
+   ],
+   "why": "Für Mieter in Ballungsräumen wie Frankfurt könnte es leichter werden, gegen stark überhöhte Mieten vorzugehen; Vermieter müssten mit mehr Kontrolle rechnen. Entscheidend ist der Gesetzentwurf, der noch folgen muss.",
+   "sources": [
+    {
+     "name": "dpa-AFX (Ariva)",
+     "url": "https://www.ariva.de/news/kommission-macht-justizministerium-vorschlaege-zum-mietrecht-12239880"
+    },
+    {
+     "name": "Table.Briefings",
+     "url": "https://table.media/berlin/news/mietrecht-kommission-einigt-sich-auf-gemeinsame-empfehlungen"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "SPD",
+   "title": "SPD-Arbeitnehmerflügel will Hubertus Heil als Co-Chef neben Schwesig",
+   "summary": "Der SPD-Arbeitnehmerflügel AfA hat Ex-Arbeitsminister Hubertus Heil einstimmig als Co-Vorsitzenden neben Manuela Schwesig vorgeschlagen. Mehrere SPD-Oberbürgermeister unterstützen dagegen Leipzigs OB Burkhard Jung.",
+   "details": [
+    "Präsidium und Parteivorstand hatten Schwesig, Ministerpräsidentin von Mecklenburg-Vorpommern, am Samstag einstimmig als Teil einer Doppelspitze nominiert. Sie hat das Vorschlagsrecht für die zweite Person und soll das mit dem bisherigen Vorsitzenden Lars Klingbeil abstimmen, der nicht erneut antritt. Bärbel Bas war im Oktober als Parteichefin und Arbeitsministerin zurückgetreten.",
+    "Die AfA begründet ihr Votum mit Heils Erfahrung als Arbeitsminister, etwa bei der Sicherung von Jobs in der Corona-Krise. Offiziell erklärt hat bisher nur Heil seine Kandidatur. Gewählt wird die neue Spitze Mitte Januar auf einem Bundesparteitag in Bremen."
+   ],
+   "why": "Die Besetzung entscheidet mit, wie konfliktbereit die SPD in der Koalition mit der Union auftritt; Schwesig gilt als Kritikerin von Kanzler Merz.",
+   "sources": [
+    {
+     "name": "dpa (Yahoo)",
+     "url": "https://de.nachrichten.yahoo.com/politische-erfahrung-bodenst%C3%A4ndigkeit-spd-arbeitnehmerfl%C3%BCgel-230521058.html"
+    },
+    {
+     "name": "ZDF",
+     "url": "https://zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-kandidaten-100.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s6",
+   "section": "hessen",
+   "kicker": "EZB",
+   "title": "EZB stellt in Frankfurt das Design der neuen Euro-Banknoten vor",
+   "summary": "EZB-Präsidentin Christine Lagarde präsentiert heute um 17:30 Uhr in Frankfurt das Design der nächsten Euro-Banknoten. Fast zehn Millionen Menschen hatten sich an einer Online-Umfrage zu den Entwürfen beteiligt.",
+   "details": [
+    "Zur Wahl standen je fünf Entwürfe zu zwei Themen: „Europäische Kultur“ sowie „Flüsse und Vögel“. Das Ergebnis der Umfrage soll in die endgültige Auswahl einfließen, die der EZB-Rat trifft.",
+    "Die neuen Scheine sollen voraussichtlich Anfang der 2030er-Jahre die heutigen ersetzen. Die ersten Euro-Banknoten kamen 2002 in Umlauf, die zweite Serie mit verbesserten Sicherheitsmerkmalen ist seit 2019 vollständig, allerdings ohne 500-Euro-Schein."
+   ],
+   "why": "Am Bargeld selbst ändert sich vorerst nichts; die heutigen Scheine bleiben gültig. Für den Finanzplatz Frankfurt ist es einer der sichtbarsten EZB-Termine des Jahres.",
+   "sources": [
+    {
+     "name": "dpa (Ariva)",
+     "url": "https://www.ariva.de/news/ezb-praesentiert-design-neuer-euro-banknoten-12239877"
+    },
+    {
+     "name": "EZB",
+     "url": "https://www.ecb.europa.eu/euro/banknotes/future%5Fbanknotes/html/design-proposals.de.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "wirtschaft",
+   "kicker": "Banken",
+   "title": "Merkur Privatbank wird mit bis zu 175 Mio. € gestützt",
+   "summary": "Der Einlagensicherungsfonds der privaten Banken stellt der Münchner Merkur Privatbank Bürgschaften und Garantien von bis zu 175 Mio. € bereit. Die Bank muss Kredite an Bauträger um 146 Mio. € abschreiben.",
+   "details": [
+    "Die Bank mit rund 4 Mrd. € Bilanzsumme, etwa 530 Beschäftigten und 20 Standorten finanziert in großem Stil Bauträger, also Firmen, die Wohnungen bauen und verkaufen; diese Kredite lagen Ende 2025 bei knapp 1,6 Mrd. €. Nach Angaben der Bank haben sich die Immobilienmärkte nochmals deutlich verschlechtert, steigende Zinsen hätten die erhoffte Wende verhindert, Kreditausfälle nähmen zu.",
+    "Große Aktionäre beteiligen sich ebenfalls finanziell, darunter die Vermögensverwaltung von Bankchef Marcus Lingel. Die Bank erwartet, die Hilfen nicht vollständig zu brauchen, und für 2026 dennoch einen Gewinn. Kundeneinlagen sind über die gesetzliche und die freiwillige Einlagensicherung geschützt. Die Aktie hat sich in diesem Jahr auf knapp 9 € mehr als halbiert."
+   ],
+   "why": "Der Fall gilt als Zeichen, dass die Probleme am Immobilienmarkt durch die steigenden Zinsen wieder kleinere Banken erreichen; für Sparer besteht nach Angaben der Bank kein Risiko.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken-probleme-im-immobiliengeschaeft-merkur-bank-in-muenchen-wird-gestuetzt/100277422.html"
+    },
+    {
+     "name": "Börsen-Zeitung",
+     "url": "https://www.boersen-zeitung.de/banken-finanzen/einlagenfonds-rettet-merkur-privatbank"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s8",
+   "section": "wirtschaft",
+   "kicker": "Börsen",
+   "title": "Asien erholt sich zum Wochenstart – Woche der Zinserhöhungen beginnt",
+   "summary": "Nach den Verlusten der Vorwoche steigen die Börsen in Asien: Der Nikkei in Tokio legt um 2,1 % zu, der koreanische Kospi um 1,9 %. Die US-Futures notieren rund 0,5 % im Plus; diese Woche entscheiden EZB, Bank of England und Bank of Japan über die Zinsen.",
+   "details": [
+    "In der vergangenen Woche hatten der S&P 500 rund 3,2 % und der Nasdaq 2,5 % verloren, belastet von Zinssorgen und Zweifeln an der Finanzierung des KI-Booms. In Japan stützt die Tankan-Umfrage der Notenbank, nach der sich die Stimmung der Unternehmen verbessert hat; Hongkong steigt um 0,4 %.",
+    "Am Donnerstag dürfte die EZB ihren Einlagensatz von 2,50 % auf 2,75 % anheben; Robert Greil (Merck Finck) hält das für die vorerst letzte Erhöhung, Gunter Deuber (Raiffeisen Bank International) einen weiteren Schritt im März für möglich. Auch die Bank of England (Do.) und die Bank of Japan (Fr.) dürften erhöhen. Am Freitag ist zudem großer Verfallstag für Optionen und Terminkontrakte."
+   ],
+   "why": "Nach Einschätzung von Händlern bleibt die Stimmung vor Weihnachten anfällig; steigende Zinsen in Europa und Japan verteuern Kredite und können Aktienbewertungen drücken.",
+   "sources": [
+    {
+     "name": "AP (WSLS)",
+     "url": "https://www.wsls.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+    },
+    {
+     "name": "dpa-AFX (Ariva)",
+     "url": "https://www.ariva.de/news/wochenausblick-dax-erholung-droht-nach-kursrutsch-endgueltig-12239882"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s9",
+   "section": "tech",
+   "kicker": "KI",
+   "title": "OpenAI veröffentlicht KI-Beweise zu berühmten offenen Mathe-Problemen",
+   "summary": "OpenAI hat zwölf Mathematik-Manuskripte eines unveröffentlichten KI-Modells online gestellt, darunter angebliche Beweise der abc-Vermutung und einer erweiterten Riemannschen Vermutung. Erste maschinelle Prüfungen bestanden die Beweise, die Begutachtung durch Fachleute steht aber aus.",
+   "details": [
+    "Die Riemannsche Vermutung über die Verteilung der Primzahlen ist seit über 160 Jahren offen und gehört zu den sieben Millennium-Problemen, für deren Lösung je 1 Mio. $ ausgelobt ist; die erweiterte Fassung schließt sie als Spezialfall ein. Auch die abc-Vermutung gilt als eines der wichtigsten offenen Probleme der Zahlentheorie.",
+    "OpenAI legte die Beweise auch in Lean vor, einer Software, die jeden Beweisschritt maschinell nachprüft. Der MIT-Mathematiker Andrew Sutherland ließ sie unabhängig prüfen: Die Tests zur Riemann-Vermutung und zur abc-Vermutung bestanden, bei einer weiteren Aussage scheiterte ein Vergleichstest. Lean prüft aber nur, ob die formal aufgeschriebene Aussage bewiesen ist – nicht, ob sie genau der behaupteten entspricht.",
+    "Der Mathematiker Abhishek Saha nannte den rund 150-seitigen Riemann-Beweis einen „psychedelischen Traum einer übermenschlichen KI“, der kaum noch menschlicher Mathematik ähnele. Als gelöst gilt ein Problem erst, wenn Fachleute den Beweis nachvollzogen haben."
+   ],
+   "why": "Bestätigen sich die Beweise, wäre das ein Meilenstein: KI hätte erstmals Spitzenforschung geleistet. Bis dahin ist offen, wie belastbar die Behauptungen sind.",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/psychedelischer-traum-einer-uebermenschlichen-ki-openai-veroeffentlicht-zwoelf-mathe-manuskripte-mit-beweisansatz-zur-erweiterten-riemann-hypothese/"
+    },
+    {
+     "name": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/OpenAI-claims-an-AI-proof-of-the-abc-conjecture-What-is-verified.1476883.0.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s10",
+   "section": "tech",
+   "kicker": "KI-Branche",
+   "title": "Oracle legt heute Zahlen vor – Test für die Finanzierung des KI-Booms",
+   "summary": "Der US-Softwarekonzern Oracle, einer der größten Betreiber von Rechenzentren für KI, berichtet heute nach US-Börsenschluss über sein Quartal. Anleger achten vor allem darauf, wie Oracle den milliardenschweren Ausbau bezahlen will.",
+   "details": [
+    "Oracle baut Rechenzentren unter anderem für OpenAI und gibt an, dafür nur rund 20 Mrd. $ frisches Geld zu brauchen, je zur Hälfte Kredite und neue Aktien; den Rest sollen eigene Einnahmen, Finanzierung durch Lieferanten und von Kunden gestellte Hardware decken. Die Analysefirma Morningstar hält das für fraglich und rechnet bis 2028 mit Investitionen von über 100 Mrd. $.",
+    "Morningstar erwartet, dass der Umsatz mit Cloud-Rechenleistung im Jahresvergleich um gut 120 % auf über 9 Mrd. $ wächst. Zuletzt hatten der gestoppte Bau eines Rechenzentrums durch Nscale und Berichte über verfehlte Umsatzziele bei OpenAI Zweifel an der Finanzierung des KI-Ausbaus genährt."
+   ],
+   "why": "Die Zahlen gelten als Stimmungstest für KI-Werte, die einen großen Teil der Welt-ETFs ausmachen; Enttäuschungen könnten die Kursverluste der Vorwoche verlängern.",
+   "sources": [
+    {
+     "name": "Morningstar",
+     "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Serbien: Nach den Explosionen in der Sprengstofffabrik bei Belgrad ist die Zahl der Toten auf 14 gestiegen, über 1.700 Menschen wurden verletzt; Sabotage wird nicht ausgeschlossen, die Sicherheit an Militäranlagen wurde erhöht.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
+    },
+    {
+     "name": "AP (PBS)",
+     "url": "https://www.pbs.org/newshour/world/serbia-increases-security-at-military-facilities-following-deadly-blasts-acting-president-says"
+    }
+   ]
+  },
+  {
+   "text": "Japan: Die Stimmung der Unternehmen hat sich laut der Tankan-Umfrage der Notenbank verbessert; die Bank of Japan dürfte am Freitag die Zinsen erhöhen.",
+   "sources": [
+    {
+     "name": "AP (WSLS)",
+     "url": "https://www.wsls.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+    }
+   ]
+  },
+  {
+   "text": "KI-Aktien: Anthropic, Entwickler des KI-Assistenten Claude, wird am 21. Dezember in den Technologieindex Nasdaq 100 aufgenommen; der Rechenzentrumsbetreiber CoreWeave fliegt heraus.",
+   "sources": [
+    {
+     "name": "Reuters (Investing)",
+     "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21-5083213"
+    }
+   ]
+  },
+  {
+   "text": "Konjunktur: Das Ifo-Institut legt heute seine neue Konjunkturprognose für Deutschland vor; am Donnerstag folgt der Ifo-Geschäftsklimaindex.",
+   "sources": [
+    {
+     "name": "dpa-AFX (Ariva)",
+     "url": "https://www.ariva.de/news/tagesvorschau-termine-am-14-dezember-2026-12239889"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "pos",
+    "label": "Leicht freundlich",
+    "text": "US-Futures liegen rund 0,5 % im Plus und Asien erholt sich deutlich; Ölpreis und Hormus-Meldungen sowie Oracles Zahlen am Abend bleiben Unsicherheiten.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Zinserhöhungen von EZB, Bank of England und Bank of Japan, Zahlen von Oracle und Micron sowie der große Verfallstag am Freitag dürften für Ausschläge sorgen.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "neg",
+   "label": "Deutliche Wochenverluste",
+   "text": "Nach der Zinserhöhung der Fed und Zweifeln an der Finanzierung des KI-Booms verlor der S&P 500 in der vergangenen Woche rund 3,2 % und der DAX 2,3 %. Am Freitag erholten sich US-Chipwerte, am Montag folgt Asien mit Gewinnen.",
+   "sources": [
+    {
+     "name": "Investing (Yahoo)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-014057872.html"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Mehrere große Notenbanken erhöhen die Zinsen, und die Finanzierung der KI-Investitionen bleibt eine offene Frage; Analysten erwarten keine ausgeprägte Jahresendrally.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Ein niedrigerer Ölpreis, ein mögliches Ende der EZB-Erhöhungen und ein verlängerter Handelsfrieden USA–China könnten stützen; dagegen stehen hohe Inflation und der Konflikt um Hormus.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Asiens Börsen und US-Chipwerte erholen sich nach dem Ausverkauf der Vorwoche; der Nikkei steigt am Montag um 2,1 %.",
+    "sources": [
+     {
+      "name": "AP (WSLS)",
+      "url": "https://www.wsls.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+     }
+    ]
+   },
+   {
+    "text": "Der Ölpreis liegt nahe dem tiefsten Stand seit vier Monaten; das dämpft Inflation und Kosten vieler Unternehmen.",
+    "sources": [
+     {
+      "name": "AP (WSLS)",
+      "url": "https://www.wsls.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+     }
+    ]
+   },
+   {
+    "text": "Der Euro notiert bei rund 1,078 $ und damit schwach; das wertet die US-Aktien im Portfolio in Euro gerechnet auf.",
+    "sources": [
+     {
+      "name": "AP (WSLS)",
+      "url": "https://www.wsls.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Diese Woche dürften EZB, Bank of England und Bank of Japan die Zinsen erhöhen; höhere Zinsen drücken tendenziell die Bewertung von Aktien.",
+    "sources": [
+     {
+      "name": "dpa-AFX (Ariva)",
+      "url": "https://www.ariva.de/news/wochenausblick-dax-erholung-droht-nach-kursrutsch-endgueltig-12239882"
+     }
+    ]
+   },
+   {
+    "text": "Zweifel an der Finanzierung des KI-Ausbaus belasten die großen Tech-Werte; Oracles Zahlen heute Abend gelten als nächster Test.",
+    "sources": [
+     {
+      "name": "Morningstar",
+      "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries"
+     }
+    ]
+   },
+   {
+    "text": "Irans Behauptungen über Minentreffer in Hormus zeigen, dass der Konflikt um die Meerenge die Energiepreise jederzeit wieder treiben kann.",
+    "sources": [
+     {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "+0,3 %",
+    "tone": "pos",
+    "note": "Fr., 7.066 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "−1,1 %",
+    "tone": "neg",
+    "note": "Fr., 25.316 Punkte"
+   },
+   {
+    "label": "S&P-500-Futures",
+    "value": "+0,5 %",
+    "tone": "pos",
+    "note": "Mo. früh"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,50 %",
+    "note": "Sitzung 17.12."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "4,00–4,25 %",
+    "note": "nächste Sitzung Ende Jan."
+   },
+   {
+    "label": "Ölpreis Brent",
+    "value": "≈ 85,5 $",
+    "note": "ungefähr, Mo. früh"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "G20-Gipfel in Miami (bis Di.); Ifo-Konjunkturprognose; Mietrechtskommission übergibt Bericht"
+   },
+   {
+    "when": "Heute",
+    "text": "17:30 EZB stellt neue Euro-Banknoten vor; 22:00 Oracle-Quartalszahlen"
+   },
+   {
+    "when": "Di.",
+    "text": "Abendessen Trump–Xi in Miami; ZEW-Konjunkturerwartungen"
+   },
+   {
+    "when": "Mi.",
+    "text": "Unterzeichnung des EU-Indien-Freihandelsabkommens; Einkaufsmanagerindizes"
+   },
+   {
+    "when": "Do.",
+    "text": "Zinsentscheide von EZB (2,75 % erwartet) und Bank of England; Ifo-Geschäftsklima; Micron-Zahlen"
+   },
+   {
+    "when": "Fr.",
+    "text": "Bank of Japan; großer Verfallstag; GfK-Konsumklima; Bundesrat zum Spritpreisdeckel"
+   },
+   {
+    "when": "21. Dez.",
+    "text": "Anthropic wird in den Nasdaq 100 aufgenommen"
+   },
+   {
+    "when": "31. Dez.",
+    "text": "Beginn der vereinbarten Neujahrswaffenruhe in der Ukraine (bis 2. Jan.)"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
