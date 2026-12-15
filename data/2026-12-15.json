@@ -1,0 +1,536 @@
+{
+ "date": "2026-12-15",
+ "meta": {
+  "note": "Dienstagsausgabe: US- und DAX-Werte vom Montag, Futures und Asien vom Dienstagmorgen. MSCI-World-Schlusswert nicht ermittelbar. NZZ und CNBC waren nicht abrufbar; mehrere Meldungen stützen sich auf Agenturtexte (dpa, dpa-AFX, AP). Keine Anlageberatung.",
+  "generated": "2026-12-15T07:04+01:00"
+ },
+ "glance": [
+  {
+   "text": "Russland sagt drei befristete Feuerpausen zu, erstmals auch über das westliche Weihnachtsfest; Putin verteidigt beim G20-Gipfel per Video den Krieg.",
+   "story": "s1"
+  },
+  {
+   "text": "Trump droht, im Iran-Krieg in die „Offensive“ zu gehen; in der Straße von Hormus brannte ein weiterer Tanker nach einem Treffer.",
+   "story": "s2"
+  },
+  {
+   "text": "Wall Street fällt um 1,2 %, Südkoreas Börse bricht um gut 4 % ein – Zweifel an der Finanzierung des KI-Booms lasten auf Chipwerten.",
+   "story": "s9"
+  },
+  {
+   "text": "Oracle übertrifft die Erwartungen: Das Cloud-Geschäft wächst um 80 %, der Konzern sieht seinen Rechenzentrums-Ausbau bis 2030 finanziert.",
+   "story": "s11"
+  },
+  {
+   "text": "Das Ifo-Institut senkt seine Wachstumsprognose und erwartet für 2027 eine Inflation von 3,3 % – hohe Energiepreise bremsen den Konsum.",
+   "story": "s10"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Russland sagt drei Feuerpausen zu – Putin verteidigt Krieg beim G20-Gipfel",
+   "summary": "Russlands Verteidigungsministerium hat drei befristete Waffenruhen angekündigt: am 24. und 25. Dezember, vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar. Kurz danach wies Präsident Putin per Video beim G20-Gipfel in Miami die Kritik der Europäer am Krieg zurück.",
+   "details": [
+    "Neu ist die Feuerpause über das westliche Weihnachtsfest; bisher hatte Russland nur Neujahr und das orthodoxe Weihnachten zugesagt. Trump sprach bei der Gipfeleröffnung von einer vollständigen Waffenruhe vom 24. bis 26. Dezember. Moskau will in diesen Tagen auf Angriffe mit Artillerie, Raketen und Drohnen verzichten, sofern sich die Ukraine ebenfalls daran hält.",
+    "Kiew reagierte positiv, will die Pausen aber als Einstieg in einen längeren Waffenstillstand und echte Friedensverhandlungen nutzen; Russland lehnt das ab, weil es den Konflikt nur einfriere. Frühere kurze Feuerpausen, zuletzt im Mai, waren brüchig, beide Seiten warfen sich Verstöße vor.",
+    "In seiner Videorede sprach Putin vom Schutz russischsprachiger Menschen statt von einer Invasion und verlangte als Voraussetzung für einen Friedensvertrag Klarheit über die Legitimität der ukrainischen Führung. Kanzler Merz sagte, Putin rede, statt zuzuhören; der britische Premier Burnham und EU-Kommissionschefin von der Leyen forderten ein sofortiges Ende des Kriegs. Der Gipfel endet heute."
+   ],
+   "why": "Die Feuerpausen wären die erste landesweite Waffenruhe seit Mai; ob daraus Verhandlungen werden, ist offen, da beide Seiten unterschiedliche Ziele mit ihnen verbinden.",
+   "sources": [
+    {
+     "name": "dpa-AFX (finanzen.net)",
+     "url": "https://www.finanzen.net/nachricht/aktien/roundup-2-kurz-vor-videobotschaft-bei-g20-putin-nennt-neue-feuerpause-16116967"
+    },
+    {
+     "name": "Tagesspiegel",
+     "url": "https://www.tagesspiegel.de/internationales/dpa-trumps-g20-gipfel-bei-g20-europaer-fordern-ende-des-krieges-von-putin-16403554.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Iran-Krieg",
+   "title": "Trump droht Iran mit Offensive – weiterer Tanker in Hormus in Brand",
+   "summary": "US-Präsident Trump hat erklärt, die USA könnten im Krieg gegen Iran in die „Offensive“ gehen, um „alles zu Ende zu bringen“. In der Straße von Hormus wurde in der Nacht zu Montag ein Tanker von einem Geschoss getroffen und geriet in Brand; die Besatzung verließ das Schiff.",
+   "details": [
+    "Trump äußerte sich am Rande eines Treffens mit Saudi-Arabiens Verteidigungsminister in Florida. Neue Angriffe kündigte er nicht konkret an. Zugleich drohte er mit einem Veto gegen das Verteidigungsgesetz, falls der Kongress darin Grenzen für Militäreinsätze festschreibt; Demokraten verlangen genau das.",
+    "Laut der britischen Seefahrtsbehörde UKMTO wurde der Tanker unter der Flagge Antigua und Barbudas rund 11 Seemeilen nordöstlich von Limah (Oman) getroffen; verletzt wurde niemand. Irans Revolutionsgarden behaupten, seit dem Wochenende seien mehrere Tanker auf Seeminen gelaufen. Das US-Zentralkommando Centcom bestreitet Minentreffer in den offiziellen Fahrrinnen, nicht aber Angriffe insgesamt.",
+    "Die Straße von Hormus ist eine der wichtigsten Routen für Öl und Flüssiggas. Iran hatte zuletzt angekündigt, Schiffen mit Israel-Bezug die Durchfahrt ab Januar für bis zu zwei Jahre zu verweigern. Trump will in dieser Woche Israels neuen Premier Gadi Eisenkot treffen."
+   ],
+   "why": "Eine Ausweitung des Kriegs würde den Ölpreis, der zuletzt bei rund 85 $ je Barrel lag, wieder nach oben treiben und damit Inflation und Zinserwartungen auch in Europa beeinflussen.",
+   "sources": [
+    {
+     "name": "Seatrade Maritime",
+     "url": "https://www.seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims"
+    },
+    {
+     "name": "Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/donald-trump-says-us-could-080155076.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Handel",
+   "title": "USA und Indien unterzeichnen Handelsabkommen am Rande des G20-Gipfels",
+   "summary": "Die USA und Indien haben am Montag in Miami ein Handelsabkommen unterzeichnet. Indien soll nach Reuters-Angaben binnen fünf Jahren US-Waren für rund 500 Mrd. $ kaufen, darunter Energie, Flugzeuge und Rechenzentrumstechnik.",
+   "details": [
+    "Für die USA unterschrieb Handelsbeauftragter Jamieson Greer. Vereinbart sind laut Berichten unter anderem Zollerleichterungen für indisches Spielzeug, Leder, Diamanten und Schmuck. Bereits im Februar hatten beide Seiten eine Senkung der US-Zölle auf indische Waren auf 18 % angekündigt; 2025 hatte Trump sie wegen Indiens Käufen von russischem Öl auf 50 % verdoppelt.",
+    "Viele Einzelheiten sind noch offen, etwa beim politisch heiklen Agrarmarkt. Ökonomen bezweifeln die 500-Mrd.-Zusage, weil sie einen Großteil von Indiens Jahreshaushalt ausmachen würde. In Kraft tritt das Abkommen erst nach Unterzeichnung des Endtextes und Abschluss der Verfahren in Indien."
+   ],
+   "why": "Indien ist die am schnellsten wachsende große Volkswirtschaft; das Abkommen stärkt die Handelsbeziehungen zu den USA, wie viel davon tatsächlich umgesetzt wird, bleibt aber abzuwarten.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+    },
+    {
+     "name": "TRT World",
+     "url": "https://www.trtworld.com/article/edef652ef001"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s4",
+   "section": "welt",
+   "kicker": "China",
+   "title": "Erdbeben im Nordwesten Chinas: mindestens 62 Tote",
+   "summary": "Ein Erdbeben der Stärke 5,8 hat am Montagmorgen die Provinz Gansu im Nordwesten Chinas erschüttert. Nach Staatsmedien starben mindestens 62 Menschen, 121 wurden verletzt.",
+   "details": [
+    "Das Epizentrum lag im Kreis Huining bei der Stadt Baiyin in nur 10 km Tiefe; auch in der Nachbarregion Ningxia gab es Tote. Mehr als 6.300 Häuser wurden beschädigt oder zerstört, weitere Menschen werden unter Trümmern vermutet.",
+    "Über 900 Retter sind im Einsatz. Schnee, Frost und Erdrutsche auf Landstraßen behindern die Arbeiten. Staatschef Xi Jinping ordnete an, alle Kräfte für die Rettung einzusetzen."
+   ],
+   "why": "Die hohe Opferzahl bei mittlerer Stärke zeigt, wie anfällig die einfache Bebauung in ländlichen Regionen Westchinas ist; die Kälte erschwert die Versorgung der Obdachlosen.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Mieten",
+   "title": "Koalition einigt sich auf Mietrechtsreform – Kommission will Mietwucher-Regel ändern",
+   "summary": "Union und SPD haben sich auf eine Mietrechtsreform geeinigt: Kurzzeitmietverträge werden auf sechs Monate begrenzt, Zuschläge für Möblierung gedeckelt. Der Bundestag soll noch diese Woche abstimmen; parallel legte eine Expertenkommission rund 30 weitere Vorschläge vor.",
+   "details": [
+    "Der Gesetzentwurf soll verhindern, dass Vermieter die Mietpreisbremse über befristete oder möblierte Wohnungen umgehen. Kurzzeitmieten dürfen höchstens sechs Monate dauern, bei Bedarf mit vier Monaten Verlängerung; beim Möblierungszuschlag zählt künftig das Alter der Möbel. Für Indexmieten (an die Inflation gekoppelte Mieten) sind strengere Regeln geplant. Mieter mit Rückstand sollen eine Kündigung einmalig durch Nachzahlung abwenden können; Kleinvermieter sind teils ausgenommen.",
+    "Die Mietrechtskommission übergab Justizministerin Stefanie Hubig (SPD) am Montag ihren Bericht. Kern: Mietwucher soll ohne Nachweis ausgenutzter Zwangslage geahndet werden, wenn die Miete mehr als 30 % über der ortsüblichen Vergleichsmiete liegt; das Bußgeld bleibt bei bis zu 50.000 €. Gewinnbringende Untervermietung soll verboten werden. Ein Gesetzentwurf dazu soll Anfang 2027 folgen."
+   ],
+   "why": "Für Mieter in angespannten Wohnungsmärkten wie Frankfurt sollen die Regeln Umgehungen der Mietpreisbremse erschweren; die Vorschläge der Kommission wären ein zweiter Reformschritt im Jahr 2027.",
+   "sources": [
+    {
+     "name": "dpa-AFX (Ariva)",
+     "url": "https://www.ariva.de/news/koalition-vereinbart-neue-regeln-zu-kurzzeitmietvertraegen-12240853"
+    },
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/wohnungskrise-kommission-liefert-vorschlaege-zum-staerkeren-schutz-vor-mietwucher/100275957.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s6",
+   "section": "deutschland",
+   "kicker": "Bundestag",
+   "title": "Merz sagt Regierungserklärung ab – EU-Haushaltsgipfel verschoben",
+   "summary": "Kanzler Merz wird am Mittwoch keine Regierungserklärung im Bundestag abgeben. Das Kanzleramt begründet das damit, dass die EU-Verhandlungen über den nächsten langfristigen Haushalt auf Januar verschoben wurden; die Grünen kritisieren die Absage.",
+   "details": [
+    "Eigentlich sollten die EU-Staats- und Regierungschefs am 17. und 18. Dezember über den Finanzrahmen für 2028 bis 2034 entscheiden. Ratspräsident António Costa hat die Verhandlungen in die zweite Januarhälfte verlegt, nachdem Spaniens Premier Pedro Sánchez erklärt hatte, wegen der Lage in Spanien derzeit nicht zustimmen zu können; nötig ist Einstimmigkeit. Ein verkürztes Treffen in Brüssel am Mittwochabend bleibt.",
+    "Grünen-Fraktionschefin Katharina Dröge hält die Begründung für vorgeschoben und verweist auf die Wahl des AfD-Politikers Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt sowie die Lage der Autoindustrie. Die Grünen verlangen eine Stellungnahme des Kanzlers noch vor Weihnachten."
+   ],
+   "why": "Die Verschiebung lässt offen, wie viel Geld die EU ab 2028 für Wettbewerbsfähigkeit, Verteidigung und die Ukraine einplant und wie hoch Deutschlands Beitrag ausfällt.",
+   "sources": [
+    {
+     "name": "dpa-AFX (Investing)",
+     "url": "https://de.investing.com/news/general-news/regierungserklarung-fallt-aus--grune-haben-fragen-an-merz-3811281"
+    },
+    {
+     "name": "t-online",
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101576700/merz-sagt-regierungserklaerung-ab-gruenen-spitze-veraergert.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "hessen",
+   "kicker": "Finanzplatz",
+   "title": "EZB wählt Design der neuen Euro-Scheine: „Flüsse und Vögel“",
+   "summary": "Die Europäische Zentralbank hat in Frankfurt das Design der nächsten Euro-Banknoten festgelegt: den Entwurf „Flüsse und Vögel“ eines deutschen Ateliers. Die ersten neuen Scheine sollen Anfang der 2030er Jahre in Umlauf kommen.",
+   "details": [
+    "Der EZB-Rat wählte den Entwurf des Ateliers Goppel-Toperngpong aus zehn Vorschlägen, die im Juli nach einem EU-weiten Wettbewerb vorgestellt worden waren. An einer Online-Umfrage beteiligten sich fast 10 Millionen Menschen, zusätzlich wurden 21.000 repräsentativ ausgewählte Bürger befragt; das Motiv erhielt in allen Ländern und Altersgruppen die beste Bewertung.",
+    "Die heutigen Scheine zeigen Fenster, Tore und Brücken. Die neuen sollen bessere Sicherheitsmerkmale haben und umweltfreundlicher hergestellt werden. Die alten Banknoten behalten ihren Wert und bleiben parallel gültig."
+   ],
+   "why": "Für Verbraucher ändert sich auf Jahre nichts; die Neugestaltung soll das Bargeld fälschungssicherer machen, während die EZB parallel den digitalen Euro vorbereitet.",
+   "sources": [
+    {
+     "name": "EZB",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.de.html"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://de.euronews.com/2026/12/14/ezb-praesentiert-neue-euro-banknoten-mit-motiv-flusse-und-vogel"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s8",
+   "section": "hessen",
+   "kicker": "Landespolitik",
+   "title": "Ministerpräsident Rhein will 2028 erneut als CDU-Spitzenkandidat antreten",
+   "summary": "Hessens Ministerpräsident Boris Rhein (CDU) will die CDU auch in die Landtagswahl im Herbst 2028 führen. Damit beendet er Spekulationen über einen Wechsel in die Bundespolitik.",
+   "details": [
+    "Rheins Name war zuletzt als möglicher Nachfolger von Bundespräsident Steinmeier und in Debatten über eine Ablösung von Kanzler Merz gefallen. Inzwischen hat die Union die CSU-Politikerin Ilse Aigner für das Bundespräsidentenamt nominiert. Rhein sagte der dpa, ihn begeistere die Landespolitik.",
+    "Rhein regiert seit 2022, seit 2023 in einer Koalition mit der SPD. Im hr-Hessentrend von Ende Oktober lag die CDU mit 25 % knapp vor der AfD mit 23 %. In der SPD ist offen, ob Wirtschaftsminister Kaweh Mansoori oder Offenbachs Oberbürgermeister Felix Schwenke antritt; die Mitglieder sollen im Frühjahr entscheiden."
+   ],
+   "why": "Die Festlegung sorgt für Klarheit in der Landesregierung; der knappe Abstand zur AfD macht die Wahl 2028 offen.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/politik/boris-rhein-will-2028-wieder-als-cdu-spitzenkandidat-antreten-v1,boris-rhein-kandidatur-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s9",
+   "section": "wirtschaft",
+   "kicker": "Börsen",
+   "title": "KI-Zweifel: Wall Street fällt um 1,2 %, Südkoreas Börse bricht ein",
+   "summary": "Die US-Börsen haben am Montag frühe Gewinne verloren: S&P 500 und Nasdaq schlossen je 1,2 % tiefer, der S&P 500 fiel unter 7.000 Punkte. Am Dienstag folgte Asien, Südkoreas Leitindex Kospi verlor 4,3 %.",
+   "details": [
+    "Auslöser waren erneut Zweifel, ob die hohe Nachfrage nach KI die Bewertungen und die enormen Investitionen in Rechenzentren rechtfertigt. Nvidia verlor 3,1 %, der Dow Jones 1,0 %. In Seoul fielen Samsung um 4,5 % und SK Hynix deutlich, in Taiwan gab der Markt um 2,5 % nach, der japanische Nikkei um 1,1 %.",
+    "Der DAX hatte am Montag noch 0,2 % auf 25.358 Punkte zugelegt, getragen von Autowerten nach einer positiven Einschätzung der britischen Bank Barclays. Der DAX-Future notierte am Dienstagmorgen rund 0,8 % tiefer. Die US-Futures lagen dagegen leicht im Plus, gestützt von den Oracle-Zahlen. Bis Freitag entscheiden EZB, Bank of England und Bank of Japan über ihre Zinsen."
+   ],
+   "why": "Große US-Tech-Werte machen einen erheblichen Teil der beiden Welt-ETFs aus; die Schwankungen bei KI-Aktien wirken daher direkt auf das Portfolio.",
+   "sources": [
+    {
+     "name": "Motley Fool",
+     "url": "https://fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/?amp=&amp=&amp=&amp="
+    },
+    {
+     "name": "AP (KIRO 7)",
+     "url": "https://www.kiro7.com/news/business/asian-stocks-drop/45TCOZ2AUU7GXAY6Y46XULUNYY/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s10",
+   "section": "wirtschaft",
+   "kicker": "Konjunktur",
+   "title": "Ifo senkt Wachstumsprognose und erwartet 3,3 % Inflation im Jahr 2027",
+   "summary": "Das Ifo-Institut rechnet für 2026 nur noch mit 1,2 % Wirtschaftswachstum und für 2027 mit 1,1 %, jeweils weniger als bisher. Die Inflation soll 2027 auf 3,3 % steigen, vor allem wegen hoher Energiepreise.",
+   "details": [
+    "Hohe Energiepreise drücken die Kaufkraft, der private Konsum bleibt schwach. Im dritten Quartal wuchs die Wirtschaft nur um 0,1 %; das Ifo nennt dafür steigende Energiekosten, langes Niedrigwasser und Umstellungen in der Autoindustrie. Das Wachstum 2026 stützt sich vor allem auf Staatsausgaben und Nachfrage aus dem Ausland, etwa durch den KI-Boom.",
+    "Für 2027 erwarten die Forscher eine breitere Erholung, weil Firmen mehr investieren; Aufträge im Maschinenbau steigen bereits. Die Zahl der Erwerbstätigen sinkt 2026 um 210.000 und 2027 um 90.000, die Arbeitslosenquote liegt 2027 bei 6,4 %. Für 2028 erwartet das Ifo 0,7 % Wachstum. Ifo-Konjunkturchef Timo Wollmershäuser nennt die Erholung dennoch intakt."
+   ],
+   "why": "Eine höhere Inflation spricht dafür, dass die EZB die Zinsen am Donnerstag wie erwartet anhebt; für Sparer steigen damit die Zinsen, für Kreditnehmer die Kosten.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/konjunktur/ifo-prognose-ifo-institut-senkt-konjunkturprognose-fuer-2027/100277522.html"
+    },
+    {
+     "name": "Ifo",
+     "url": "https://www.ifo.de/pressemitteilung/2026-12-14/ifo-institut-senkt-prognose-hohe-energiepreise-bremsen-erholung"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s11",
+   "section": "tech",
+   "kicker": "KI-Firmen",
+   "title": "Oracle übertrifft Erwartungen und sieht KI-Ausbau bis 2030 finanziert",
+   "summary": "Der US-Softwarekonzern Oracle hat im abgelaufenen Quartal 22,1 Mrd. $ umgesetzt, 38 % mehr als vor einem Jahr und mehr als erwartet. Das Geschäft mit Cloud-Rechenleistung, vor allem für KI, wuchs um 146 %; die Aktie stieg nachbörslich.",
+   "details": [
+    "Oracle betreibt große Rechenzentren, in denen unter anderem KI-Firmen ihre Modelle trainieren. Der gesamte Cloud-Umsatz stieg um 80 % auf 14,3 Mrd. $. Der Bestand an vertraglich zugesagten, noch nicht erbrachten Aufträgen liegt bei 638 Mrd. $ – nach Berichten etwas weniger als im Vorquartal.",
+    "Anleger hatten vor allem auf die Finanzierung geachtet, weil Oracle für den Ausbau hohe Schulden aufgenommen hat. Der Konzern erklärte nun, die Investitionen bis zum Geschäftsjahr 2030 seien vollständig finanziert, abgesehen von der Umschuldung bestehender Kredite. Für das laufende Geschäftsjahr erwartet Oracle mehr als 90 Mrd. $ Umsatz."
+   ],
+   "why": "Die Zahlen gelten als Test für die Finanzierbarkeit des KI-Booms; sie dämpfen Sorgen etwas, die Märkte reagierten am Dienstagmorgen aber verhalten.",
+   "sources": [
+    {
+     "name": "Benzinga",
+     "url": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/oracle-stock-climbs-as-q2-earnings-and-revenue-top-estimates-5085911"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s12",
+   "section": "tech",
+   "kicker": "Autos",
+   "title": "EU-Staaten stimmen heute über Teslas Fahrassistenten ab",
+   "summary": "Ein Fachausschuss der EU-Mitgliedstaaten entscheidet heute, ob Teslas Fahrassistenz-System, in Europa „Tesla Assisted Driving“ genannt, in der ganzen EU genutzt werden darf. Nötig ist eine qualifizierte Mehrheit der Staaten.",
+   "details": [
+    "Das System kann auf Straßen selbstständig lenken, bremsen und beschleunigen; der Fahrer muss es aber ständig überwachen. Die niederländische Zulassungsbehörde RDW hat es im April vorläufig erlaubt, elf Staaten erkennen das bereits national an. Die Abstimmung war mehrfach verschoben worden.",
+    "Für Europa wurde das System angepasst: Es darf Tempolimits nur noch um 10 % statt 50 % überschreiten, ab 130 km/h müssen die Hände am Lenkrad sein. Der Europäische Verkehrssicherheitsrat ETSC kritisiert, bei einem Test in Brüssel habe das Auto Tempo-30-Zonen häufig überschritten und Radfahrer verbotswidrig überholt; Schweden äußerte Bedenken zur Geschwindigkeit."
+   ],
+   "why": "Eine Zulassung würde den Fahrassistenten auch in Deutschland verfügbar machen und gilt als wichtig für Teslas Geschäft in Europa; zugleich wäre sie ein Präzedenzfall für die Regeln zum assistierten Fahren.",
+   "sources": [
+    {
+     "name": "heise",
+     "url": "https://www.heise.de/news/Tesla-Assisted-Driving-EU-Entscheidung-verschiebt-sich-auf-15-Dezember-11539133.html"
+    },
+    {
+     "name": "ETSC",
+     "url": "https://etsc.eu/qa-eu-approval-of-tesla-assisted-driving-formerly-tesla-fsd/"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Großbritannien: Premier Andy Burnham macht „fast sicher“ den russischen Geheimdienst FSB für einen Cyberangriff auf den britischen Energiesektor im Juni verantwortlich; London verhängte Sanktionen gegen dessen Einheit „Zentrum 16“.",
+   "sources": [
+    {
+     "name": "AP (ABC News)",
+     "url": "https://abcnews.com/Technology/wireStory/british-leader-russia-cyberattack-uk-energy-sector-june-138898600"
+    }
+   ]
+  },
+  {
+   "text": "Puma: Weil ein Lizenzpartner in den USA und Kanada nicht zahlen kann, erwartet der Sportartikelhersteller 2026 einen operativen Verlust von mehr als 130 Mio. €; die Aktie fiel um 13,3 % auf den tiefsten Stand seit März.",
+   "sources": [
+    {
+     "name": "dpa-AFX (Ariva)",
+     "url": "https://www.ariva.de/news/roundup-2-puma-verfehlt-ergebnisausblick-aktie-deutlich-12240469"
+    }
+   ]
+  },
+  {
+   "text": "Bayer: Die Aktie stieg um 4,8 %, nachdem ein Blutverdünner des US-Konkurrenten Bristol Myers Squibb in einer Studie gescheitert ist; das Mittel galt als Wettbewerber für Bayers Präparat Asundexian.",
+   "sources": [
+    {
+     "name": "dpa-AFX (onvista)",
+     "url": "https://www.onvista.de/news/2026/12-14-roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-zinsentscheidungen-0-10-26592045"
+    }
+   ]
+  },
+  {
+   "text": "Justiz: Der Bundesgerichtshof verkündet heute um 12 Uhr eine Entscheidung im Streit um Lieferungen von Corona-Schutzmasken.",
+   "sources": [
+    {
+     "name": "dpa-AFX (onvista)",
+     "url": "https://onvista.de/news/2026/12-15-tagesvorschau-termine-am-15-dezember-2026-0-10-26592200"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neg",
+    "label": "Leicht schwächer",
+    "text": "Der DAX-Future liegt rund 0,8 % im Minus, nachdem Wall Street nach dem DAX-Schluss nachgab und Asiens Chipwerte einbrachen; US-Futures erholen sich leicht.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Zinserhöhungen von EZB, Bank of England und Bank of Japan, Micron-Zahlen und der große Verfallstag am Freitag dürften für Ausschläge sorgen.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "neg",
+   "label": "Abgabedruck bei Tech",
+   "text": "Nach rund 3,2 % Verlust in der Vorwoche fiel der S&P 500 am Montag um weitere 1,2 % unter 7.000 Punkte; Treiber sind Zweifel an der Finanzierung des KI-Booms und die Zinswende der Notenbanken. Der DAX hält sich knapp über 25.000 Punkten.",
+   "sources": [
+    {
+     "name": "Motley Fool",
+     "url": "https://fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/?amp=&amp=&amp=&amp="
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neu",
+    "label": "Schwankend",
+    "text": "Steigende Leitzinsen in Europa und Japan, eine mögliche weitere Fed-Erhöhung im Januar und das Risiko einer Eskalation im Iran-Krieg sprechen für unruhige Wochen; die Feiertage dünnen den Handel aus.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Starke Gewinne bei KI-Anbietern wie Oracle stehen hohen Bewertungen und höheren Zinsen gegenüber; entscheidend wird, ob die KI-Investitionen genug Erträge bringen.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Oracle meldet 146 % Wachstum im KI-Cloud-Geschäft und erklärt seinen Ausbau für finanziert – ein Signal gegen die Finanzierungssorgen.",
+    "sources": [
+     {
+      "name": "Benzinga",
+      "url": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80"
+     }
+    ]
+   },
+   {
+    "text": "Der Dollar ist gefragt, ein Euro kostet rund 1,074 $; das erhöht den Euro-Wert der US-Aktien im Portfolio.",
+    "sources": [
+     {
+      "name": "AP (KIRO 7)",
+      "url": "https://www.kiro7.com/news/business/asian-stocks-drop/45TCOZ2AUU7GXAY6Y46XULUNYY/"
+     }
+    ]
+   },
+   {
+    "text": "Die Rendite zehnjähriger US-Staatsanleihen sank auf rund 4,85 %; niedrigere Renditen stützen die Bewertung von Wachstumsaktien.",
+    "sources": [
+     {
+      "name": "Motley Fool",
+      "url": "https://fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/?amp=&amp=&amp=&amp="
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Zweifel an den hohen KI-Investitionen belasten Chipwerte weltweit: Nvidia fiel um 3,1 %, Südkoreas Kospi um 4,3 %.",
+    "sources": [
+     {
+      "name": "AP (KIRO 7)",
+      "url": "https://www.kiro7.com/news/business/asian-stocks-drop/45TCOZ2AUU7GXAY6Y46XULUNYY/"
+     }
+    ]
+   },
+   {
+    "text": "Notenbanken straffen: EZB, Bank of England und Bank of Japan dürften diese Woche die Zinsen erhöhen, nachdem die Fed bereits angehoben hat.",
+    "sources": []
+   },
+   {
+    "text": "Trumps Drohung mit einer Offensive gegen Iran und Angriffe auf Tanker in Hormus halten das Risiko steigender Ölpreise hoch.",
+    "sources": [
+     {
+      "name": "Seatrade Maritime",
+      "url": "https://www.seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "−1,2 %",
+    "tone": "neg",
+    "note": "Mo., 6.985 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "+0,2 %",
+    "tone": "pos",
+    "note": "Mo., 25.358 Punkte"
+   },
+   {
+    "label": "S&P-500-Futures",
+    "value": "≈ +0,5 %",
+    "tone": "pos",
+    "note": "ungefähr, Di. früh"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,50 %",
+    "note": "Sitzung 17.12."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "4,00–4,25 %",
+    "note": "nächste Sitzung Ende Jan."
+   },
+   {
+    "label": "DAX-Future",
+    "value": "−0,8 %",
+    "tone": "neg",
+    "note": "Di., 6 Uhr"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "Ende des G20-Gipfels, abends Essen Trump–Xi; EU-Abstimmung über Teslas Fahrassistenten"
+   },
+   {
+    "when": "Heute",
+    "text": "11:00 ZEW-Konjunkturerwartungen; 14:30 US-Erzeugerpreise; BGH zu Corona-Masken"
+   },
+   {
+    "when": "Mi.",
+    "text": "Einkaufsmanagerindizes; US-Einzelhandelsumsatz; verkürztes EU-Treffen in Brüssel"
+   },
+   {
+    "when": "Do.",
+    "text": "Zinsentscheide von EZB (2,75 % erwartet) und Bank of England; Ifo-Geschäftsklima; Micron, Nike"
+   },
+   {
+    "when": "Fr.",
+    "text": "Bank of Japan; großer Verfallstag an den Börsen"
+   },
+   {
+    "when": "21. Dez.",
+    "text": "Anthropic wird in den Nasdaq 100 aufgenommen"
+   },
+   {
+    "when": "24./25. Dez.",
+    "text": "Von Russland zugesagte Weihnachtsfeuerpause in der Ukraine"
+   },
+   {
+    "when": "10. Jan.",
+    "text": "Handelsfrieden zwischen USA und China läuft aus"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
