@@ -1,0 +1,484 @@
+{
+ "date": "2026-12-16",
+ "meta": {
+  "note": "Mittwochsausgabe: US- und DAX-Werte vom Dienstag, Futures und Asien vom Mittwochmorgen. MSCI-World-Schlusswert nicht ermittelbar, ersatzweise S&P 500. NZZ war nicht abrufbar; mehrere Meldungen stützen sich auf Agenturtexte (dpa, AP, Reuters) bei Partnerportalen. Keine Anlageberatung.",
+  "generated": "2026-12-16T07:00+01:00"
+ },
+ "glance": [
+  {
+   "text": "Erste 500 Gefangene pro Seite sind ausgetauscht, heute folgt Teil zwei; Selenskyj bietet bei Kriegsende seinen Rückzug an, in Kiew sterben sieben Menschen.",
+   "story": "s1"
+  },
+  {
+   "text": "Der G20-Gipfel endet mit einer Erklärung ohne Klimaschutz und ohne Ukraine-Krieg; Brasilien unterschreibt nicht, Trump stellt Xi mehr Chip-Exporte in Aussicht.",
+   "story": "s2"
+  },
+  {
+   "text": "Wall Street fällt den zweiten Tag in Folge: S&P 500 −1,3 %, Dow und Nasdaq haben ihre Jahresgewinne verloren; der DAX-Future liegt im Minus.",
+   "story": "s7"
+  },
+  {
+   "text": "Der EU-Gipfel soll heute Pablo Hernández de Cos zum EZB-Präsidenten ernennen; morgen wird die dritte Zinserhöhung des Jahres auf 2,75 % erwartet.",
+   "story": "s8"
+  },
+  {
+   "text": "Der Landtag in Sachsen-Anhalt stimmt heute über die Kündigung der Rundfunkstaatsverträge ab; mit den Stimmen des BSW gilt eine Mehrheit als sicher.",
+   "story": "s4"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Gefangenenaustausch läuft – Selenskyj bietet Rückzug bei Kriegsende an",
+   "summary": "Russland und die Ukraine haben am Dienstag je 500 Kriegsgefangene ausgetauscht, insgesamt sollen es je 1.702 werden. Präsident Selenskyj bot an abzutreten, falls Russland den Krieg beendet; abends tötete ein russischer Raketenangriff in Kiew mindestens sieben Menschen.",
+   "details": [
+    "Der Austausch findet an der ukrainisch-belarussischen Grenze statt und soll heute fortgesetzt werden. Er wurde im November bei direkten Gesprächen in Abu Dhabi unter US-Vermittlung vereinbart; Belarus tritt als Vermittler auf. Die US-Gesandten Steve Witkoff und Jared Kushner reisen zur Grenze, um den Austausch zu begleiten.",
+    "In einem Reuters-Interview sagte Selenskyj, er werde sein Amt abgeben und nicht mehr kandidieren, wenn Russland den Krieg beende. Putins Vorwurf, die Regierung in Kiew sei nicht legitim, nannte er einen Vorwand. Eine Einladung Trumps zu Gesprächen in Moskau lehnte er ab, einen neutralen Ort würde er akzeptieren. Trump hatte beim G20-Gipfel gesagt, zum Tango gehörten zwei, und dabei auch Selenskyj in die Pflicht genommen; Großbritannien widersprach.",
+    "Der Raketenangriff traf am Dienstagabend unter anderem eine Bushaltestelle, laut Bürgermeister Klitschko wurden zehn Menschen verletzt. Die von beiden Seiten bestätigten Feiertags-Waffenruhen beginnen am 24. Dezember."
+   ],
+   "why": "Gefangenenaustausch und Feuerpausen gelten als vorsichtige Vertrauenssignale, die anhaltenden Angriffe zeigen aber, wie weit ein Waffenstillstand noch entfernt ist.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-rueckzug-bei-kriegsende-an/27982126.html"
+    },
+    {
+     "name": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/russland-ukraine-krieg-gefangenenaustausch-100.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "G20",
+   "title": "G20-Erklärung erstmals ohne Klimaschutz – Trump stellt Xi mehr Chips in Aussicht",
+   "summary": "Der G20-Gipfel in Miami endete mit der „Doral-Erklärung“, die erstmals den Klimawandel und auch den Ukraine-Krieg nicht erwähnt; Brasilien unterschrieb nicht. Beim anschließenden Abendessen sagte Trump laut chinesischer Darstellung Xi Jinping mehr Chip-Exporte nach China zu.",
+   "details": [
+    "Die Erklärung betont das Recht jedes Landes, seinen Energiemix selbst zu wählen, und nennt konventionelle Energie gleichrangig neben emissionsarmen Technologien. Zu Kriegen heißt es nur allgemein, ihre Beilegung sei für Wachstum wichtig. Brasiliens Präsident Lula lehnte die Unterschrift ab, weil der Klimawandel fehle. Kanzler Merz stellte nach Putins Videoschalte den russischen Außenminister Lawrow zur Rede.",
+    "Laut der Nachrichtenagentur Xinhua erzielten Xi und Trump beim Abendessen eine „wichtige Übereinstimmung“; beide wollen im Chipsektor zusammenarbeiten. Zum Handelsfrieden, der am 10. Januar ausläuft, enthält die chinesische Darstellung nichts. Trump hatte vorab erklärt, er sei zu einer Verlängerung bereit. Den G20-Vorsitz übernimmt 2027 Großbritannien."
+   ],
+   "why": "Mehr US-Chipexporte und eine Verlängerung des Handelsfriedens würden Tech-Konzerne und Lieferketten entlasten; offiziell bestätigt ist von US-Seite bisher nichts.",
+   "sources": [
+    {
+     "name": "ZDFheute",
+     "url": "https://zdfheute.de/politik/ausland/klima-g20-miami-erklaerung-klimawandel-100.html"
+    },
+    {
+     "name": "MLQ (Xinhua)",
+     "url": "https://mlq.ai/news/china-says-trump-told-xi-the-us-is-willing-to-export-more-chips/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Nahost",
+   "title": "EU und Israels neue Regierung suchen einen Neuanfang",
+   "summary": "EU-Außenbeauftragte Kaja Kallas hat in Jerusalem Israels neuen Außenminister Jair Lapid getroffen und von einer Chance gesprochen, die Beziehungen neu aufzustellen. Brüssel prüft, ob es Strafmaßnahmen aus der Zeit der Regierung Netanjahu zurücknimmt.",
+   "details": [
+    "Die Regierung von Gadi Eisenkot hatte Netanjahu vergangene Woche abgelöst. Im Juni hatte Israel den Kontakt zu Kallas abgebrochen. Konkret geht es um einen nie beschlossenen Kommissionsvorschlag, israelische Start-ups teilweise vom EU-Forschungsprogramm Horizon Europe auszuschließen.",
+    "Die EU verlangt mehr humanitäre Hilfe für Gaza, ein Vorgehen gegen Gewalt radikaler Siedler im Westjordanland und die Freigabe zurückgehaltener palästinensischer Steuereinnahmen. Lapid räumte eine humanitäre Tragödie in Gaza ein. Er ist im Januar nach Brüssel eingeladen."
+   ],
+   "why": "Eine Annäherung würde den Streit innerhalb der EU über Sanktionen gegen Israel entschärfen, in dem Deutschland bislang zu den Bremsern gehörte.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/international/diplomatisches-tauwetter-israels-neue-regierung-und-eu-hoffen-auf-einen-neuanfang/100277923.html"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://de.euronews.com/2026/12/15/brussel-eu-kurswechsel-israel"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s4",
+   "section": "deutschland",
+   "kicker": "Rundfunk",
+   "title": "Sachsen-Anhalt stimmt heute über Kündigung der Rundfunkverträge ab",
+   "summary": "Der Landtag in Magdeburg berät heute einen AfD-Antrag, die Staatsverträge für den öffentlich-rechtlichen Rundfunk zum Ende 2029 zu kündigen. Weil das BSW zustimmen will, gilt eine Mehrheit als so gut wie sicher.",
+   "details": [
+    "Die AfD stellt seit vergangener Woche mit Ulrich Siegmund den Ministerpräsidenten und nennt die Kündigung die erste Amtshandlung ihres 100-Tage-Programms. Seit einer Verfassungsänderung im Mai muss der Landtag einer Kündigung zustimmen; nötig ist die Mehrheit der abgegebenen Stimmen.",
+    "Die Staatsverträge regeln unter anderem Auftrag und Finanzierung von ARD, ZDF und Deutschlandradio sowie des MDR. Das BSW spricht von einem Anstoß für überfällige Reformen. Redaktionsvertreter nennen den Antrag einen Angriff auf die Unabhängigkeit des Rundfunks, die Grünen wollen stattdessen eine Reformkommission."
+   ],
+   "why": "Kündigt ein Land, müssen die übrigen Länder die Finanzierung und Organisation des Rundfunks neu verhandeln; bis Ende 2029 bleibt Zeit dafür.",
+   "sources": [
+    {
+     "name": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/bsw-afd-kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Digitales",
+   "title": "Digitaler Führerschein startet heute in der i-Kfz-App",
+   "summary": "Ab heute lässt sich der Führerschein in der kostenlosen i-Kfz-App des Kraftfahrt-Bundesamts auf dem Smartphone hinterlegen. Er gilt zunächst nur in Deutschland, die Plastikkarte bleibt gültig.",
+   "details": [
+    "Nötig sind ein NFC-fähiges Smartphone (ab iOS 17 oder Android 12) und ein Personalausweis mit aktivierter Online-Ausweisfunktion samt PIN. Ein Foto der Karte gilt nicht als Nachweis. Verkehrsminister Bilger und Digitalminister Wildberger stellen das Verfahren heute um 13 Uhr vor.",
+    "Die Nutzung ist freiwillig. Bis das Lichtbild in die App integriert ist, muss bei Kontrollen zusätzlich der Personalausweis oder Pass dabei sein. Für Fahrten ins Ausland bleibt die Karte nötig; ein EU-weiter digitaler Führerschein ist erst gegen 2030 vorgesehen."
+   ],
+   "why": "Für Autofahrer im Inland entfällt künftig die Pflicht, die Karte mitzunehmen; im Alltag ersetzt die App sie aber vorerst nur teilweise.",
+   "sources": [
+    {
+     "name": "ADAC",
+     "url": "https://www.adac.de/verkehr/rund-um-den-fuehrerschein/aktuelles/digitaler-fuehrerschein/"
+    },
+    {
+     "name": "heise",
+     "url": "https://www.heise.de/news/i-Kfz-App-ist-bereit-fuer-den-digitalen-Fuehrerschein-11562136.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s6",
+   "section": "hessen",
+   "kicker": "Landesfinanzen",
+   "title": "Rechnungshof: Hessen macht trotz Mehreinnahmen 400 Mio. € Defizit",
+   "summary": "Hessen hat 2025 rund 400 Mio. € mehr ausgegeben als eingenommen, obwohl die Steuereinnahmen um 1,4 Mrd. € stiegen. Der Landesrechnungshof mahnt die Regierung zum Sparen.",
+   "details": [
+    "Laut Jahresbericht standen 38,3 Mrd. € Einnahmen 38,7 Mrd. € Ausgaben gegenüber; es ist das dritte Defizitjahr in Folge, 2024 lag es noch bei rund 3,6 Mrd. €. Die Zinsausgaben stiegen um 144 Mio. € auf über 1 Mrd. €, die Investitionen in Infrastruktur sanken.",
+    "Rechnungshofpräsident Uwe Becker fordert klare Prioritäten und warnt davor, sich auf dauerhaft hohe Steuereinnahmen zu verlassen. Als Beispiele nennt der Bericht die parallelen kleinen Fächer an den Unis Frankfurt, Marburg und Gießen und das teilprivatisierte Gefängnis Hünfeld, das ab 2028 wieder ganz staatlich betrieben wird."
+   ],
+   "why": "Steigende Zinslasten engen den Spielraum des Landes ein; auch Kommunen wie Frankfurt, das für 2027 ein Defizit von rund 325 Mio. € plant, stehen unter Spardruck.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/politik/400-millionen-euro-defizit-rechnungshof-mahnt-hessen-zum-sparen-v1,rechnungshof-118.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "wirtschaft",
+   "kicker": "Börse",
+   "title": "Wall Street fällt weiter – Dow und Nasdaq verlieren Jahresgewinne",
+   "summary": "Der S&P 500 hat am Dienstag 1,3 % auf 6.893 Punkte verloren, der Dow Jones 1,6 % und die Nasdaq 0,9 %; Dow und Nasdaq liegen damit seit Jahresbeginn im Minus. Der DAX schloss 0,85 % tiefer bei 25.142 Punkten.",
+   "details": [
+    "Belastet haben erneut große Tech-Werte: Nvidia fiel um 3,6 % und notiert rund halb so hoch wie im Oktober, Apple und Microsoft gaben ebenfalls nach. Oracle stieg nach starken Zahlen um 9,9 %. Die US-Erzeugerpreise kühlten sich im November wegen gesunkener Energiepreise etwas ab, Anleger rechnen aber weiter mit Zinserhöhungen der Fed im Jahr 2027.",
+    "In Frankfurt drückten schwächere ZEW-Konjunkturerwartungen auf die Stimmung, Heidelberg Materials verlor 7,1 %. In Asien war das Bild am Mittwoch uneinheitlich: Der Nikkei fiel laut AP um 1,3 %, Südkoreas Kospi erholte sich leicht. Heute folgen die US-Einzelhandelsumsätze für November."
+   ],
+   "why": "Der hohe Anteil von US-Tech-Aktien in den Welt-ETFs macht das Portfolio für die Zweifel an den KI-Investitionen besonders anfällig.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
+    },
+    {
+     "name": "AP (WSLS)",
+     "url": "https://www.wsls.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s8",
+   "section": "wirtschaft",
+   "kicker": "EZB",
+   "title": "EU-Gipfel ernennt neuen EZB-Chef – morgen Zinserhöhung erwartet",
+   "summary": "Die EU-Staats- und Regierungschefs sollen heute in Brüssel den Spanier Pablo Hernández de Cos zum Nachfolger von EZB-Präsidentin Christine Lagarde ernennen. Am Donnerstag dürfte die EZB den Einlagensatz von 2,50 % auf 2,75 % anheben.",
+   "details": [
+    "Lagarde hatte Ende Oktober angekündigt, die EZB vorzeitig zum 7. Februar 2027 zu verlassen. Hernández de Cos, 55, leitet die Bank für Internationalen Zahlungsausgleich in Basel und war bis 2024 Chef der spanischen Notenbank; er gilt als Vertreter einer eher lockeren Geldpolitik. Der deutsche Ökonom Markus Brunnermeier soll Chefvolkswirt werden. Die Amtszeit dauert acht Jahre.",
+    "In einer Reuters-Umfrage erwarten alle befragten Ökonomen für Donnerstag die dritte Zinserhöhung des Jahres. Die Inflation im Euroraum lag im November bei 3,7 %, getrieben von Energiepreisen, die 18,1 % über dem Vorjahr lagen; als Hauptursache gilt der Iran-Krieg. Eine knappe Mehrheit rechnet mit einem weiteren Schritt im ersten Quartal 2027."
+   ],
+   "why": "Höhere Zinsen verteuern Kredite und dämpfen die Konjunktur, machen aber Tages- und Festgeld attraktiver; ein eher lockerer EZB-Chef könnte den Zinsgipfel früher erreichen lassen.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/nachfolge-bei-der-notenbank-eu-gipfel-spanier-hernandez-de-cos-soll-ezb-chef-werden/100273055.html"
+    },
+    {
+     "name": "Cash-Online",
+     "url": "https://www.cash-online.de/a/ezb-zinsentscheid-oekonomen-erwarten-dritte-zinserhoehung-2026-733470/"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s9",
+   "section": "tech",
+   "kicker": "Autonomes Fahren",
+   "title": "EU-Staaten machen Weg für Teslas Fahrassistenten frei",
+   "summary": "Ein Fachausschuss der EU-Mitgliedstaaten hat mit qualifizierter Mehrheit zugestimmt, dass Teslas Fahrassistent „Tesla Assisted Driving“ in der ganzen EU zugelassen werden darf. Die EU-Kommission will im Januar entscheiden, danach wäre er auch in Deutschland nutzbar.",
+   "details": [
+    "Das System, in den USA als „Full Self-Driving (Supervised)“ bekannt, lenkt, bremst und beschleunigt selbstständig, der Fahrer muss aber aufmerksam bleiben. Bisher ist es in zwölf EU-Ländern erlaubt, etwa in den Niederlanden und Italien; die übrigen 15, darunter Deutschland und Frankreich, folgen nach der Kommissionsentscheidung.",
+    "Tesla hat Auflagen akzeptiert: Das System darf das Tempolimit höchstens um 10 % überschreiten, ab 130 km/h müssen die Hände am Lenkrad sein. Verkehrssicherheitsverbände kritisieren die Zulassung."
+   ],
+   "why": "Es wäre das erste weitgehend selbststeuernde Assistenzsystem eines US-Herstellers mit EU-weiter Zulassung und erhöht den Druck auf deutsche Autobauer.",
+   "sources": [
+    {
+     "name": "heise",
+     "url": "https://www.heise.de/news/EU-gruenes-Licht-fuer-Teslas-neues-Fahrassistenzsystem-11561397.html"
+    },
+    {
+     "name": "TeslAnt",
+     "url": "https://teslant.com/en/news/eu-member-states-approve-tesla-assisted-driving-tcmv-2026-12"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Hormus: Irans Revolutionsgarden melden zwei weitere Tanker, die am Montag auf Minen gelaufen seien; die katarische Reederei Nakilat bestätigt Schäden an einem LNG-Tanker nach einem Treffer durch ein unbekanntes Objekt.",
+   "sources": [
+    {
+     "name": "Iran International",
+     "url": "https://www.iranintl.com/en/202612155153"
+    },
+    {
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/iran-us-tensions-simmer-qatari-tanker-hit-hormuz"
+    }
+   ]
+  },
+  {
+   "text": "SPD: Die designierte Parteichefin Manuela Schwesig schlägt heute Abend den Gremien ihren Co-Vorsitzenden vor; im Gespräch sind Hubertus Heil und Leipzigs OB Burkhard Jung. Gewählt wird am 16. und 17. Januar in Bremen.",
+   "sources": [
+    {
+     "name": "dpa (ad-hoc-news)",
+     "url": "https://www.ad-hoc-news.de/politik/spd-spitze-schwesig-schlaegt-mittwoch-ihren-co-vorsitzenden-vor/70675064"
+    }
+   ]
+  },
+  {
+   "text": "Frankreich: Die Minderheitsregierung von Premier Sébastien Lecornu hat vier weitere Misstrauensanträge überstanden und Teile des Haushalts ohne Endabstimmung durchgesetzt; weitere Voten werden erwartet.",
+   "sources": [
+    {
+     "name": "dpa-AFX (onvista)",
+     "url": "https://www.onvista.de/news/2026/12-14-roundup-frankreich-regierung-uebersteht-misstrauensvoten-0-10-26591928"
+    }
+   ]
+  },
+  {
+   "text": "Wohnen: Der Bundestag stimmt am Donnerstag über die Mietrechtsreform ab; Indexmieten sollen in angespannten Märkten oberhalb von 3 % Erhöhung pro Jahr nur noch zur Hälfte wirksam werden.",
+   "sources": [
+    {
+     "name": "Bundestag",
+     "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-mietrecht-1245302"
+    }
+   ]
+  },
+  {
+   "text": "Gold: Der Goldpreis stieg am Dienstag um 1,1 % auf rund 3.706 $ je Feinunze, während Öl auf den tiefsten Stand seit etwa vier Monaten fiel.",
+   "sources": [
+    {
+     "name": "AP (WSLS)",
+     "url": "https://www.wsls.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neg",
+    "label": "Leicht schwächer",
+    "text": "Der DAX-Future lag um 6 Uhr rund 0,6 % im Minus, die US-Futures geben leicht nach und Japans Börse verlor; am Nachmittag können die US-Einzelhandelsumsätze die Richtung ändern.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Die erwartete EZB-Zinserhöhung, Micron-Zahlen am Donnerstag, die Bank of Japan und der große Verfallstag am Freitag dürften für Ausschläge in beide Richtungen sorgen.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "neg",
+   "label": "Deutlicher Abgabedruck",
+   "text": "Nach rund 3,2 % Minus in der Vorwoche verlor der S&P 500 am Montag 1,2 % und am Dienstag 1,3 %; Treiber sind Zweifel an den KI-Investitionen und die Aussicht auf weitere Zinserhöhungen. Der DAX fiel am Dienstag um 0,85 % auf 25.142 Punkte.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "An den Terminmärkten gilt eine weitere Fed-Zinserhöhung im Januar als wahrscheinlich, EZB und Bank of Japan straffen ebenfalls; über die Feiertage ist dünner Handel mit stärkeren Ausschlägen möglich.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Starke Zahlen von KI-Anbietern wie Oracle stehen hohen Bewertungen, steigenden Zinsen und dem Iran-Krieg gegenüber; entscheidend bleibt, ob die KI-Investitionen genug Gewinn abwerfen.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Die US-Erzeugerpreise kühlten sich im November etwas ab, die Renditen der US-Staatsanleihen gaben nach; das entlastet Wachstumsaktien.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
+     }
+    ]
+   },
+   {
+    "text": "Oracle stieg nach starken Zahlen um 9,9 % – ein Zeichen, dass die Nachfrage nach KI-Rechenleistung hoch bleibt.",
+    "sources": [
+     {
+      "name": "AP (WSLS)",
+      "url": "https://www.wsls.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+     }
+    ]
+   },
+   {
+    "text": "Der Dollar bleibt fest, ein Euro kostet rund 1,075 $; das stützt den Euro-Wert der US-Aktien im Portfolio. Zudem fiel Öl auf ein Vier-Monats-Tief, was den Inflationsdruck mindert.",
+    "sources": [
+     {
+      "name": "AP (WSLS)",
+      "url": "https://www.wsls.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Zweifel am KI-Boom: Nvidia fiel um 3,6 % und notiert rund halb so hoch wie im Oktober, die Nasdaq hat ihren Jahresgewinn verloren.",
+    "sources": [
+     {
+      "name": "AP (WSLS)",
+      "url": "https://www.wsls.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+     }
+    ]
+   },
+   {
+    "text": "Notenbanken straffen weiter: Die EZB dürfte am Donnerstag erhöhen, für die Fed erwarten Anleger 2027 mindestens zwei weitere Schritte.",
+    "sources": [
+     {
+      "name": "Cash-Online",
+      "url": "https://www.cash-online.de/a/ezb-zinsentscheid-oekonomen-erwarten-dritte-zinserhoehung-2026-733470/"
+     }
+    ]
+   },
+   {
+    "text": "Neue Angriffe auf Schiffe in der Straße von Hormus halten das Risiko eines erneuten Ölpreisanstiegs hoch.",
+    "sources": [
+     {
+      "name": "Iran International",
+      "url": "https://www.iranintl.com/en/202612155153"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "−1,3 %",
+    "tone": "neg",
+    "note": "Di., 6.893 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "−0,85 %",
+    "tone": "neg",
+    "note": "Di., 25.142 Punkte"
+   },
+   {
+    "label": "Nasdaq-100-Futures",
+    "value": "≈ −0,4 %",
+    "tone": "neg",
+    "note": "ungefähr, vorbörslich"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,50 %",
+    "note": "Sitzung 17.12."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "4,00–4,25 %",
+    "note": "nächste Sitzung Ende Jan."
+   },
+   {
+    "label": "Gold",
+    "value": "+1,1 %",
+    "tone": "pos",
+    "note": "Di., ≈ 3.706 $/Unze"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "EU-Gipfel in Brüssel mit Ernennung des neuen EZB-Präsidenten; Landtag Sachsen-Anhalt zu Rundfunkverträgen"
+   },
+   {
+    "when": "Heute",
+    "text": "09:30/10:00 Einkaufsmanagerindizes; 14:30 US-Einzelhandelsumsatz; abends SPD-Gremien"
+   },
+   {
+    "when": "Do.",
+    "text": "Zinsentscheide von EZB (2,75 % erwartet) und Bank of England; Bundestag zur Mietrechtsreform; Micron, Nike"
+   },
+   {
+    "when": "Do.",
+    "text": "Puigdemont will seinen Plan für die Unabhängigkeit Kataloniens vorstellen"
+   },
+   {
+    "when": "Fr.",
+    "text": "Bank of Japan; großer Verfallstag an den Börsen"
+   },
+   {
+    "when": "21. Dez.",
+    "text": "Anthropic wird in den Nasdaq 100 aufgenommen"
+   },
+   {
+    "when": "24./25. Dez.",
+    "text": "Erste Feiertags-Waffenruhe in der Ukraine"
+   },
+   {
+    "when": "10. Jan.",
+    "text": "Handelsfrieden zwischen USA und China läuft aus"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
