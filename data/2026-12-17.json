@@ -1,0 +1,559 @@
+{
+ "date": "2026-12-17",
+ "meta": {
+  "note": "Donnerstagsausgabe: US- und DAX-Schluss vom Mittwoch, Asien und Futures vom Donnerstagmorgen. MSCI-World-Schlusswert nicht ermittelbar, ersatzweise S&P 500. NZZ und mehrere Originalseiten nicht abrufbar; einige Meldungen stützen sich auf Agenturtexte bei Partnerportalen. Keine Anlageberatung.",
+  "generated": "2026-12-17T06:59+01:00"
+ },
+ "glance": [
+  {
+   "text": "Iran meldet vier brennende Tanker in der Straße von Hormus und eine „neue Phase“ der Kontrolle; der Ölpreis Brent steigt um 3,6 % auf 86 $.",
+   "story": "s2"
+  },
+  {
+   "text": "Trump legt kurz vor Mitternacht ein Veto gegen das zweite Epstein-Akten-Gesetz ein; das Repräsentantenhaus will es heute überstimmen.",
+   "story": "s3"
+  },
+  {
+   "text": "Die EZB entscheidet heute um 14:15 Uhr; alle befragten Ökonomen erwarten eine Anhebung des Einlagensatzes von 2,50 auf 2,75 %.",
+   "story": "s9"
+  },
+  {
+   "text": "Chipwerte bringen der Wall Street die beste Sitzung seit Wochen (S&P 500 +1,2 %), der DAX fiel dagegen um 1,3 % unter 25.000 Punkte.",
+   "story": "s8"
+  },
+  {
+   "text": "Sachsen-Anhalts Landtag fordert mit den Stimmen von AfD und BSW die Kündigung aller Rundfunkstaatsverträge zum Ende 2029.",
+   "story": "s4"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Größter Gefangenenaustausch fortgesetzt – EU will alle Beitrittskapitel öffnen",
+   "summary": "Russland und die Ukraine haben am Mittwoch je 502 weitere Gefangene ausgetauscht, bis Jahresende sollen weitere 1.400 folgen. Beim EU-Gipfel kündigte Ratspräsident Costa an, bis Jahresende alle Verhandlungskapitel für den EU-Beitritt der Ukraine zu öffnen.",
+   "details": [
+    "Der Austausch an der belarussisch-ukrainischen Grenze ist mit insgesamt 3.404 Gefangenen (1.702 je Seite) der größte des Krieges. Die US-Gesandten Witkoff und Kushner verfolgten ihn vor Ort und sprachen von einem möglichen Einstieg in weitere Diplomatie. Gleichzeitig töteten russische Luftangriffe seit Dienstagabend laut dpa elf Menschen, sieben davon in Kiew; getroffen wurden auch Stromversorgung und Bahnstrecken.",
+    "Beim EU-Gipfel in Brüssel sagte Costa, die Ukraine setze die nötigen Reformen trotz des Krieges um; alle Verhandlungsbündel (Cluster: thematisch gebündelte Kapitel der Beitrittsgespräche) sollen noch 2026 eröffnet werden. Über den EU-Haushalt 2028–2034 und weitere Ukraine-Hilfen soll am 21. Januar entschieden werden. Selenskyj trifft heute Costa und Kommissionschefin von der Leyen."
+   ],
+   "why": "Gefangenenaustausch und Feiertags-Waffenruhen ab 24. Dezember gelten als Vertrauenssignale; die EU bindet die Ukraine zugleich enger an sich, während die Angriffe unvermindert weitergehen.",
+   "sources": [
+    {
+     "name": "dpa (Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/witkoff-kushner-observe-largest-ukraine-154824753.html"
+    },
+    {
+     "name": "UNN",
+     "url": "https://unn.ua/en/news/the-european-council-is-on-track-to-open-the-negotiating-clusters-by-the-end-of-the-year-costa"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Iran",
+   "title": "Iran meldet vier brennende Tanker in Hormus – Ölpreis steigt kräftig",
+   "summary": "Irans Revolutionsgarden melden vier brennende Öltanker in der Straße von Hormus und haben eine „neue Phase der Kontrolle“ der Meerenge ausgerufen. Brent-Öl verteuerte sich daraufhin um 3,6 % auf 86,18 $ je Barrel.",
+   "details": [
+    "Zwei Tanker seien beim Umpumpen von Rohöl zwischen Schiffen im Osten der Meerenge getroffen worden, zwei weitere durch Seeminen im Westen; Reuters konnte das nicht unabhängig prüfen. Nach Angaben der Financial Times griff Iran zwischen dem 13. und 16. Dezember mindestens neun Schiffe an, inzwischen auch vor Fujairah (VAE), in irakischen Gewässern und im Golf von Aden. Die Garden drohen Reedern und Kapitänen mit Strafverfolgung, wenn sie ohne iranische Freigabe fahren.",
+    "Hintergrund ist der Krieg, den die USA und Israel im Februar gegen Iran begonnen haben; seither verlangt Iran, dass Schiffe die Durchfahrt mit seinen Streitkräften abstimmen. Das US-Zentralkommando erklärt, alle Hauptrouten seien minenfrei. Analysten sehen in den Angriffen eine Reaktion darauf, dass die Ölexporte aus der Region zuletzt fast wieder Vorkriegsniveau erreicht hatten – was Irans Druckmittel in den Waffenstillstandsgesprächen mit den USA schwächt."
+   ],
+   "why": "Steigende Ölpreise treiben die ohnehin hohe Inflation in Europa und damit den Druck auf die Notenbanken, die Zinsen weiter anzuheben.",
+   "sources": [
+    {
+     "name": "Reuters (Yahoo)",
+     "url": "https://www.yahoo.com/news/articles/iran-says-oil-tankers-fire-182239338.html"
+    },
+    {
+     "name": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/world/2026/12/17/iran-steps-up-hormuz-attacks-hitting-at-least-9-ships-in"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "USA",
+   "title": "Trump legt Veto gegen zweites Epstein-Akten-Gesetz ein",
+   "summary": "Präsident Trump hat Minuten vor Fristende sein Veto gegen ein Gesetz eingelegt, das die Herausgabe weiterer Ermittlungsakten zu Jeffrey Epstein erzwingen soll. Das Repräsentantenhaus will heute über die Aufhebung abstimmen; nötig sind zwei Drittel in beiden Kammern.",
+   "details": [
+    "Das Gesetz würde Epstein-Opfern, Kongressmitgliedern und Generalstaatsanwälten der Bundesstaaten erlauben, das Justizministerium auf Herausgabe zurückgehaltener Akten zu verklagen; Opfer bekämen Einsicht in ungeschwärzte Unterlagen über sich. Es war im Repräsentantenhaus mit 419 zu 4 Stimmen und im Senat einstimmig beschlossen worden. Ein erstes Gesetz von 2025 hatte zur Veröffentlichung von rund 3,5 Mio. Seiten geführt.",
+    "Trump nannte die Akten „Schnee von gestern“ und erklärte, er sei nie Gegenstand der Ermittlungen gewesen; das Gesetz lähme das Justizministerium. Der republikanische Senator Tom Cotton widersprach dem Veto, der demokratische Fraktionschef Schumer kritisierte es scharf. Speaker Mike Johnson ließ offen, wie er abstimmt."
+   ],
+   "why": "Ein Überstimmen wäre eine seltene Niederlage Trumps gegen Abgeordnete der eigenen Partei; das Thema belastet die Republikaner seit über einem Jahr.",
+   "sources": [
+    {
+     "name": "Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-vetoes-epstein-files-bill-044458136.html"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s4",
+   "section": "deutschland",
+   "kicker": "Rundfunk",
+   "title": "Sachsen-Anhalt beschließt Kündigung der Rundfunkstaatsverträge",
+   "summary": "Der Landtag in Magdeburg hat die Landesregierung mit den Stimmen von AfD und BSW aufgefordert, alle Rundfunkstaatsverträge zum 31. Dezember 2029 zu kündigen. CDU, Linke, SPD und Grüne stimmten dagegen.",
+   "details": [
+    "Der Antrag erhielt 43 Stimmen, die Gegenseite kam auf 39. Betroffen sind unter anderem der Medienstaatsvertrag, die Verträge über Rundfunkbeitrag und -finanzierung sowie die Staatsverträge für ARD, ZDF, Deutschlandradio und MDR. Die AfD will den Rundfunkbeitrag abschaffen und die Sender durch ein deutlich kleineres Angebot ersetzen, das sie „Grundfunk“ nennt.",
+    "Bis zum Ende der Kündigungsfristen ändert sich für Bürger nichts; der Beitrag liegt bei 18,36 € im Monat je Haushalt. Der MDR bestünde für Sachsen und Thüringen fort, Sachsen-Anhalt verlöre aber sein eigenes Programm. Auch danach muss das Land laut Verfassungsrecht ein staatsfernes, vielfältiges Rundfunkangebot sicherstellen; wie das finanziert würde, ist offen."
+   ],
+   "why": "Erstmals leitet ein Land den Ausstieg aus dem gemeinsamen Rundfunksystem ein; die übrigen Länder müssen nun über Finanzierung und Struktur neu verhandeln.",
+   "sources": [
+    {
+     "name": "epd medien",
+     "url": "https://medien.epd.de/article/5717"
+    },
+    {
+     "name": "Berliner Zeitung",
+     "url": "https://www.berliner-zeitung.de/article/magdeburger-landtag-stimmt-fuer-kuendigung-der-rundfunkstaatsvertraege-10707164"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Wohnen",
+   "title": "Kabinett will Enteignung von Wohnungskonzernen stark erschweren",
+   "summary": "Die Bundesregierung hat Eckpunkte für ein Gesetz beschlossen, das die Vergesellschaftung privater Wohnungsbestände wie in Berlin geplant nur noch unter sehr hohen Hürden zulässt. Ein ausdrückliches Verbot enthält es nicht.",
+   "details": [
+    "Vergesellschaftung heißt: Ein Land überführt Wohnungen großer Unternehmen gegen Entschädigung in Gemeineigentum, was Artikel 15 des Grundgesetzes erlaubt. Nach den Eckpunkten kämen nur marktbeherrschende Unternehmen in Frage, es müsste ein erheblicher Wohnungsmangel bestehen und das Land zuvor alle anderen Mittel wie Neubauförderung ausgeschöpft haben. Entschädigt werden soll nach Verkehrswert, ermittelt von einem gerichtlich bestellten Gutachter.",
+    "Anlass sind Koalitionsgespräche in Berlin, wo Linke, Grüne und SPD rund 160.000 Wohnungen großer Konzerne vergesellschaften wollen, wie es ein Volksentscheid 2021 verlangte. Innenminister Dobrindt spricht von einem klaren Rahmen für Investoren, die Linke kündigt eine Klage an. Der Bundestag soll 2027 über einen Gesetzentwurf abstimmen."
+   ],
+   "why": "Eine Entschädigung zum vollen Marktwert würde Vergesellschaftungen so teuer machen, dass sie als Mittel für günstigere Mieten kaum noch in Frage kämen.",
+   "sources": [
+    {
+     "name": "WiWo",
+     "url": "https://www.wiwo.de/politik/deutschland/kabinett-kabinett-setzt-sehr-hohe-huerden-fuer-vergesellschaftung/100278293.html"
+    },
+    {
+     "name": "Tagesspiegel",
+     "url": "https://www.tagesspiegel.de/politik/hohe-hurden-fur-koalitionsplane-in-berlin-kabinett-billigt-eckpunkte-gegen-vergesellschaftungsplane-16416473.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s6",
+   "section": "deutschland",
+   "kicker": "SPD",
+   "title": "SPD nominiert Schwesig und Heil als neue Doppelspitze",
+   "summary": "Die SPD-Gremien haben Manuela Schwesig und Hubertus Heil einstimmig als künftige Parteivorsitzende nominiert, Tim Klüssendorf soll Generalsekretär bleiben. Gewählt wird beim Parteitag am 16. und 17. Januar in Bremen.",
+   "details": [
+    "Schwesig bleibt Ministerpräsidentin in Mecklenburg-Vorpommern; Heil soll als langjähriger Bundestagsabgeordneter und früherer Arbeitsminister die Partei in Berlin vertreten. Leipzigs Oberbürgermeister Burkhard Jung, den viele SPD-Kommunalpolitiker unterstützt hatten, kam nicht zum Zug und akzeptiert die Entscheidung.",
+    "Der bisherige Vorsitzende Lars Klingbeil tritt nicht wieder an, nachdem Co-Chefin Bärbel Bas im Oktober zurückgetreten war. Heil sagte, zwölf Prozent dürften „nicht das letzte Wort der Geschichte“ sein."
+   ],
+   "why": "Die neue Spitze soll die SPD aus dem Umfragetief führen; für die Koalition mit der Union ist entscheidend, wie eng Schwesig und Heil sich an die Regierungslinie binden.",
+   "sources": [
+    {
+     "name": "Sat.1 Newstime",
+     "url": "https://newstime.joyn.de/themen/politik/bestaetigt-schwesig-und-heil-als-co-spd-chefs-nominiert-233050"
+    },
+    {
+     "name": "Tagesspiegel",
+     "url": "https://www.tagesspiegel.de/politik/nachfolge-fur-den-spd-vorsitz-manuela-schwesig-will-hubertus-heil-als-co-chef-16415552.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s7",
+   "section": "hessen",
+   "kicker": "Friedberg",
+   "title": "Ray Barracks in Friedberg: Stadt und Bundeswehr teilen Gelände auf",
+   "summary": "Friedberg und das Verteidigungsministerium teilen das 74 Hektar große Gelände der früheren US-Kaserne Ray Barracks: Der Westen geht an die Stadtentwicklung, der Osten an die Bundeswehr. Ab 2027 sollen dort rund 700 Soldaten und Reservisten stationiert werden.",
+   "details": [
+    "Die Stadt hatte auf dem seit dem Abzug der US-Armee 2007 leerstehenden Areal ein neues Viertel für rund 5.000 Menschen geplant. Im Juni setzte das Verteidigungsministerium das Gelände auf eine Liste von Flächen, die nicht mehr zivil umgewandelt werden dürfen; Hintergrund ist der Ausbau der Bundeswehr. Die nun unterzeichnete Absichtserklärung ist rechtlich nicht bindend.",
+    "Einziehen soll das Heimatschutzbataillon 131, das kritische Infrastruktur schützt und Rekruten ausbildet; geplant sind auch Einheiten für den Cyber- und Informationsraum. Der Bund will eigene Wohnungen für Bedienstete bauen, damit der Wohnungsmarkt nicht zusätzlich belastet wird. Arbeitsgruppen sollen die genaue Grenze festlegen, die Stadt will bis Ende März 2027 grundsätzlich entscheiden."
+   ],
+   "why": "Friedberg, Standort der Technischen Hochschule Mittelhessen, erhält zwar weniger Fläche für Wohnungen, erhofft sich aber Kaufkraft für Handel und Gastronomie.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/gesellschaft/ray-barracks-in-friedberg-sollen-militaerisch-und-zivil-genutzt-werden-v2,bundeswehr-ausbau-hessen-100.html"
+    },
+    {
+     "name": "Wetterauer Zeitung",
+     "url": "https://www.wetterauer-zeitung.de/wetterau/friedberg-ort28695/so-teilen-stadt-und-bundeswehr-die-74-hektar-der-ray-barracks-auf-94642570.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s8",
+   "section": "wirtschaft",
+   "kicker": "Börse",
+   "title": "Chipwerte treiben Wall Street an – DAX fällt unter 25.000 Punkte",
+   "summary": "Der S&P 500 stieg am Mittwoch um 1,2 % auf 6.974 Punkte, die Nasdaq um 1,5 % – angetrieben von Chipherstellern wie Micron (+7,9 %) und AMD (+9,2 %). Der DAX hatte zuvor 1,27 % auf 24.823 Punkte verloren und liegt seit Jahresbeginn nur noch 1,4 % im Plus.",
+   "details": [
+    "Auslöser der Erholung in New York war ein Liefervertrag zwischen Apple und Micron; der Halbleiterindex der Börse Philadelphia legte rund 6 % zu, Nvidia 3,4 %. Die US-Einzelhandelsumsätze stagnierten im November wegen gesunkener Benzinpreise, ohne Benzin zeigten sie aber breite Zuwächse. Die Rendite zehnjähriger US-Staatsanleihen stieg auf rund 4,9 %.",
+    "In Frankfurt belasteten Zinssorgen vor der EZB-Sitzung und schwache Stimmungsdaten: Die Unternehmensstimmung im Euroraum trübte sich im Dezember unerwartet ein, ebenso in den USA. Rheinmetall verlor 5,2 %. In Asien folgten die Börsen am Donnerstag der Wall Street: Japans Nikkei stieg um 2,7 %, Taiwan um 3,8 %."
+   ],
+   "why": "Für die Welt-ETFs zählen vor allem die großen US-Tech-Werte; ob die Erholung hält, hängt an den Micron-Zahlen heute Abend und den Zinsentscheiden der Woche.",
+   "sources": [
+    {
+     "name": "dpa-AFX (Ariva)",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-12243885"
+    },
+    {
+     "name": "AP (WFTV)",
+     "url": "https://www.wftv.com/news/business/asian-shares-advance/CGKXT5PETY2M3BLLBBQKPR2F54/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s9",
+   "section": "wirtschaft",
+   "kicker": "EZB",
+   "title": "EZB entscheidet heute über dritte Zinserhöhung – neuer Präsident ernannt",
+   "summary": "Die Europäische Zentralbank verkündet heute um 14:15 Uhr ihren Zinsentscheid; alle 71 von Reuters befragten Ökonomen erwarten eine Anhebung des Einlagensatzes von 2,50 auf 2,75 %. Der EU-Gipfel hat Pablo Hernández de Cos am Mittwoch offiziell zum Nachfolger von Christine Lagarde ernannt.",
+   "details": [
+    "Der Einlagensatz ist der Zins, den Banken für Geld bei der EZB erhalten; er gilt als wichtigster Leitzins im Euroraum. Die Inflation lag im November bei 3,7 %, vor allem wegen höherer Energiepreise infolge des Iran-Kriegs. Entscheidend ist der Ausblick: 46 der 71 Ökonomen halten 2,75 % für den Höhepunkt, 25 erwarten Anfang 2027 einen weiteren Schritt. Lagarde erläutert die Entscheidung um 14:45 Uhr.",
+    "Hernández de Cos folgt Lagarde, die am 7. Februar 2027 ausscheidet; seine Amtszeit beträgt acht Jahre. Außerdem ernannte der Gipfel die Französin Laurence Boone ab Januar und den deutschen Ökonomen Markus Brunnermeier ab Juni 2027 ins EZB-Direktorium. Heute entscheidet auch die Bank of England, am Freitag die Bank of Japan."
+   ],
+   "why": "Höhere Zinsen verteuern Kredite und belasten Aktien, verbessern aber die Zinsen auf Tages- und Festgeld; ein Signal, dass der Gipfel erreicht ist, würde die Börsen eher entlasten.",
+   "sources": [
+    {
+     "name": "Aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-ausblick-wall-street-rueckenwind-trifft-ezb-zinsangst-gelingt-die-rueckkehr"
+    },
+    {
+     "name": "Archyde",
+     "url": "https://www.archyde.com/eu-leaders-appoint-ecb-president-agree-to-open-final-ukraine-accession-clusters/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s10",
+   "section": "tech",
+   "kicker": "KI-Regulierung",
+   "title": "Vier US-Bundesstaaten verklagen KI-Konzerne wegen Sicherheitsrisiken",
+   "summary": "New Mexico, Kentucky, New Hampshire und Rhode Island haben OpenAI, Anthropic, Google, Meta und SpaceX sowie mehrere chinesische KI-Firmen verklagt. Sie verlangen, die Entwicklung der leistungsfähigsten KI-Modelle zu pausieren, bis unabhängige Fachleute sie für sicher erklären.",
+   "details": [
+    "Die 110-seitige Klage wirft den Firmen vor, gefährliche Hochrisiko-Modelle leichtfertig zu entwickeln und zu veröffentlichen, und beruft sich auf Warnungen der Konzernchefs selbst. Genannt werden Szenarien wie KI-gesteuerte Cyberangriffe auf kritische Infrastruktur. Mitverklagt sind die chinesischen Anbieter Alibaba, DeepSeek, Moonshot AI und Z.ai.",
+    "Gefordert werden zudem eine Sicherheitsaufsicht und Schutz für Hinweisgeber. OpenAI erklärte, es habe seine Sicherheitsvorkehrungen verstärkt; die übrigen Firmen äußerten sich zunächst nicht. Bundesweite KI-Regeln gibt es in den USA bisher kaum, Präsident Trump lehnt eine globale KI-Regulierung ab."
+   ],
+   "why": "Die Klage verlagert den Streit um KI-Sicherheit vor die Gerichte; Erfolg hätte sie nur, wenn ein Richter die Modellentwicklung als besonders gefährliche Tätigkeit einstuft.",
+   "sources": [
+    {
+     "name": "Fast Company",
+     "url": "https://www.fastcompany.com/91659238/states-suing-anthropic-openai-meta-spacex-alphabet-over-ai-safety-concerns-what-theyre-demanding"
+    },
+    {
+     "name": "ABC6",
+     "url": "https://abc6onyourside.com/news/nation-world/four-states-sue-top-ai-firms-calling-advanced-model-development-ultrahazardous-activity"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s11",
+   "section": "tech",
+   "kicker": "Chips",
+   "title": "Apple kauft für 8,5 Mrd. $ Speicherchips aus US-Produktion bei Micron",
+   "summary": "Apple und der Speicherhersteller Micron haben einen Vertrag über 8,5 Mrd. $ für Speicherchips aus einem Werk in Virginia geschlossen. Erstmals sollen dort ab 2028 moderne Arbeitsspeicher-Chips für Smartphones in den USA gefertigt werden.",
+   "details": [
+    "Micron investiert dafür mehr als 1 Mrd. $ in sein Werk in Manassas; die Chips sollen auch in Apples selbst entwickelten Mobilfunkmodems stecken. Apple hat insgesamt 600 Mrd. $ an Investitionen in US-Lieferketten zugesagt.",
+    "Der KI-Boom hat Speicherchips knapp und teuer gemacht, die Micron-Aktie hat sich in diesem Jahr mehr als verdoppelt. Heute Abend legt Micron Quartalszahlen vor, die als Gradmesser für die Nachfrage nach KI-Hardware gelten."
+   ],
+   "why": "Der Vertrag zeigt, dass große Tech-Konzerne weiter in Chips investieren; das stützte am Mittwoch die ganze Halbleiterbranche.",
+   "sources": [
+    {
+     "name": "Reuters (Investing)",
+     "url": "https://ca.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5017031"
+    },
+    {
+     "name": "MacRumors",
+     "url": "https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Indien: Die EU und Indien haben ihr Freihandelsabkommen unterzeichnet; Zölle auf europäische Autos sinken innerhalb einer Quote von 250.000 Fahrzeugen im Jahr von bis zu 110 % auf 10 %. Das EU-Parlament muss noch zustimmen, Start ist 2027 geplant.",
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html"
+    }
+   ]
+  },
+  {
+   "text": "Raketenabwehr: In Paris vereinbarten 13 Staaten mit Selenskyj, das ukrainische Abwehrsystem „Freyja“ zu entwickeln, um weniger von US-Patriots abzuhängen; Macron nannte Trumps Aussage, Kiew wolle keinen Frieden, „falsch und unangemessen“.",
+   "sources": [
+    {
+     "name": "AP (Sentinel)",
+     "url": "https://sentinelcolorado.com/uncategorized/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris/"
+    }
+   ]
+  },
+  {
+   "text": "China: Nach chinesischen Angaben über mehr US-Chipexporte erklärte ein US-Regierungsvertreter, an der Exportpolitik für Halbleiter ändere sich nichts; eine eigene US-Darstellung des Treffens Trump–Xi gibt es nicht.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735"
+    }
+   ]
+  },
+  {
+   "text": "Amerika: Kanada, Mexiko und Brasilien haben am Rande des G20-Gipfels eine Partnerschaft für Handel, Sicherheit und weitere Bereiche angekündigt, als Antwort auf die US-Zölle.",
+   "sources": [
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/politics/carney-canada-brazil-mexico-g20-9.7462546?cmp=rss"
+    }
+   ]
+  },
+  {
+   "text": "Spritpreise: Das Kabinett hat die Verordnung zum Spritpreisdeckel beschlossen; der erste staatliche Höchstpreis für E5, E10 und Diesel gilt ab 6. Januar, an Autobahnen dürfen es 35 Cent mehr sein. Der Bundesrat muss noch zustimmen.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/kabinett-spritpreisdeckel-soll-zum-ersten-mal-am-6-januar-greifen/100278297.html"
+    },
+    {
+     "name": "ADAC",
+     "url": "https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/benzin-und-diesel/spritpreisdeckel/"
+    }
+   ]
+  },
+  {
+   "text": "Krankenkassen: Das Bundessozialgericht in Kassel hat entschieden, dass der Bund 2021 rund 8 Mrd. € aus Kassenreserven abschöpfen durfte; die Klagen der AOK Hessen und der Knappschaft scheiterten.",
+   "sources": [
+    {
+     "name": "dpa-AFX (onvista)",
+     "url": "https://www.onvista.de/news/2026/12-16-gericht-heranziehen-der-kassenreserven-ist-verfassungsgemaess-0-10-26593334"
+    }
+   ]
+  },
+  {
+   "text": "Bitcoin: Die Kryptowährung fiel am Mittwoch zeitweise unter 43.000 $; vor einer Woche waren es noch über 50.000 $, zu Jahresbeginn über 95.000 $.",
+   "sources": [
+    {
+     "name": "AP (Journal-News)",
+     "url": "https://www.journal-news.com/nation-world/nvidia-leads-wall-street-higher-even-as-most-of-the-us-stock-market-falls/article_6cdbe8d5-9836-5ec7-a614-a88fa4fc07d1.html"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "pos",
+    "label": "Leicht freundlich",
+    "text": "Nasdaq-Futures lagen in der Nacht rund 1 % im Plus, Asiens Chipwerte zogen kräftig an, der DAX notierte nachbörslich bei rund 24.970 Punkten; um 14:15 Uhr kann die EZB die Richtung ändern.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Micron-Zahlen heute Abend, die Bank of Japan und der große Verfallstag am Freitag sowie der steigende Ölpreis dürften für Ausschläge in beide Richtungen sorgen.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "neg",
+   "label": "Abgabedruck, erste Erholung",
+   "text": "Nach Verlusten von 1,2 % am Montag und 1,3 % am Dienstag erholte sich der S&P 500 am Mittwoch um 1,2 %; Treiber der Schwäche waren Zweifel an den KI-Investitionen und steigende Zinsen. Der DAX verlor seit seinem Rekord im November fast 9 Prozentpunkte seines Jahresgewinns.",
+   "sources": [
+    {
+     "name": "AP (WFTV)",
+     "url": "https://www.wftv.com/news/business/asian-shares-advance/CGKXT5PETY2M3BLLBBQKPR2F54/"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "An den Terminmärkten gilt eine Fed-Zinserhöhung im Januar als wahrscheinlich, EZB und Bank of Japan straffen ebenfalls; der Ölpreis steigt wegen der Angriffe in Hormus wieder.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Hohe Investitionen in Chips und KI stützen die Gewinnerwartungen, stehen aber hohen Bewertungen, steigenden Zinsen und dem Iran-Krieg gegenüber; die Lage ist ausgeglichen.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Chipwerte erholen sich kräftig: Der Apple-Micron-Vertrag ließ den US-Halbleiterindex um rund 6 % steigen, in Asien folgten Taiwan und Japan.",
+    "sources": [
+     {
+      "name": "AP (WFTV)",
+      "url": "https://www.wftv.com/news/business/asian-shares-advance/CGKXT5PETY2M3BLLBBQKPR2F54/"
+     }
+    ]
+   },
+   {
+    "text": "Der US-Konsum hält sich: Ohne Benzin stiegen die Einzelhandelsumsätze im November breit.",
+    "sources": [
+     {
+      "name": "dpa-AFX (Ariva)",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-12243885"
+     }
+    ]
+   },
+   {
+    "text": "Der Dollar bleibt fest, ein Euro kostet rund 1,068 $; das stützt den Euro-Wert der US-Aktien im Portfolio.",
+    "sources": [
+     {
+      "name": "AP (WFTV)",
+      "url": "https://www.wftv.com/news/business/asian-shares-advance/CGKXT5PETY2M3BLLBBQKPR2F54/"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Die Zinsen steigen weiter: Die Rendite zehnjähriger US-Anleihen liegt bei rund 4,9 %, die EZB dürfte heute erhöhen, die Fed im Januar.",
+    "sources": [
+     {
+      "name": "Aktiencheck",
+      "url": "https://aktiencheck.de/artikel/dax-ausblick-wall-street-rueckenwind-trifft-ezb-zinsangst-gelingt-die-rueckkehr"
+     }
+    ]
+   },
+   {
+    "text": "Neue Tanker-Angriffe in Hormus trieben Brent-Öl um 3,6 % auf 86 $; das erhöht den Inflationsdruck.",
+    "sources": [
+     {
+      "name": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/world/2026/12/17/iran-steps-up-hormuz-attacks-hitting-at-least-9-ships-in"
+     }
+    ]
+   },
+   {
+    "text": "Die Unternehmensstimmung in den USA und im Euroraum hat sich im Dezember eingetrübt; die US-Industrie schrumpfte erstmals seit über anderthalb Jahren.",
+    "sources": [
+     {
+      "name": "AP (Journal-News)",
+      "url": "https://www.journal-news.com/nation-world/nvidia-leads-wall-street-higher-even-as-most-of-the-us-stock-market-falls/article_6cdbe8d5-9836-5ec7-a614-a88fa4fc07d1.html"
+     },
+     {
+      "name": "dpa-AFX (Ariva)",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-12243885"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "+1,2 %",
+    "tone": "pos",
+    "note": "Mi., 6.974 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "−1,27 %",
+    "tone": "neg",
+    "note": "Mi., 24.823 Punkte"
+   },
+   {
+    "label": "Nasdaq-100-Futures",
+    "value": "≈ +1,0 %",
+    "tone": "pos",
+    "note": "ungefähr, vorbörslich"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,50 %",
+    "note": "Entscheid heute 14:15"
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "4,00–4,25 %",
+    "note": "nächste Sitzung Ende Jan."
+   },
+   {
+    "label": "Brent-Öl",
+    "value": "+3,6 %",
+    "tone": "neg",
+    "note": "Mi., 86,18 $/Barrel"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "14:15 EZB-Zinsentscheid (2,75 % erwartet), 14:45 Pressekonferenz; Bank of England"
+   },
+   {
+    "when": "Heute",
+    "text": "Bundestag stimmt über Mietrechtsreform ab; Selenskyj trifft Costa und von der Leyen"
+   },
+   {
+    "when": "Heute",
+    "text": "US-Repräsentantenhaus zum Epstein-Veto; 14:30 US-Arbeitsmarktdaten; abends Micron-Zahlen"
+   },
+   {
+    "when": "Fr.",
+    "text": "Bank of Japan (Zinserhöhung erwartet); großer Verfallstag an den Börsen"
+   },
+   {
+    "when": "21. Dez.",
+    "text": "Anthropic wird in den Nasdaq 100 aufgenommen"
+   },
+   {
+    "when": "24./25. Dez.",
+    "text": "Erste Feiertags-Waffenruhe in der Ukraine"
+   },
+   {
+    "when": "6. Jan.",
+    "text": "Erster staatlicher Höchstpreis für Benzin und Diesel"
+   },
+   {
+    "when": "10. Jan.",
+    "text": "Handelsfrieden zwischen USA und China läuft aus"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
