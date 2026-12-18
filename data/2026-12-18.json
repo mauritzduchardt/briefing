@@ -1,0 +1,469 @@
+{
+ "date": "2026-12-18",
+ "meta": {
+  "note": "Freitagsausgabe: US- und DAX-Schluss vom Donnerstag, Asien und Futures vom Freitagmorgen. MSCI-World-Schlusswert nicht ermittelbar, ersatzweise S&P 500. NZZ nicht abrufbar; Marktmeldungen stützen sich teils auf AP-Texte bei Partnerportalen. Keine Anlageberatung.",
+  "generated": "2026-12-18T07:04+01:00"
+ },
+ "glance": [
+  {
+   "text": "Iran hat binnen 24 Stunden mindestens acht Öltanker angegriffen, so viele wie nie seit Kriegsbeginn; Brent-Öl kostet fast 90 $ je Barrel.",
+   "story": "s1"
+  },
+  {
+   "text": "Die EZB hebt den Einlagensatz zum dritten Mal in diesem Jahr an, auf 2,75 %, und erwartet auch 2027 rund 3 % Inflation.",
+   "story": "s7"
+  },
+  {
+   "text": "Chipwerte lösen an der Wall Street den zweitbesten Tag des Jahres aus: S&P 500 plus 3,2 %, Nasdaq plus 4,1 %; Micron dämpft danach die Futures.",
+   "story": "s8"
+  },
+  {
+   "text": "Der Bundesrat stimmt heute darüber ab, ob Bund und Länder ein AfD-Verbotsverfahren prüfen sollen; Hessen lehnt die Initiative ab.",
+   "story": "s4"
+  },
+  {
+   "text": "Der Kongress hat Trumps Veto gegen das Epstein-Akten-Gesetz mit großer Mehrheit überstimmt – erstmals in seiner zweiten Amtszeit.",
+   "story": "s3"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Iran-Krieg",
+   "title": "Iran greift an einem Tag mindestens acht Öltanker an – Rekord seit Kriegsbeginn",
+   "summary": "Nach Angaben maritimer Sicherheitsquellen hat Iran innerhalb von 24 Stunden mindestens acht Öltanker in der Golfregion getroffen, sechs davon mit Rohöl beladen. Ein Tanker sank vor Dschibuti, mehrere Seeleute werden vermisst.",
+   "details": [
+    "Getroffen wurden Schiffe vor dem irakischen Ölhafen Basra, vor Fudschaira in den Vereinigten Arabischen Emiraten, vor Ras al-Chafdschi in Saudi-Arabien und in der Straße von Hormus. Im Golf von Aden sank der saudisch verbundene Tanker „Lilac“; 19 Menschen wurden gerettet, sieben gelten als vermisst. Hinter diesem Angriff werden die Huthi-Milizen im Jemen vermutet, die sich nicht bekannt haben.",
+    "Seit gestern neu: Am Mittwoch hatten die Revolutionsgarden vier brennende Tanker gemeldet und eine „neue Phase der Kontrolle“ der Meerenge ausgerufen. Iran richtet die Angriffe nach Reuters-Angaben gezielt gegen Tanker mit Öl aus den Golfstaaten – als Antwort auf die anhaltende US-Blockade iranischer Ölexporte. Ein iranischer Militärvertreter deutete sogar Präventivschläge gegen US-Kriegsschiffe an.",
+    "Der Krieg zwischen den USA und Israel auf der einen und Iran auf der anderen Seite läuft seit Februar. Fachleute sehen in den Angriffen den Versuch, die Golfstaaten dazu zu bringen, Druck auf Washington für ein Ende der Blockade auszuüben."
+   ],
+   "why": "Durch die Region läuft ein großer Teil des weltweiten Ölhandels. Brent stieg in dieser Woche um rund 5 % auf knapp 90 $; das verteuert Energie und erschwert den Notenbanken den Kampf gegen die Inflation.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.yahoo.com/news/world/articles/iran-hits-8-oil-tankers-151018574.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "EU zahlt der Ukraine 3 Mrd. € aus – Selenskyj will Gespräche nicht bis April aufschieben",
+   "summary": "Bei Selenskyjs Besuch in Brüssel hat die EU-Kommission weitere 3 Mrd. € für den ukrainischen Haushalt freigegeben und ein Abkommen zur engeren Zusammenarbeit der Rüstungsindustrien unterzeichnet. Selenskyj warf Russland vor, ernsthafte Verhandlungen bis zum Frühjahr verzögern zu wollen.",
+   "details": [
+    "Das Geld stammt aus der „Ukraine Facility“, einem EU-Hilfsprogramm, das nur bei umgesetzten Reformen auszahlt; die EU erkannte nach ukrainischen Angaben 14 erfüllte Reformschritte an. Für die Rüstungskooperation stellt die EU 1 Mrd. € aus dem bestehenden 90-Mrd.-€-Kredit bereit. In der Woche ab 21. Dezember sollen weitere 1,45 Mrd. € Finanzhilfe folgen.",
+    "Über einen neuen Kredit von 45 Mrd. € für den ukrainischen Haushalt 2027 entscheiden die EU-Staaten erst auf einem Sondergipfel am 21. Januar, zusammen mit dem EU-Haushalt 2028–2034. Verschoben wurde, weil Spanien nach seiner Wahl vor dem Amtsantritt einer neuen Regierung keinem Haushaltskompromiss zustimmen will.",
+    "Russland hat Feiertags-Waffenruhen zu Neujahr und zum orthodoxen Weihnachtsfest angekündigt, eine für Weihnachten wird noch diskutiert. Selenskyj sagte, Moskau wolle den Krieg fortsetzen und die Ukraine im Winter brechen; wenn die Waffenruhen hielten, dürften Verhandlungen nicht bis April warten."
+   ],
+   "why": "Die Ukraine ist für 2027 auf EU-Geld angewiesen, um Staat und Verteidigung zu finanzieren. Ob die Feiertags-Waffenruhen halten, gilt als Test für mögliche Gespräche im neuen Jahr.",
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/eu-greenlights-3-billion-euros-for-ukraine-during-zelensky-visit-to-brussels/"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-wants-to-keep-the-war-going-peace-talks-should-not-be-put-off-until-april-zelensky-says/"
+    },
+    {
+     "name": "AFP (Daily Sun)",
+     "url": "https://www.daily-sun.com/world/915255"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "USA",
+   "title": "Kongress überstimmt Trumps Veto – Epstein-Akten-Gesetz tritt in Kraft",
+   "summary": "Das Repräsentantenhaus (415:5) und der Senat (98:1) haben Trumps Veto gegen das Gesetz zur Freigabe weiterer Ermittlungsakten zu Jeffrey Epstein überstimmt. Es ist die erste erfolgreiche Veto-Überstimmung in Trumps zweiter Amtszeit.",
+   "details": [
+    "Das Gesetz begrenzt, mit welchen Gründen das Justizministerium Dokumente zurückhalten darf. Generalstaatsanwälte der Bundesstaaten, Epstein-Opfer und Kongressmitglieder können auf Herausgabe klagen; Beamten drohen bei Verstößen zivil- und strafrechtliche Folgen.",
+    "Trump hatte das Veto Minuten vor Fristende eingelegt und argumentiert, das Ministerium habe bereits alle zulässigen Dokumente veröffentlicht. Für eine Überstimmung sind in beiden Kammern Zweidrittelmehrheiten nötig – sie kamen mit vielen Stimmen der Republikaner zustande.",
+    "Justizminister Todd Blanche hält Teile des Gesetzes für möglicherweise verfassungswidrig und kündigte an, diese vor Gericht anzufechten. Ein Rechtsstreit gilt damit als wahrscheinlich."
+   ],
+   "why": "Die nahezu einstimmige Abstimmung gilt als deutliche Niederlage Trumps im eigenen Lager; ob tatsächlich mehr Akten veröffentlicht werden, dürfte nun von den Gerichten abhängen.",
+   "sources": [
+    {
+     "name": "PBS",
+     "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s4",
+   "section": "deutschland",
+   "kicker": "AfD",
+   "title": "Bundesrat stimmt heute über Prüfung eines AfD-Verbotsverfahrens ab",
+   "summary": "Zehn Bundesländer wollen, dass Bund und Länder in einer gemeinsamen Arbeitsgruppe prüfen, ob die Voraussetzungen für ein AfD-Verbot oder einen Ausschluss aus der staatlichen Parteienfinanzierung vorliegen. Ergebnisse sollen bis 1. November 2027 vorliegen.",
+   "details": [
+    "Den Antrag haben Hamburg, Baden-Württemberg, Berlin, Bremen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, das Saarland und Schleswig-Holstein eingebracht; eine Mehrheit gilt als wahrscheinlich. Die Arbeitsgruppe soll auch Folgen für den öffentlichen Dienst und das Waffenrecht prüfen. Einen Verbotsantrag selbst würde der Beschluss noch nicht bedeuten.",
+    "Hessen und Sachsen lehnen die Initiative ab. Ministerpräsident Boris Rhein (CDU) verweist darauf, dass der Verfassungsschutz für ein Verfahren alle V-Leute aus der Partei abziehen müsste. Innenminister Dobrindt schlägt stattdessen ein Gremium aus sechs Richtern vor; Wüst (NRW) und Günther (Schleswig-Holstein) unterstützen die Prüfung.",
+    "Über ein Parteiverbot entscheidet nur das Bundesverfassungsgericht, die Hürden sind hoch: Die Verfahren gegen die NPD scheiterten 2003 und 2017. Das Bundesamt für Verfassungsschutz stuft die AfD als gesichert rechtsextremistisch ein; darüber verhandelt das Verwaltungsgericht Köln am 10. März."
+   ],
+   "why": "Ein Beschluss würde den Druck auf Bundesregierung und Bundestag erhöhen, sich zu einem Verbotsantrag zu positionieren. Laut YouGov halten 47 % die Prüfung für richtig, 39 % für falsch.",
+   "sources": [
+    {
+     "name": "WiWo",
+     "url": "https://www.wiwo.de/politik/deutschland/bundesrat-bundesrat-stimmt-ueber-pruefung-von-afd-verbotsantrag-ab/100278817.html"
+    },
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-bundesrat-bundeslaender-initiative-verbotsverfahren-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Wohnen",
+   "title": "Bundestag beschließt Mietrechtsreform: Deckel für Indexmieten und Möblierungszuschläge",
+   "summary": "Der Bundestag hat mit den Stimmen von Union und SPD das Mietrecht geändert: In angespannten Wohnungsmärkten werden Indexmieterhöhungen über 3 % pro Jahr nur noch zur Hälfte wirksam, Zuschläge für möblierte Wohnungen werden begrenzt.",
+   "details": [
+    "Bei einer Indexmiete folgt die Miete der Inflationsrate. Die neue Grenze gilt in Gebieten mit abgesenkter Kappungsgrenze, also mit besonders knappem Wohnraum. Der Möblierungszuschlag muss sich am Zeitwert der Möbel orientieren; für voll möblierte Wohnungen sind pauschal 10 % der Nettokaltmiete erlaubt. Kurzzeitvermietungen ohne vollen Mieterschutz sind auf sechs, höchstens zehn Monate begrenzt.",
+    "Mieter können eine ordentliche Kündigung wegen Mietrückständen künftig einmalig durch rechtzeitige Nachzahlung abwenden; kleine Vermieter mit höchstens drei Wohnungen sind teils ausgenommen. AfD und Grüne stimmten dagegen, die Linke enthielt sich. Ein Datum für das Inkrafttreten nennt der Bundestag nicht."
+   ],
+   "why": "Die Reform betrifft vor allem Mieter in teuren Städten wie Frankfurt, wo Index- und möblierte Mietverträge verbreitet sind. Vermieterverbände kritisieren die Einschränkungen, der Mieterbund begrüßt sie.",
+   "sources": [
+    {
+     "name": "Bundestag",
+     "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-mietrecht-1245302"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s6",
+   "section": "hessen",
+   "kicker": "Sicherheit",
+   "title": "Marburg: Haftstrafe für Mann aus Reichsbürger-Szene wegen Waffenarsenal",
+   "summary": "Das Amtsgericht Marburg hat einen 59-Jährigen aus Wohratal zu drei Jahren und vier Monaten Haft verurteilt, weil er illegal Kriegswaffen besaß, darunter ein M16-Sturmgewehr und Maschinenpistolen. Die Behörden rechnen ihn der Reichsbürger-Szene zu.",
+   "details": [
+    "Die Polizei hatte im Juni den Großteil der Waffen in einer angemieteten Garage in Rabenau (Landkreis Gießen) gefunden; rund 70 Beamte waren drei Tage im Einsatz. Sichergestellt wurden auch Schalldämpfer und etwa 180 kg Munition für mehrere Tausend Schüsse. Die meisten Waffen waren funktionsfähig.",
+    "Der Mann ist seit 2021 dem Staatsschutz bekannt, 2024 wurde ihm die Waffenerlaubnis entzogen. Er bestreitet, Reichsbürger zu sein, und sagte, er habe „vorsorgen“ wollen. Reichsbürger erkennen die Bundesrepublik und ihre Gesetze nicht an. Er bleibt wegen Fluchtgefahr in Haft; ob das Urteil rechtskräftig ist, ist offen."
+   ],
+   "why": "Der Fall zeigt, dass Personen aus der Szene trotz entzogener Erlaubnis große Waffenbestände aufbauen können – ein Thema, das auch die Bundesrats-Debatte über das Waffenrecht berührt.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/panorama/marburg-haftstrafe-fuer-reichsbuerger-wegen-illegaler-waffen-v1,urteil-marburg-reichsbuerger-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "wirtschaft",
+   "kicker": "EZB",
+   "title": "EZB erhöht Leitzins auf 2,75 % – Inflation soll auch 2027 bei 3,1 % liegen",
+   "summary": "Die Europäische Zentralbank hat alle drei Leitzinsen um 0,25 Prozentpunkte angehoben, der Einlagensatz steigt auf 2,75 %. Es ist die dritte Erhöhung in diesem Jahr; die neuen Sätze gelten ab 23. Dezember.",
+   "details": [
+    "Die EZB begründet den Schritt mit dem Energiepreisschock seit März, der sich als hartnäckiger erweise als erwartet. Höhere Energiepreise sollen nicht auf die allgemeine Teuerung und die Löhne durchschlagen. Der Einlagensatz ist der Zins, den Banken für bei der EZB geparktes Geld erhalten, und bestimmt das Zinsniveau im Euroraum.",
+    "Die Notenbank erhöhte ihre Prognosen: Die Inflation soll 2026 und 2027 jeweils 3,1 % betragen und erst 2028 auf 2,3 % sinken, das Ziel liegt bei 2 %. Für das Wachstum im Euroraum erwartet sie 1,1 % in diesem und 1,4 % im nächsten Jahr. Die Bank of England ließ ihren Leitzins dagegen knapp bei 4 %, die Bank of Japan erhöhte heute auf 1,5 %."
+   ],
+   "why": "Kredite und Baufinanzierungen dürften eher teurer werden, Sparzinsen steigen. Für Aktien gelten höhere Zinsen als Belastung; der DAX legte am Donnerstag trotzdem um 1,4 % auf 25.176 Punkte zu.",
+   "sources": [
+    {
+     "name": "EZB",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.de.html"
+    },
+    {
+     "name": "Aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-bilanz-25175-punkte-nach-ezb-zinserhoehung-was-heisst-das-fuer-2027"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s8",
+   "section": "wirtschaft",
+   "kicker": "Börse",
+   "title": "Nvidia-Sprung bringt Wall Street zweitbesten Tag des Jahres – Micron dämpft danach",
+   "summary": "Der S&P 500 stieg am Donnerstag um 3,2 %, die Nasdaq um 4,1 % und der Dow Jones um 2,2 %. Treiber war Nvidia mit fast 12 % Plus; nach Börsenschluss fiel Micron trotz eines Rekordquartals, die US-Futures geben nach.",
+   "details": [
+    "KI- und Chipwerte erholten sich von deutlichen Verlusten, die Sorgen über die Kosten des Rechenzentrums-Ausbaus und steigende Zinsen ausgelöst hatten. Gestützt wurden sie durch Berichte über einen geplanten 17-Mrd.-$-Kredit für Anthropic zum Kauf von Nvidia-Chips. Zudem fielen die Erstanträge auf US-Arbeitslosenhilfe auf 181.000.",
+    "Micron meldete 63,6 Mrd. $ Quartalsumsatz und sagte für das nächste Quartal 68 Mrd. $ voraus. Die Aktie verlor nachbörslich dennoch mehrere Prozent, weil sie vorher stark gestiegen war und Anleger einen Höhepunkt der Speicherpreise fürchten. Nasdaq-100-Futures lagen am Morgen rund 0,8 % im Minus, Japans Nikkei stieg um gut 1 %."
+   ],
+   "why": "Große US-Tech-Werte machen einen erheblichen Teil der Welt-ETFs aus, daher legte das Portfolio am Donnerstag deutlich zu. Die Rendite zehnjähriger US-Anleihen nahe 5 % bleibt ein Risiko für hoch bewertete Aktien.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://mymotherlode.com/news/national/11399128/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher.html"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-just-blew-past-forecast-212558703.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s9",
+   "section": "tech",
+   "kicker": "KI-Finanzierung",
+   "title": "Anthropic verhandelt über 17-Mrd.-$-Kredit für Nvidia-Chips",
+   "summary": "Der KI-Entwickler Anthropic spricht nach Medienberichten mit Goldman Sachs, Apollo und Blackstone über einen Kredit von rund 17 Mrd. $, um Chips von Nvidia zu kaufen. Nvidia würde etwa ein Viertel des Geschäfts absichern.",
+   "details": [
+    "Es wäre das erste Geschäft über eine Finanzierungsplattform von 500 Mrd. $, die Nvidia im Sommer mit mehreren Finanzhäusern aufgebaut hat. Ziel ist, die Kosten für KI-Rechenzentren von den Bilanzen der Tech-Konzerne auf Kreditgeber an der Wall Street zu verlagern. Ein Abschluss wird im neuen Jahr erwartet.",
+    "Solche Konstruktionen, bei denen ein Lieferant den Kauf seiner eigenen Produkte mitfinanziert, gelten als umstritten („zirkuläre Finanzierung“). Nvidia hatte sich bereits beim Börsengang von Anthropic im November mit rund 10 Mrd. $ beteiligt."
+   ],
+   "why": "Der Bericht trug zum Kurssprung von Nvidia bei. Zugleich zeigt er, wie stark der KI-Ausbau inzwischen auf Schulden beruht – ein Punkt, den Skeptiker als Risiko für die Tech-Bewertungen sehen.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/goldman-apollo-in-talks-for-anthropic039s-17-billion-chip-financing-bloomberg-news-reports"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropics-17b-chip-deal-takes-134609097.html"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Japan: Die Bank of Japan hat ihren Leitzins von 1,25 auf 1,5 % angehoben, den höchsten Stand seit 31 Jahren; es ist die dritte Erhöhung 2026. Die Entscheidung fiel mit 7:2 Stimmen.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://mymotherlode.com/news/national/11399128/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher.html"
+    }
+   ]
+  },
+  {
+   "text": "Pkw-Maut: Das Landgericht Berlin hat Ex-Verkehrsminister Andreas Scheuer (CSU) wegen Falschaussage vor dem Maut-Untersuchungsausschuss zu sechs Monaten auf Bewährung verurteilt; der Bund musste den Betreibern 243 Mio. € Entschädigung zahlen.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/deutschland/andreas-scheuer-maut-falschaussage-urteil-100.html"
+    }
+   ]
+  },
+  {
+   "text": "Diskriminierungsschutz: Der Bundestag hat das Gleichbehandlungsgesetz reformiert; Betroffene haben künftig vier statt zwei Monate Zeit für Ansprüche, algorithmische Diskriminierung wird ausdrücklich erfasst.",
+   "sources": [
+    {
+     "name": "Bundestag",
+     "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-gleichbehandlungsgesetz-1245316"
+    }
+   ]
+  },
+  {
+   "text": "Konjunktur: Das Ifo-Geschäftsklima stieg im Dezember leicht auf 90,7 Punkte; die Erwartungen für das erste Halbjahr 2027 trübten sich ein, die Autoindustrie bleibt in der Krise.",
+   "sources": [
+    {
+     "name": "ifo",
+     "url": "https://www.ifo.de/pressemitteilung/2026-12-17/ifo-geschaeftsklimaindex-leicht-gestiegen-dezember-2026"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neg",
+    "label": "Leicht schwächer",
+    "text": "S&P-500-Futures liegen rund 0,4 % und Nasdaq-Futures 0,8 % im Minus, weil Micron nachbörslich fiel; dazu kommt um 13 Uhr der große Verfallstag.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Vor Weihnachten dünnt der Handel aus; Ölpreis nahe 90 $, US-Renditen nahe 5 % und die Lage in Hormus können für Ausschläge in beide Richtungen sorgen.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "pos",
+   "label": "Kräftige Erholung",
+   "text": "Nach Verlusten von 1,2 % am Montag und 1,3 % am Dienstag legte der S&P 500 am Mittwoch um 1,2 % und am Donnerstag um 3,2 % zu; Auslöser war die Erholung der Chip- und KI-Werte. Der DAX stieg am Donnerstag um 1,4 % und liegt wieder über 25.000 Punkten.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://mymotherlode.com/news/national/11399128/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher.html"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "EZB und Bank of Japan haben erhöht, an den Terminmärkten gilt eine Fed-Erhöhung im Januar als wahrscheinlich; zehnjährige US-Renditen nahe 5 % und teures Öl belasten.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Starke Zahlen und Investitionen der Chip- und KI-Branche stützen die Gewinnerwartungen, stehen aber hohen Bewertungen, steigenden Zinsen und dem Iran-Krieg gegenüber.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Chip- und KI-Werte erholen sich kräftig: Nvidia stieg am Donnerstag um fast 12 %, der Nasdaq um 4,1 %.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://mymotherlode.com/news/national/11399128/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher.html"
+     }
+    ]
+   },
+   {
+    "text": "Die Branche wächst weiter stark: Micron steigerte den Quartalsumsatz auf 63,6 Mrd. $ und erwartet als Nächstes 68 Mrd. $.",
+    "sources": [
+     {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-just-blew-past-forecast-212558703.html"
+     }
+    ]
+   },
+   {
+    "text": "Der US-Arbeitsmarkt bleibt robust: Die Erstanträge auf Arbeitslosenhilfe fielen auf 181.000.",
+    "sources": [
+     {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Die Zinsen steigen weltweit: EZB auf 2,75 %, Bank of Japan auf 1,5 %; die zehnjährige US-Rendite liegt bei rund 4,99 %.",
+    "sources": [
+     {
+      "name": "EZB",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.de.html"
+     }
+    ]
+   },
+   {
+    "text": "Die Tankerangriffe in der Golfregion haben Brent-Öl in dieser Woche auf knapp 90 $ getrieben; das hält den Inflationsdruck hoch.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://mymotherlode.com/news/national/11399128/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher.html"
+     }
+    ]
+   },
+   {
+    "text": "Der Euro stieg leicht auf rund 1,073 $; das schmälert den Euro-Wert der US-Aktien im Portfolio etwas.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://mymotherlode.com/news/national/11399128/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher.html"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "+3,2 %",
+    "tone": "pos",
+    "note": "Do., zweitbester Tag 2026"
+   },
+   {
+    "label": "DAX",
+    "value": "+1,42 %",
+    "tone": "pos",
+    "note": "Do., 25.176 Punkte"
+   },
+   {
+    "label": "Nasdaq-100-Futures",
+    "value": "≈ −0,8 %",
+    "tone": "neg",
+    "note": "ungefähr, vorbörslich"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,75 %",
+    "note": "neu, gilt ab 23. Dez."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "4,00–4,25 %",
+    "note": "nächste Sitzung Ende Jan."
+   },
+   {
+    "label": "Brent-Öl",
+    "value": "≈ 89,6 $",
+    "note": "je Barrel, Woche ≈ +5 %"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "13 Uhr großer Verfallstag an der Eurex; 10 Uhr Bundesbank-Prognose; 16 Uhr US-Verbraucherstimmung"
+   },
+   {
+    "when": "Heute",
+    "text": "Bundesrat stimmt über Prüfung eines AfD-Verbotsverfahrens ab"
+   },
+   {
+    "when": "21. Dez.",
+    "text": "Anthropic wird in den Nasdaq 100 aufgenommen"
+   },
+   {
+    "when": "23. Dez.",
+    "text": "Neue EZB-Leitzinsen treten in Kraft"
+   },
+   {
+    "when": "30. Dez.",
+    "text": "Beginn der von Russland angekündigten Neujahrs-Waffenruhe in der Ukraine (bis 1. Jan.)"
+   },
+   {
+    "when": "6. Jan.",
+    "text": "Erster staatlicher Höchstpreis für Benzin und Diesel"
+   },
+   {
+    "when": "21. Jan.",
+    "text": "EU-Sondergipfel zu Haushalt 2028–2034 und Ukraine-Kredit für 2027"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
