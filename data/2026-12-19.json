@@ -1,0 +1,514 @@
+{
+ "date": "2026-12-19",
+ "meta": {
+  "note": "Samstag: Die Börsen sind geschlossen, die Marktdaten stammen vom Freitag. MSCI-World-Schlusswert nicht ermittelbar, ersatzweise S&P 500. NZZ, Reuters und Tagesschau nicht direkt abrufbar; einige Meldungen stützen sich auf Agenturtexte bei Partnerportalen. Keine Anlageberatung.",
+  "generated": "2026-12-19T07:04+01:00"
+ },
+ "glance": [
+  {
+   "text": "Der Iran-Krieg greift auf Saudi-Arabiens Energieanlagen über: Die Huthi melden Angriffe auf Raffinerien und Kraftwerke in Riad und Dschasan, Brent liegt bei rund 90 $.",
+   "story": "s1"
+  },
+  {
+   "text": "Der Bundesrat hat 35 Gesetze gebilligt, darunter den Haushalt 2027, die niedrigere Stromsteuer ab 1. Januar, höhere Pflegebeiträge für Kinderlose und den Spritpreisdeckel.",
+   "story": "s5"
+  },
+  {
+   "text": "Zwölf Länder stimmten im Bundesrat für eine Bund-Länder-Prüfung eines AfD-Verbots bis November 2027; Hessen enthielt sich.",
+   "story": "s4"
+  },
+  {
+   "text": "Die Wall Street schließt die Woche mit dem dritten Plustag in Folge: S&P 500 plus 3,3 %, Nasdaq plus 5,5 % auf Wochensicht; der DAX steigt über 25.400 Punkte.",
+   "story": "s8"
+  },
+  {
+   "text": "Selenskyj will statt drei kurzer Feiertags-Waffenruhen eine durchgehende vom 24. Dezember bis 8. Januar, auch auf dem Schwarzen Meer; aus Moskau gibt es noch keine Zusage.",
+   "story": "s2"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Iran-Krieg",
+   "title": "Huthi greifen saudische Energieanlagen an – Krieg erfasst Saudi-Arabien",
+   "summary": "Die jemenitischen Huthi-Milizen haben nach eigenen Angaben am Freitag zwei Raffinerien und zwei Kraftwerke in Riad und Dschasan sowie eine Gasanlage im Osten Saudi-Arabiens angegriffen. Bestätigt ist bisher ein Treffer auf eine Stromverteilstation in Dschasan.",
+   "details": [
+    "Die von Saudi-Arabien geführte Militärkoalition bestätigte den Angriff in Dschasan, einige Kunden waren zeitweise ohne Strom. Schäden an den Raffinerien und der Gasanlage Hawiyah meldete Riad nicht; eine Störung der saudischen Ölförderung oder -exporte ist nicht bestätigt. Die Raffinerie in Dschasan kann 400.000 Barrel am Tag verarbeiten und war schon im Juli und November Ziel von Angriffen.",
+    "Seit gestern neu: Neben den Tankerangriffen in der Golfregion öffnet sich damit eine zweite Front gegen die Energie-Infrastruktur der Golfstaaten. Die Huthi gelten als Verbündete Irans; seit September rücken sie an der jemenitischen Küste Richtung Bab al-Mandab vor, einer Meerenge, durch die Öl aus dem Golf nach Europa fährt. Irans Revolutionsgarden meldeten zudem am Freitag, zwei weitere Tanker seien östlich der Straße von Hormus getroffen worden.",
+    "Nach einer AFP-Zählung gab es seit Kriegsbeginn im Februar mindestens 200 bestätigte Angriffe auf Handelsschiffe in der Region. Irans Außenminister Araghtschi sagte, Teheran werde erst nach einer „würdevollen Einigung“ mit den USA einlenken; Katar vermittelt weiter zwischen beiden Seiten. Die USA halten ihre Seeblockade iranischer Häfen aufrecht."
+   ],
+   "why": "Saudi-Arabien ist der weltgrößte Rohölexporteur. Brent kostet rund 90 $ je Barrel; weitere Angriffe auf Förder- oder Exportanlagen würden Energie in Europa verteuern und den Inflationsdruck erhöhen.",
+   "sources": [
+    {
+     "name": "Reuters (KFGO)",
+     "url": "https://kfgo.com/2026/12/18/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia/"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Selenskyj will durchgehende Waffenruhe vom 24. Dezember bis 8. Januar",
+   "summary": "Die Ukraine unterstützt einen Vorschlag von Frankreichs Präsident Macron für eine ununterbrochene Waffenruhe über die Feiertage, die auch das Schwarze Meer einschließt. Russland hat darauf nach Selenskyjs Worten bisher nicht positiv reagiert.",
+   "details": [
+    "Bisher sind drei kurze Feuerpausen im Gespräch: um den 24. Dezember, den 31. Dezember und den 6. Januar (orthodoxes Weihnachten). Russland hatte nach Angaben von US-Präsident Trump Waffenruhen zum Jahreswechsel und zum orthodoxen Weihnachtsfest zugestimmt; Details müssen die Militärs noch klären. Selenskyj sagte, die Ukraine habe den Vorschlag einer durchgehenden Pause dem US-Verhandlungsteam übermittelt, der US-Sondergesandte Witkoff habe ihn womöglich schon an Moskau weitergegeben.",
+    "Selenskyj möchte die Waffenruhe über den 8. Januar hinaus verlängern und nach den Feiertagen die Dreiergespräche mit den USA und Russland in Abu Dhabi fortsetzen. Ein Sprecher der ukrainischen Streitkräfte warnte, Russland könne eine Pause nutzen, um sich militärisch neu aufzustellen. Die Kämpfe gingen am Freitag weiter, unter anderem mit Drohnenangriffen beider Seiten."
+   ],
+   "why": "Hält eine längere Waffenruhe, gilt das als mögliche Grundlage für Verhandlungen Anfang 2027. Bleibt es bei kurzen Pausen, ändert sich an der Lage wenig.",
+   "sources": [
+    {
+     "name": "Censor.net",
+     "url": "https://censor.net/en/news/4039436/ukraine-is-ready-for-uninterrupted-ceasefire-from-24-december-to-8-january-proposal-was-conveyed-to"
+    },
+    {
+     "name": "112 Ukraine",
+     "url": "https://112.ua/en/zelenskij-pidtrimue-propoziciu-makrona-pro-peremira-z-24-grudna-po-8-sicna-bez-pozitivnih-signaliv-vid-rf-205664"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Frankreich",
+   "title": "Frankreich erwartet heute landesweite Proteste gegen hohe Lebenshaltungskosten",
+   "summary": "Gelbwesten, Schüler und Studierende haben für heute, den letzten Samstag vor Weihnachten, zu landesweiten Protesten aufgerufen; im Netz sind über 1.000 Aktionen angekündigt. Das Innenministerium spricht von einem Hochrisiko-Tag.",
+   "details": [
+    "Geplant sind Kundgebungen in Innenstädten sowie Blockaden von Kreisverkehren, Tanklagern, Häfen und Mautstellen. Von den großen Gewerkschaften beteiligt sich nur Solidaires; CGT und CFDT haben nicht aufgerufen. Anlass sind gestiegene Preise, eingefrorene Gehälter im öffentlichen Dienst und stockende Lohnverhandlungen.",
+    "Die Protestwelle begann im Oktober; am 17. Oktober kam es zu Plünderungen und Schäden an öffentlichen Gebäuden. Präsident Macron berief vor dem heutigen Tag einen Verteidigungsrat ein. Zugleich streiken bis 26. Dezember Piloten und Kabinenpersonal von Air France und Transavia, an den Pariser Flughäfen das Bodenpersonal bis 20. Dezember."
+   ],
+   "why": "Wer über die Feiertage nach Frankreich reist, muss mit Sperrungen, Ausfällen im Flugverkehr und Behinderungen rechnen. Politisch steht die Minderheitsregierung von Premier Lecornu weiter unter Druck.",
+   "sources": [
+    {
+     "name": "The Local",
+     "url": "https://www.thelocal.fr/20261211/protests-what-to-expect-in-france-the-weekend-before-christmas"
+    },
+    {
+     "name": "Connexion",
+     "url": "https://www.connexionfrance.com/news/france-braces-for-potential-unrest-amid-calls-for-protests-on-december-19/835366"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s4",
+   "section": "deutschland",
+   "kicker": "AfD",
+   "title": "Bundesrat beschließt Prüfung eines AfD-Verbots – Hessen enthält sich",
+   "summary": "Der Bundesrat fordert die Bundesregierung auf, mit den Ländern eine Arbeitsgruppe einzusetzen, die bis 1. November 2027 die Aussichten eines AfD-Verbots und anderer Maßnahmen prüft. Zwölf der 16 Länder stimmten zu.",
+   "details": [
+    "Dafür stimmten Baden-Württemberg, Berlin, Brandenburg, Bremen, Hamburg, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, das Saarland, Schleswig-Holstein und Thüringen (50 von 69 Stimmen). Bayern und Sachsen-Anhalt stimmten dagegen, Hessen und Sachsen enthielten sich. In Hessen ist die Koalition uneins: Die SPD befürwortet die Prüfung, Ministerpräsident Rhein (CDU) lehnt sie ab.",
+    "Die Gruppe soll neben einem Parteiverbot auch den Ausschluss von der staatlichen Parteienfinanzierung sowie Folgen für öffentlichen Dienst, Sicherheitsüberprüfungen, Waffen- und Sprengstoffrecht untersuchen. Der Beschluss bindet die Bundesregierung nicht; ein Verbotsverfahren ist damit nicht eingeleitet. Sachsen-Anhalts neuer Ministerpräsident Ulrich Siegmund (AfD) warf den Befürwortern vor, einen politischen Gegner ausschalten zu wollen.",
+    "Innenminister Dobrindt (CSU) schlägt stattdessen ein unabhängiges Gremium aus sechs Richtern vor, das die Verfassungstreue von Parteien prüft. Über ein Parteiverbot kann nur das Bundesverfassungsgericht entscheiden."
+   ],
+   "why": "Der Beschluss erhöht den Druck auf Bundesregierung und Bundestag, sich zu einem Verbotsantrag zu positionieren. Die Union ist in der Frage gespalten.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html"
+    },
+    {
+     "name": "dpa (lokalo)",
+     "url": "https://lokalo.de/artikel/441621/bundesrat-beschliesst-pruefung-eines-moeglichen-afd-verbots-zwoelf-bundeslaender-stimmen-dafuer/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Bundesrat",
+   "title": "Bundesrat billigt Haushalt 2027, Stromsteuersenkung und Pflegereform",
+   "summary": "In seiner letzten Sitzung des Jahres hat der Bundesrat 35 Gesetze gebilligt. Ab 1. Januar sinkt die Stromsteuer für alle auf das EU-Minimum, Kinderlose zahlen mehr für die Pflege, ab 6. Januar gilt ein staatlicher Höchstpreis für Sprit.",
+   "details": [
+    "Der Haushalt 2027 sieht Ausgaben von 555,9 Mrd. € vor, die Neuverschuldung im Kernhaushalt liegt bei rund 123 Mrd. €, mit Sondervermögen bei rund 210 Mrd. €. Größte Posten sind Arbeit und Soziales (rund 203 Mrd. €) und Verteidigung (knapp 110 Mrd. €). Die Stromsteuersenkung gilt zunächst ein Jahr und kostet rund 5 Mrd. €.",
+    "In der Pflegeversicherung bleibt der Beitrag mit einem Kind bei 3,6 %; der Zuschlag für Kinderlose steigt von 0,6 auf 0,9 Punkte, also auf 4,5 %. Beim Spritpreisdeckel läuft der Tankrabatt zum Jahresende aus, und die Regel, dass Tankstellen ihre Preise nur um 12 Uhr erhöhen dürfen, entfällt.",
+    "Außerdem steigt Anfang 2027 die Steuer auf Spirituosen um 20 %, ab 2028 kommt eine dreistufige Steuer auf zuckerhaltige Getränke. Die steuerliche Förderung energetischer Sanierungen sinkt ab 2027 von 20 auf 15 %, der Höchstbetrag von 40.000 auf 30.000 €."
+   ],
+   "why": "Für Haushalte bedeutet das ab Januar etwas niedrigere Stromrechnungen, für Kinderlose höhere Abzüge vom Lohn. Die hohe Neuverschuldung finanziert vor allem Verteidigung und Infrastruktur.",
+   "sources": [
+    {
+     "name": "beck-aktuell",
+     "url": "https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/bundesrat-gesetze-afd-spritpreisdeckel-bundeshaushalt-stromsteuer-pflegereform-2026-12-18"
+    },
+    {
+     "name": "Bundesrat",
+     "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/01a.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s6",
+   "section": "hessen",
+   "kicker": "Kassel",
+   "title": "Rheinmetall übernimmt Alstom-Werk in Kassel – Lokbau endet nach 179 Jahren",
+   "summary": "Alstom und Rheinmetall haben die Verträge über den Kasseler Alstom-Standort unterzeichnet: Rund 450 der 750 Beschäftigten erhalten ein Jobangebot des Rüstungskonzerns. Die Lokomotivproduktion in Kassel endet Ende 2027.",
+   "details": [
+    "Rheinmetall mietet die Hallen und baut dort militärische Landsysteme; der Konzern hat bereits ein Werk auf dem Nachbargrundstück. Die Erweiterung soll bis 1. Februar 2028 abgeschlossen sein. Rund 250 Beschäftigte sollen in einem neuen Alstom-Büro in Kassel für das weltweite Lokgeschäft arbeiten, für etwa 50 sucht Alstom Stellen an anderen Standorten.",
+    "Künftige Traxx-Loks baut Alstom im italienischen Vado Ligure. In Kassel lieferte Henschel 1848 die erste Dampflok aus. Rheinmetall bündelt den Ausbau im „Defence Hub Nordhessen“ und bereitet sich auf erwartete Großaufträge der Bundeswehr vor."
+   ],
+   "why": "Der Wechsel steht für den Umbau der Industrie in Hessen: Die Rüstungsbranche wächst, klassische Bahntechnik wandert ab. Für einen Teil der Belegschaft sichert er die Arbeitsplätze in Kassel.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/wirtschaft/rheinmetall-will-alstom-flaechen-in-kassel-und-450-beschaeftigte-uebernehmen-v1,alstom-rheinmetall-102.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "hessen",
+   "kicker": "Justiz",
+   "title": "Frankfurt: Fast sieben Jahre Haft für Pflegerin, die Überwachungsgeräte abschaltete",
+   "summary": "Das Landgericht Frankfurt hat eine 54-jährige Altenpflegerin wegen versuchten Mordes zu sechs Jahren und acht Monaten Haft verurteilt. Sie hatte in einem Seniorenheim im Main-Taunus-Kreis die Überwachungsgeräte von drei beatmeten Wachkoma-Patienten ausgeschaltet.",
+   "details": [
+    "Die Taten geschahen im Februar 2025 in mindestens zwei Nachtschichten. Ein Patient atmete Erbrochenes ein und erlitt eine lebensgefährliche Lungenentzündung. Das Gericht sah niedrige Beweggründe: Die Frau habe das Piepen der Geräte nicht ertragen. Sie sitzt seit Januar in Untersuchungshaft; ob das Urteil rechtskräftig wird, ist offen.",
+    "Am selben Tag verurteilte ein Gericht einen Altenpfleger aus Bad Vilbel wegen versuchten Totschlags zu einer Haftstrafe, weil er Senioren ohne medizinischen Grund Insulin gespritzt hatte."
+   ],
+   "why": "Die Fälle werfen Fragen nach der Kontrolle in Pflegeheimen auf, in denen nachts oft wenig Personal arbeitet.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/panorama/pflegerin-bricht-nach-mordversuch-urteil-im-gerichtssaal-zusammen-v1,pflegerin-urteil-frankfurt-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s8",
+   "section": "wirtschaft",
+   "kicker": "Börse",
+   "title": "Wall Street mit starker Woche – Nasdaq plus 5,5 %, DAX steigt am Verfallstag",
+   "summary": "Am Freitag stiegen der S&P 500 um 1,5 % auf 7.301 Punkte, die Nasdaq um 1,9 % und der Dow Jones um 1,2 %. Auf Wochensicht liegt der S&P 500 3,3 % und die Nasdaq 5,5 % im Plus; der DAX schloss 1,15 % höher bei 25.465 Punkten.",
+   "details": [
+    "Getragen wurde die Erholung von KI-, Chip- und Cybersicherheitswerten; CrowdStrike und Fortinet stiegen um knapp 6 %. Micron verlor dagegen 6,2 %, obwohl der Speicherchip-Hersteller ein Rekordquartal gemeldet hatte, weil Anleger einen Höhepunkt der Speicherpreise fürchten. Nike fiel nach enttäuschenden Zahlen. Das Angstbarometer VIX sank von 25 am Dienstag auf gut 17.",
+    "Am großen Verfallstag liefen Terminkontrakte auf Indizes und Aktien aus, was die Kurse oft stark schwanken lässt. Im DAX führte Infineon mit plus 4,3 %, MTU Aero Engines brach um 8,8 % ein. Die Rendite zehnjähriger US-Anleihen lag bei 4,98 %; New Yorks Fed-Chef Williams sagte, durch KI getriebene Inflation könne höhere Zinsen erfordern."
+   ],
+   "why": "Nach dem Einbruch zu Wochenbeginn hat das Portfolio die Verluste mehr als aufgeholt. Renditen nahe 5 % und mögliche weitere Zinserhöhungen bleiben das Hauptrisiko für hoch bewertete Tech-Aktien.",
+   "sources": [
+    {
+     "name": "Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+    },
+    {
+     "name": "ad-hoc-news",
+     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-freitag-1-15-prozent-hoeher-nach-verfallstag/70687283"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s9",
+   "section": "wirtschaft",
+   "kicker": "Konjunktur",
+   "title": "Bundesbank erwartet Aufschwung – aber 3,2 % Inflation im Jahr 2027",
+   "summary": "Die Bundesbank rechnet mit einem Wachstum der deutschen Wirtschaft von 1,0 % in diesem und 1,1 % im nächsten Jahr. Die Inflation soll 2027 auf 3,2 % steigen, nach 2,7 % in diesem Jahr.",
+   "details": [
+    "Im Juni hatte die Bundesbank für 2027 nur 0,8 % Wachstum erwartet. Treiber sind staatliche Investitionen in Infrastruktur und Verteidigung, steigende Exporte und allmählich mehr private Nachfrage; ab 2028 sollen die staatlichen Impulse nachlassen, das Wachstum liegt dann bei rund 1 %.",
+    "Die Teuerung bleibt hoch, weil die gestiegenen Energiepreise verzögert durchschlagen und die Arbeitskosten deutlich steigen. Die Kerninflation, also ohne Energie und Lebensmittel, sinkt nur langsam. Als Bremsen nennt die Bundesbank Demografie, Bürokratie und Konkurrenz aus China."
+   ],
+   "why": "Die Prognose stützt die Linie der EZB, die am Donnerstag den Leitzins auf 2,75 % angehoben hat. Weitere Zinserhöhungen im Euroraum werden damit wahrscheinlicher.",
+   "sources": [
+    {
+     "name": "WiWo",
+     "url": "https://www.wiwo.de/politik/konjunktur/konjunktur-bundesbank-erwartet-anhaltenden-aufschwung-in-deutschland/100278936.html"
+    },
+    {
+     "name": "Bundesbank",
+     "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s10",
+   "section": "tech",
+   "kicker": "KI-Börse",
+   "title": "Anthropic erstmals über 2 Bio. $ wert – Aufnahme in den Nasdaq 100 am Montag",
+   "summary": "Die Aktie des KI-Entwicklers Anthropic stieg am Freitag um rund 12 % auf ein Rekordhoch; der Börsenwert lag damit erstmals über 2 Bio. $. Am Montag wird das Unternehmen in den Index Nasdaq 100 aufgenommen.",
+   "details": [
+    "Anthropic entwickelt die KI-Modelle der Reihe Claude und ist seit seinem Börsengang im November notiert. Mit der Aufnahme in den Nasdaq 100, der die 100 größten Nicht-Finanzwerte der Technologiebörse bündelt, müssen Indexfonds die Aktie kaufen; diese erwartete Nachfrage gilt als ein Grund für den Anstieg.",
+    "Zuletzt war bekannt geworden, dass Anthropic mit Banken und Finanzinvestoren über einen Kredit von rund 17 Mrd. $ für den Kauf von Nvidia-Chips verhandelt."
+   ],
+   "why": "Mit diesem Börsenwert gehört Anthropic zu den größten Unternehmen der Welt und gewinnt Gewicht in breiten Aktienindizes. Das erhöht zugleich die Abhängigkeit vieler Anleger von der Entwicklung der KI-Werte.",
+   "sources": [
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/anthropic-stock-2-trillion-market-cap-121826"
+    },
+    {
+     "name": "Stock Analysis",
+     "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s11",
+   "section": "tech",
+   "kicker": "Cyberangriff",
+   "title": "Cyberangriff auf Ölkonzern Orlen stört Tankstellen in drei Ländern",
+   "summary": "Ein Hackerangriff auf den polnischen Ölkonzern Orlen hat Betriebsabläufe in Polen, Litauen und Tschechien gestört. In Litauen schlossen alle 30 Orlen-Tankstellen vorsorglich, in Polen gab es Probleme bei Kartenzahlungen.",
+   "details": [
+    "Orlen setzte den Gashandel an der polnischen Energiebörse aus, in Tschechien stockte die Abwicklung von Großhandelsbestellungen. Die Raffinerie Płock, die größte Polens, lief nach Konzernangaben weiter; ihre Systeme wurden vom zentralen Netz getrennt. Regierungschef Tusk berief eine Krisensitzung ein.",
+    "Laut AFP steckt vermutlich eine russische Gruppe hinter dem Angriff; Regierung und Orlen bestätigten das nicht. Zeitgleich meldete Polens größter Stromverteiler Tauron einen möglichen Zugriff auf Daten vieler Kunden, einen Zusammenhang sieht die Regierung bisher nicht. Orlen betreibt auch in Deutschland Tankstellen, Störungen dort wurden nicht gemeldet."
+   ],
+   "why": "Der Fall zeigt, wie verwundbar Energieversorger in Europa für Cyberangriffe sind, die als Teil russischer hybrider Kriegsführung gelten.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Bundespräsidentenwahl: Die Linke schickt die Frankfurter Anwältin Seda Başay-Yıldız ins Rennen, die im NSU-Prozess eine Opferfamilie vertrat. Union und SPD nominieren Ilse Aigner (CSU), die AfD Thomas Berthold; gewählt wird am 30. Januar.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/kandidatin-am-30-januar-linke-will-anwaeltin-basay-yildiz-als-bundespraesidentin/100278853.html"
+    }
+   ]
+  },
+  {
+   "text": "Organspende: Der Bundesrat hat die Widerspruchslösung gebilligt. Ab 2030 gilt jeder Erwachsene als Spender, der nicht widersprochen hat; Minderjährige und nicht einwilligungsfähige Personen sind ausgenommen.",
+   "sources": [
+    {
+     "name": "beck-aktuell",
+     "url": "https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/bundesrat-gesetze-afd-spritpreisdeckel-bundeshaushalt-stromsteuer-pflegereform-2026-12-18"
+    }
+   ]
+  },
+  {
+   "text": "US-Notenbank: Trump zeigte sich von Fed-Chef Kevin Warsh „bisher enttäuscht“, eine Woche nach der zweiten Zinserhöhung dieses Jahres. An den Märkten wird im Januar ein weiterer Zinsschritt erwartet.",
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/economy/policy/article/trump-is-disappointed-in-fed-chairman-warsh-so-far-210009721.html"
+    }
+   ]
+  },
+  {
+   "text": "Gold und Bitcoin: Der Goldpreis fiel am Freitag um 1,7 % auf rund 3.670 $ je Feinunze, Bitcoin gab um gut 1 % auf rund 45.600 $ nach.",
+   "sources": [
+    {
+     "name": "Hyperdash",
+     "url": "https://hyperdash.com/news/tech-leads-stocks-higher-as-bank-of-japan-hikes-and-gold-slides"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neu",
+    "label": "Kein Handel",
+    "text": "Samstag: Die Börsen sind geschlossen. Ausgangslage für Montag: Wall Street und DAX haben die Woche mit kräftigen Gewinnen beendet.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Vor Weihnachten dünnt der Handel aus; Anthropics Nasdaq-Aufnahme (Mo.), Ölpreis um 90 $, US-Renditen nahe 5 % und die Lage am Golf können Ausschläge auslösen.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "pos",
+   "label": "Kräftige Erholung",
+   "text": "Nach Verlusten am Montag und Dienstag stieg der S&P 500 an drei Tagen in Folge und beendete die Woche mit 3,3 % Plus, die Nasdaq mit 5,5 %; Treiber war die Erholung der KI- und Chipwerte. Der DAX legte auf Wochensicht rund 0,6 % zu.",
+   "sources": [
+    {
+     "name": "Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Fed, EZB und Bank of Japan haben erhöht, eine weitere Fed-Erhöhung im Januar gilt als wahrscheinlich; zehnjährige US-Renditen nahe 5 % und teures Öl belasten.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Hohe Investitionen und Gewinne der KI- und Chipbranche stützen, dem stehen hohe Bewertungen, steigende Zinsen und die Ausweitung des Iran-Kriegs gegenüber.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "KI- und Chipwerte haben sich kräftig erholt: Die Nasdaq stieg in dieser Woche um 5,5 %, Anthropic erreichte erstmals über 2 Bio. $ Börsenwert.",
+    "sources": [
+     {
+      "name": "Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+     }
+    ]
+   },
+   {
+    "text": "Die Unsicherheit sinkt: Das Angstbarometer VIX fiel von 25 am Dienstag auf gut 17.",
+    "sources": [
+     {
+      "name": "Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+     }
+    ]
+   },
+   {
+    "text": "Der Dollar legte am Freitag zu (Dollar-Index +0,4 %); das erhöht den Euro-Wert der US-Aktien im Portfolio leicht.",
+    "sources": [
+     {
+      "name": "Hyperdash",
+      "url": "https://hyperdash.com/news/tech-leads-stocks-higher-as-bank-of-japan-hikes-and-gold-slides"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Die Zinsen steigen weltweit; die zehnjährige US-Rendite liegt bei 4,98 %, Fed-Vertreter halten weitere Erhöhungen für möglich.",
+    "sources": [
+     {
+      "name": "Hyperdash",
+      "url": "https://hyperdash.com/news/tech-leads-stocks-higher-as-bank-of-japan-hikes-and-gold-slides"
+     }
+    ]
+   },
+   {
+    "text": "Der Iran-Krieg weitet sich auf saudische Energieanlagen aus; Brent bleibt bei rund 90 $ und hält den Inflationsdruck hoch.",
+    "sources": [
+     {
+      "name": "Reuters (KFGO)",
+      "url": "https://kfgo.com/2026/12/18/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia/"
+     }
+    ]
+   },
+   {
+    "text": "Bei Speicherchips wächst die Sorge vor einem Höhepunkt: Micron fiel trotz Rekordquartal um 6,2 %.",
+    "sources": [
+     {
+      "name": "Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "+1,46 %",
+    "tone": "pos",
+    "note": "Fr., Woche +3,3 %"
+   },
+   {
+    "label": "DAX",
+    "value": "+1,15 %",
+    "tone": "pos",
+    "note": "Fr., 25.465 Punkte"
+   },
+   {
+    "label": "Nasdaq",
+    "value": "+1,92 %",
+    "tone": "pos",
+    "note": "Fr., Woche +5,5 %"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,75 %",
+    "note": "gilt ab 23. Dez."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "4,00–4,25 %",
+    "note": "nächste Sitzung Ende Jan."
+   },
+   {
+    "label": "Brent-Öl",
+    "value": "≈ 90 $",
+    "note": "ungefähr, je Barrel"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "Landesweite Proteste in Frankreich; Streiks bei Air France und an Pariser Flughäfen"
+   },
+   {
+    "when": "Mo.",
+    "text": "Anthropic wird in den Nasdaq 100 aufgenommen"
+   },
+   {
+    "when": "23. Dez.",
+    "text": "Neue EZB-Leitzinsen treten in Kraft"
+   },
+   {
+    "when": "24. Dez.",
+    "text": "Geplanter Beginn einer Feiertags-Waffenruhe in der Ukraine; Weihnachten mit verkürztem Börsenhandel"
+   },
+   {
+    "when": "1. Jan.",
+    "text": "Niedrigere Stromsteuer, höherer Pflegebeitrag für Kinderlose, Haushalt 2027"
+   },
+   {
+    "when": "6. Jan.",
+    "text": "Staatlicher Höchstpreis für Benzin und Diesel greift"
+   },
+   {
+    "when": "21. Jan.",
+    "text": "EU-Sondergipfel zu Haushalt 2028–2034 und Ukraine-Kredit für 2027"
+   },
+   {
+    "when": "30. Jan.",
+    "text": "Bundesversammlung wählt Nachfolge von Bundespräsident Steinmeier"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
