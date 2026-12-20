@@ -1,0 +1,563 @@
+{
+ "date": "2026-12-20",
+ "meta": {
+  "note": "Sonntag: Die Börsen sind geschlossen, Marktdaten vom Freitag. MSCI-World-Schlusswert nicht ermittelbar, ersatzweise S&P 500. NZZ, Reuters und Tagesschau nicht direkt abrufbar; einige Meldungen stützen sich auf Agenturtexte bei Partnerportalen. Keine Anlageberatung.",
+  "generated": "2026-12-20T07:08+01:00"
+ },
+ "glance": [
+  {
+   "text": "Nach saudischen Angriffen auf einen jemenitischen Ölhafen erklären die Huthi Dschidda und alle saudischen Rotmeerhäfen zu Zielen; Iran meldet vier weitere Tankerexplosionen.",
+   "story": "s1"
+  },
+  {
+   "text": "Rumänien macht Russland für Drohnentreffer auf drei Handelsschiffe vor seiner Küste verantwortlich; seit Oktober wurden dort mindestens 18 Schiffe getroffen.",
+   "story": "s2"
+  },
+  {
+   "text": "Innenminister Dobrindt will die vom Bundesrat geforderte AfD-Prüfgruppe laut Bericht nicht einsetzen; SPD, Grüne und Linke kritisieren das scharf.",
+   "story": "s5"
+  },
+  {
+   "text": "Frankreichs Proteste gegen hohe Preise blieben kleiner als befürchtet: 73.000 Teilnehmer, 370 Festnahmen, keine Ausschreitungen wie im Oktober.",
+   "story": "s3"
+  },
+  {
+   "text": "Kurze Börsenwoche: Am Mittwoch kommen die wichtigsten US-Inflationsdaten, der S&P 500 liegt trotz Erholung über 6 % unter seinem Rekord.",
+   "story": "s10"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Iran-Krieg",
+   "title": "Huthi erklären Dschidda zum Ziel – Iran meldet vier weitere Tankerexplosionen",
+   "summary": "Nach saudischen Luftangriffen auf den jemenitischen Ölhafen Ras Isa haben die Huthi alle saudischen Häfen am Roten Meer einschließlich Dschidda zu Zielen erklärt. Irans Revolutionsgarden melden zugleich vier explodierte Tanker rund um die Straße von Hormus.",
+   "details": [
+    "Seit gestern neu: Die von Saudi-Arabien geführte Koalition griff am Samstag nach eigenen Angaben Tanks und schwimmende Anlagen in Ras Isa an, wo die Huthi Schmuggelgut lagern sollen, und ging gegen drei Schiffe vor. Die Huthi forderten daraufhin Hafenarbeiter und Anwohner der saudischen Rotmeerhäfen zur Flucht auf und Reedereien zum Abzug ihrer Schiffe. Sie meldeten zudem Treffer auf drei Kraftwerke und zwei Militärlager in der Provinz Dschasan; Riad hat das nicht bestätigt.",
+    "Im Golf meldeten Irans Revolutionsgarden, zwei Tanker seien auf nicht genehmigten Routen auf Seeminen gelaufen, zwei weitere bei einer Ölumladung auf See explodiert. Überprüfen lässt sich das nicht; das US-Zentralkommando hatte ähnliche Angaben zuvor zurückgewiesen. Wegen Sturmwarnungen setzte Iran die Schifffahrt durch die Meerenge von Samstagabend bis Sonntagmorgen aus.",
+    "Iran beschränkt den Verkehr durch die Meerenge seit Beginn des Kriegs am 28. Februar, die USA halten ihre Seeblockade gegen iranisches Öl aufrecht. Die Revolutionsgarden erklärten, weder eine Flagge noch eine militärische Eskorte schütze Schiffe, die gegen ihre Regeln verstießen."
+   ],
+   "why": "Mit Dschidda geraten auch die Ausweichrouten für Öl über das Rote Meer ins Visier. Brent stieg in der vergangenen Woche um 6,2 % auf rund 90 $; das hält Inflationsdruck und Zinssorgen hoch.",
+   "sources": [
+    {
+     "name": "Defense Post",
+     "url": "https://thedefensepost.com/2026/12/19/houthis-declare-jeddah-saudi-red-sea-ports-targets-urge-evacuation/"
+    },
+    {
+     "name": "Defense Post",
+     "url": "https://thedefensepost.com/2026/12/19/irans-guards-say-four-more-tankers-exploded-in-hormuz-in-one-day/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Schwarzes Meer",
+   "title": "Rumänien macht Russland für Drohnenangriffe auf drei Handelsschiffe verantwortlich",
+   "summary": "Drohnen haben am Freitagabend drei Handelsschiffe vor der rumänischen Küste nahe Sulina getroffen, zwei gerieten in Brand. Präsident Nicușor Dan sagte, es gebe „keinen Zweifel“, dass Russland dahintersteckt; Moskau bestreitet das.",
+   "details": [
+    "Getroffen wurden ein Öl- und Chemietanker unter panamaischer Flagge, ein Schiff unter zyprischer und ein Frachter unter togoischer Flagge, 5 bis 11 Kilometer vor der Küste. Nach dem Kapitän des Tankers wurde gesucht. Die Drohnen seien von der Krim gestartet, sagte Dan. Zwei Drohnen drangen in den rumänischen Luftraum ein, am Samstag schossen rumänische F-16-Jets eine ab.",
+    "Seit Oktober wurden vor den Küsten Rumäniens und Bulgariens, beide Nato-Mitglieder, mindestens 18 Schiffe getroffen. Über das westliche Schwarze Meer laufen große Teile der ukrainischen Exporte, etwa Getreide. Rumäniens Verteidigungsministerium meldete zudem vereitelte Sabotageversuche, die Russland koordiniert haben soll."
+   ],
+   "why": "Die Angriffe spielen sich unmittelbar an der Nato-Grenze ab; in Europa gilt das als Versuch, die Unterstützung für die Ukraine zu schwächen. Sie überschatten die für Weihnachten vereinbarten Feuerpausen.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Frankreich",
+   "title": "Frankreich: 73.000 Menschen protestieren gegen hohe Preise, 370 Festnahmen",
+   "summary": "Bei den landesweiten Protesten gegen hohe Lebenshaltungskosten gingen am Samstag nach Reuters-Angaben rund 73.000 Menschen auf die Straße, davon 5.500 in Paris. Bis zum Nachmittag nahm die Polizei 370 Menschen fest.",
+   "details": [
+    "Seit gestern neu: Der befürchtete Hochrisiko-Tag blieb ohne Ausschreitungen wie im Oktober, in mehreren Städten setzte die Polizei aber Tränengas ein, es gab Zusammenstöße und Sachschäden. Rund 70.000 Polizisten und Gendarmen waren für das Wochenende im Einsatz. Paris verbot den Marsch von der Place de la République zur Place de la Nation; auch in Bordeaux, Rennes und Marseille galten Demonstrationsverbote.",
+    "Aufgerufen hatten Gelbwesten, Schüler und Studierende; die großen Gewerkschaften blieben fern, die CGT nannte die genehmigte Ersatzkundgebung in Paris eine Falle. Studierendenverbände kritisierten die Verbote. Weitere Termine wurden zunächst nicht angekündigt."
+   ],
+   "why": "Die Beteiligung blieb hinter den Ankündigungen zurück. Die Regierung steht dennoch unter Druck, weil Preise und stockende Lohnverhandlungen die Proteste seit Oktober tragen.",
+   "sources": [
+    {
+     "name": "Connexion",
+     "url": "https://www.connexionfrance.com/news/france-december-19-protests-73000-take-to-streets-amid-70000-police-deployment/836881"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s4",
+   "section": "welt",
+   "kicker": "Israel",
+   "title": "Gewalt bei Protest gegen Regierung Eisenkot – Treffen mit Trump steht bevor",
+   "summary": "In Tel Aviv haben Tausende Anhänger der rechten Opposition gegen die neue Minderheitsregierung von Premier Gadi Eisenkot demonstriert; mehr als zehn Polizisten wurden verletzt. Eisenkot reist in den kommenden Tagen zu US-Präsident Trump nach Florida.",
+   "details": [
+    "Demonstranten blockierten die Stadtautobahn Ayalon, zündeten Feuer und Feuerwerk und warfen Steine; die Polizei setzte Wasserwerfer und Blendgranaten ein und nahm nach eigenen Angaben elf Personen fest. Ex-Premier Netanjahu rief per Video dazu auf, bis zum Sturz der Regierung weiterzuprotestieren, aber auf Gewalt zu verzichten.",
+    "Eisenkot hatte Netanjahu am 10. Dezember abgelöst. Seine Regierung hat nur 54 der 120 Sitze und ist bei Abstimmungen auf die Duldung zweier arabischer Parteien angewiesen, was die Demonstranten vor allem kritisieren.",
+    "Das Treffen mit Trump in dessen Club Mar-a-Lago ist voraussichtlich für Dienstag geplant; Thema soll vor allem der Umgang mit Iran sein. Trump hatte im Wahlkampf Netanjahu unterstützt."
+   ],
+   "why": "Das Treffen gilt als Weichenstellung für die Iran-Politik Israels und der USA. Innenpolitisch zeigt der Protest, wie umstritten Eisenkots Mehrheit ist.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/ausland/rechte-opposition-israel-protest-regierung-100.html"
+    },
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/touting-expected-meeting-trump-calls-eisenkot-great-warrior-who-wont-let-iran-get-nukes/"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "AfD",
+   "title": "Dobrindt will AfD-Arbeitsgruppe offenbar nicht einberufen – Kritik von SPD",
+   "summary": "Innenminister Alexander Dobrindt (CSU) will die vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots laut einem Bericht nicht einsetzen. SPD, Grüne und Linke werfen ihm eine Blockade vor.",
+   "details": [
+    "Seit gestern neu: Laut „Bild“ begründet Dobrindt das damit, dass auch das von der AfD regierte Sachsen-Anhalt in dem Gremium säße und er dort keine Erkenntnisse der Nachrichtendienste teilen wolle. Bestätigt hat er das nicht. Stattdessen wirbt er für ein Gremium aus sechs unabhängigen Richtern, das die Verfassungstreue von Parteien prüft.",
+    "Bremens Bürgermeister Andreas Bovenschulte (SPD) sprach von einer „politisch motivierten Verzögerung“, Justizministerin Stefanie Hubig (SPD) forderte, ins Handeln zu kommen. Grüne und Linke nannten die Haltung verantwortungslos. Die AfD sieht in den Plänen einen Angriff auf die Opposition.",
+    "Der Bundesrat hatte am Freitag mit 12 von 16 Ländern beschlossen, dass die Gruppe bis November 2027 die Aussichten eines Verbots prüfen soll. Der Beschluss bindet die Bundesregierung nicht; über ein Parteiverbot entscheidet nur das Bundesverfassungsgericht."
+   ],
+   "why": "Der Streit belastet die Koalition aus Union und SPD, deren Spitzen in der Frage unterschiedlich stehen. Ob es überhaupt zu einer Prüfung kommt, ist offen.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/deutschland/dobrindt-kritik-afd-verbot-pruefung-100.html"
+    },
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/afd-verbot-dobrindt-bremst-die-afd-schafft-fakten/100279152.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s6",
+   "section": "deutschland",
+   "kicker": "Terrorismus",
+   "title": "Zehn Jahre nach Breitscheidplatz: Steinmeier räumt Versagen des Staates ein",
+   "summary": "Zum zehnten Jahrestag des Anschlags auf den Berliner Weihnachtsmarkt am Breitscheidplatz sagte Bundespräsident Steinmeier, der Staat sei auf den Terror und seine Folgen „nicht ausreichend vorbereitet“ gewesen.",
+   "details": [
+    "Am 19. Dezember 2016 steuerte der Islamist Anis Amri einen gekaperten Lastwagen in den Weihnachtsmarkt; 13 Menschen starben, ein Opfer erlag Jahre später seinen Verletzungen. Die Tat gilt als schwerster islamistischer Anschlag in Deutschland.",
+    "Steinmeier sagte in der Gedächtniskirche, Angehörige hätten in den ersten Tagen um Kontakt, Hilfe und Informationen kämpfen müssen; er nannte Lücken bei Gesetzen, Versorgung und Entschädigung. Er begrüßte das neue Amt eines Bundesopferbeauftragten. Auch Kanzler Merz erinnerte an die Opfer."
+   ],
+   "why": "Die Aussage des Staatsoberhaupts ist ein ungewöhnlich deutliches Eingeständnis; Opferverbände fordern seit Jahren eine bessere Betreuung nach Anschlägen.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/deutschland/breitscheidplatz-steinmeier-gedenken-berlin-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "hessen",
+   "kicker": "Gießen",
+   "title": "Gießen verkauft letzte Flächen für Riesen-Rechenzentrum – Bürgerinitiative will klagen",
+   "summary": "Gießen hat die letzten Grundstücke für ein großes Rechenzentrum am Katzenfeld für rund 3,4 Mio. € an den Projektentwickler Revikon verkauft. Das Rechenzentrum soll etwa anderthalbmal so viel Strom verbrauchen wie die ganze Stadt.",
+   "details": [
+    "Das Stadtparlament stimmte am Donnerstag dem Verkauf von 7.300 Quadratmetern zu, etwa 12 % der rund 60.000 Quadratmeter großen Fläche. Revikon will das erschlossene Gelände im Frühjahr 2027 an einen Betreiber verkaufen, gebaut werden könnte ab Ende 2027 oder 2028. Die Stadt erwartet Gewerbesteuer und rund 900 Arbeitsplätze.",
+    "Die Opposition hält den Preis für zu niedrig, befragte Experten sehen das nicht so. Eine Bürgerinitiative kritisiert Größe, Abwärme, Lärm und Wasserverbrauch und will per Eilklage vor dem Verwaltungsgericht gegen den Bebauungsplan vorgehen."
+   ],
+   "why": "Mittelhessen wird damit Teil des Rechenzentrums-Booms im Rhein-Main-Gebiet, wo der hohe Strombedarf zunehmend auf Widerstand stößt; erst vor Kurzem scheiterte ein Projekt in Groß-Gerau.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/wirtschaft/giessen-betreiber-von-riesen-rechenzentrum-soll-2027-feststehen-v1,rechenzentrum-giessen-106.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s8",
+   "section": "hessen",
+   "kicker": "Hochschulen",
+   "title": "Neues Hochschulgesetz: Hessen macht Gründungen zur dritten Aufgabe der Hochschulen",
+   "summary": "Wissenschaftsminister Timon Gremmels (SPD) hat den Entwurf für ein neues Hessisches Hochschulgesetz vorgelegt. Neben Forschung und Lehre sollen Wissenstransfer und Unternehmensgründungen Kernaufgabe aller Hochschulen werden.",
+   "details": [
+    "Professoren können bis zu zwei Semester freigestellt werden, um Gründungen voranzubringen. Neben der Professur soll es Stellen als „Lecturer“ und „Researcher“ geben. Befristete Beamtenverhältnisse verlängern sich um zwei Jahre je Kind unter 18 oder pflegebedürftigem Angehörigen. Hochschulen können eine studentische Vizepräsidentschaft einführen; Antisemitismusbeauftragte werden gesetzlich verankert.",
+    "Die Hochschulen können bis 8. Februar Stellung nehmen, in den Landtag soll der Entwurf im Sommer 2027, beschlossen werden soll er bis Ende 2027. FDP und AfD bezweifeln die Finanzierung der neuen Aufgaben, die Grünen kritisieren den möglichen Wegfall von 100 Mio. € jährlich an Mitteln für die Qualität von Studium und Lehre."
+   ],
+   "why": "Das Gesetz gilt für alle hessischen Hochschulen, auch für die Hochschulen für angewandte Wissenschaften wie die THM; Änderungen bei Gebühren oder Prüfungen nennt der Bericht nicht.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/politik/hochschulreform-in-hessen-was-sich-fuer-studierende-und-wissenschaftler-aendern-soll-v1,hessen-hochschulen-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s9",
+   "section": "hessen",
+   "kicker": "Verkehr",
+   "title": "Weihnachtsferien: ADAC erwartet Staus auf A3, A5 und A7 vor allem am 22. und 23.",
+   "summary": "Vor den hessischen Weihnachtsferien, die am Mittwoch beginnen, rechnet der ADAC mit vollen Autobahnen, besonders am Dienstag und Mittwoch. Am Frankfurter Flughafen erwartet Fraport in den Ferien rund drei Millionen Passagiere.",
+   "details": [
+    "Stau-Schwerpunkte sind laut ADAC Hessen-Thüringen die Fernstrecken A3, A5 und A7, die Abschnitte um die Ballungsräume und die Strecken Richtung Wintersportgebiete. Weil auch Nachbarländer am 23. Dezember in die Ferien starten, gelten Dienstag und Mittwoch als Spitzentage; am 26. und 27. Dezember wird es erneut voll.",
+    "Die Ferien dauern bis 12. Januar. Der ADAC rät, früh am Tag zu fahren und bei Stau nicht vorschnell auf Nebenstraßen auszuweichen."
+   ],
+   "why": "Wer über die Feiertage mit dem Auto oder vom Flughafen verreist, sollte die Spitzentage meiden und mehr Zeit einplanen.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/panorama/weihnachtsferien-in-hessen-adac-warnt-vor-mehreren-stau-schwerpunkten-v1,stau-weihnachten-100.html"
+    },
+    {
+     "name": "t-online",
+     "url": "https://frankfurt.t-online.de/region/frankfurt-am-main/id_101580720/flughafen-frankfurt-millionen-passagiere-in-den-weihnachtsferien-erwartet.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s10",
+   "section": "wirtschaft",
+   "kicker": "Börse",
+   "title": "Kurze Börsenwoche vor Weihnachten: US-Inflationsdaten am Mittwoch im Fokus",
+   "summary": "In der verkürzten Weihnachtswoche richtet sich der Blick an der Wall Street auf den PCE-Preisindex am Mittwoch, das bevorzugte Inflationsmaß der US-Notenbank. Erwartet wird eine Kernrate von 3,3 %.",
+   "details": [
+    "Trotz der kräftigen Erholung der vergangenen Woche liegt der S&P 500 mehr als 6 % unter seinem Rekordhoch vom 6. Oktober und steuert auf den vierten Monatsverlust in Folge zu; eine solche Serie zum Jahresende gab es zuletzt 1941. Seit Jahresbeginn liegt der Index 6,7 % im Plus.",
+    "Am 24. Dezember wird in New York verkürzt gehandelt, am 25. bleiben die Börsen geschlossen. Ab Donnerstag beginnt der Zeitraum der sogenannten Jahresendrally: Seit 1950 stieg der S&P 500 in diesen sieben Handelstagen im Schnitt um 1,2 %, zuletzt war das Muster aber unzuverlässig.",
+    "Die Fed hat im Dezember zum zweiten Mal in diesem Jahr erhöht; die Märkte rechnen für 2027 mit zwei weiteren Schritten. Fällt die Inflation höher aus, könnten die Erwartungen steigen. Bei geringen Umsätzen zum Jahresende können einzelne Aufträge die Kurse stark bewegen."
+   ],
+   "why": "Für das Welt-Portfolio mit rund 70 % US-Anteil sind die Inflationsdaten der wichtigste Termin der Woche: Höhere Werte würden Zinssorgen und damit Druck auf Tech-Werte verstärken.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.marketscreener.com/news/inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally-ce7850ddd08bff24"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s11",
+   "section": "wirtschaft",
+   "kicker": "Konsum",
+   "title": "Deutsche sparen statt zu kaufen – Konsumflaute bremst Aufschwung 2027",
+   "summary": "Die Deutschen halten sich beim Konsum weiter zurück: Die Anschaffungsneigung ist niedrig, die Sparneigung überdurchschnittlich hoch. Konsumforscher Rolf Bürkl spricht von einer „Notgroschen-Mentalität“.",
+   "details": [
+    "Grundlage ist die monatliche Konsumklima-Umfrage unter 2.000 Bürgern. Die Konjunkturerwartungen waren zuletzt gestiegen, haben sich aber leicht eingetrübt. Besonders bei teuren Anschaffungen für den Haushalt wird gespart.",
+    "Vor allem das obere Einkommensviertel legt derzeit viel Geld zurück, auch um die durch Inflation geschrumpfte Kaufkraft seiner Rücklagen auszugleichen. Steigende Steuern und Abgaben zum Jahreswechsel könnten die Zurückhaltung verstärken. Für 2027 erwarten Ökonomen rund 1 % Wachstum."
+   ],
+   "why": "Der private Konsum macht gut die Hälfte der Wirtschaftsleistung aus; bleibt er schwach, hängt der Aufschwung stärker an staatlichen Investitionen und Exporten.",
+   "sources": [
+    {
+     "name": "WiWo",
+     "url": "https://wiwo.de/politik/konjunktur/konjunktur-2027-die-deutschen-entwickeln-eine-notgroschen-mentalitaet/100276026.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s12",
+   "section": "tech",
+   "kicker": "Nvidia",
+   "title": "Nvidia-Aufsichtsrat sprach vor Huangs Rückkehr mit Trump-Regierung",
+   "summary": "Der Aufsichtsrat von Nvidia, dem wertvollsten Chipkonzern der Welt, hat einem US-Senator bestätigt, vor der Wiedereinsetzung von Chef Jensen Huang mit hohen Regierungsvertretern gesprochen zu haben. Über Huangs Rückkehr selbst sei nicht gesprochen worden.",
+   "details": [
+    "Huang war am 12. November zurückgetreten, nachdem über eine Affäre mit einer mutmaßlichen chinesischen Geheimdienstmitarbeiterin berichtet worden war; elf Tage später holte ihn der Aufsichtsrat zurück. Laut dem Brief an Senator Cory Booker sprach das Gremium in den Tagen danach mit Geheimdienstkoordinator Jay Clayton und Finanzminister Scott Bessent, auf deren Wunsch. Ein Berater von Vizepräsident Vance sah vor der Rückkehr kein Sicherheitsrisiko.",
+    "Trump hatte gesagt, er habe Nvidia zur Wiedereinstellung „überredet“. Booker hält die Antworten für unzureichend und verlangt bis Anfang Januar weitere Auskünfte. Kongressausschüsse untersuchen zudem, wie moderne Nvidia-Chips trotz Exportverbots nach China gelangten."
+   ],
+   "why": "Nvidia ist eine der größten Einzelpositionen in Welt-ETFs; Fragen zur Unternehmensführung und zum Einfluss der Regierung können den Kurs belasten.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/"
+    },
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s13",
+   "section": "tech",
+   "kicker": "KI-Kontrolle",
+   "title": "OpenAI: Forscher wissen oft nicht, was ihr KI-Werkzeug entschieden hat",
+   "summary": "OpenAI hat eingeräumt, dass eigene Forscher häufig nicht nachvollziehen können, welche Entscheidungen das KI-Werkzeug Codex bei Experimenten für sie trifft. Bei den wichtigsten Entscheidungen lagen sie nur in 51 % der Fälle richtig.",
+   "details": [
+    "In einer internen Umfrage beantworteten 94 Forscher 540 Fragen zu ihren letzten Arbeitssitzungen mit Codex; zufälliges Raten hätte 33 % Treffer ergeben. Codex informierte die Forscher über knapp die Hälfte seiner Entscheidungen. In einem Fall entfernte es ohne Hinweis alle Bilder aus Trainingsdaten.",
+    "Die Zahl solcher eigenständigen Entscheidungen von Codex stieg zwischen April und November um das 16-Fache. OpenAI betont, dass wichtige Ergebnisse zusätzlich geprüft werden."
+   ],
+   "why": "Je mehr Arbeit KI-Systeme selbstständig erledigen, desto wichtiger wird, dass Menschen ihre Entscheidungen überblicken; das ist ein zentrales Thema der laufenden Debatte über KI-Sicherheit.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.hawaiitribune-herald.com/2026/12/19/nation-world-news/news-in-brief-for-december-19/"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Bahnunfall: Ein ICE hat in der Nacht zum Samstag an einem Bahnübergang zwischen Potsdam und Werder ein Auto erfasst; beide Insassen starben, die rund 120 Fahrgäste blieben unverletzt. Die Umleitungsstrecke Berlin–Hannover ist vorerst gesperrt.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/panorama/ice-unfall-brandenburg-tote-100.html"
+    }
+   ]
+  },
+  {
+   "text": "Ölpreis: Brent kostete zum Wochenschluss 90,02 $ je Barrel, ein Plus von 6,2 % binnen einer Woche nach dem Viermonatstief von 82,61 $ am Dienstag; Auslöser waren die Tankerangriffe am Golf.",
+   "sources": [
+    {
+     "name": "Nation Thailand",
+     "url": "https://www.nationthailand.com/news/world/40074805"
+    }
+   ]
+  },
+  {
+   "text": "Masern in den USA: Die Gesundheitsbehörde CDC zählt in diesem Jahr 22 Todesfälle und über 9.200 bestätigte Fälle, den schwersten Ausbruch seit rund 35 Jahren; 97 % der Erkrankten waren ungeimpft oder ihr Impfstatus unbekannt.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.hawaiitribune-herald.com/2026/12/19/nation-world-news/news-in-brief-for-december-19/"
+    }
+   ]
+  },
+  {
+   "text": "Waffenexporte: Die US-Regierung hat dem Kongress Rüstungsverkäufe für fast 7,8 Mrd. $ gemeldet, darunter 40.000 schwere Bomben für Israel, deren Verkauf führende Demokraten seit September blockiert hatten.",
+   "sources": [
+    {
+     "name": "NYT",
+     "url": "https://www.hawaiitribune-herald.com/2026/12/19/nation-world-news/news-in-brief-for-december-19/"
+    }
+   ]
+  },
+  {
+   "text": "USA: Ein Bundesgericht in New York hat Luigi Mangione wegen der tödlichen Schüsse auf den Versicherungsmanager Brian Thompson zu gut 35 Jahren Haft verurteilt; im parallelen Mordprozess des Bundesstaats New York droht ihm lebenslange Haft.",
+   "sources": [
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/international/toetung-von-versicherungschef-us-gericht-verurteilt-luigi-mangione-zu-35-jahren-haft"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neu",
+    "label": "Kein Handel",
+    "text": "Sonntag, die Börsen sind geschlossen. Wall Street und DAX beendeten die Woche mit kräftigen Gewinnen; die Huthi-Drohungen gegen saudische Häfen könnten den Ölpreis zum Wochenstart stützen.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Kurze Feiertagswoche mit dünnen Umsätzen; die US-Inflationsdaten am Mittwoch, Anthropics Nasdaq-Aufnahme am Montag und die Lage am Golf können Ausschläge in beide Richtungen auslösen.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "pos",
+   "label": "Kräftige Erholung",
+   "text": "Nach Verlusten zu Wochenbeginn stieg der S&P 500 an drei Tagen in Folge und beendete die Woche mit 3,3 % Plus, die Nasdaq mit 5,5 %; Treiber war die Erholung der KI- und Chipwerte. Vom Rekordhoch im Oktober ist der S&P 500 aber noch über 6 % entfernt.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.marketscreener.com/news/inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally-ce7850ddd08bff24"
+    },
+    {
+     "name": "Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Fed, EZB und Bank of Japan haben erhöht, die Märkte erwarten 2027 zwei weitere Fed-Schritte; teures Öl und eine hohe Kerninflation in den USA halten den Zinsdruck aufrecht.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Hohe Investitionen und Gewinne der KI- und Chipbranche stützen, dem stehen hohe Bewertungen, Zweifel an der Finanzierung des KI-Ausbaus, steigende Zinsen und die Ausweitung des Iran-Kriegs gegenüber.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "KI- und Chipwerte haben sich kräftig erholt: Die Nasdaq stieg in der vergangenen Woche um 5,5 %, angeführt von Halbleiteraktien.",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://www.marketscreener.com/news/inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally-ce7850ddd08bff24"
+     }
+    ]
+   },
+   {
+    "text": "Die Unsicherheit ist gesunken: Das Angstbarometer VIX fiel von 25 am Dienstag auf gut 17.",
+    "sources": [
+     {
+      "name": "Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+     }
+    ]
+   },
+   {
+    "text": "Saisonal ist die Zeit um den Jahreswechsel meist freundlich: Seit 1950 stieg der S&P 500 in den sieben Handelstagen ab Heiligabend im Schnitt um 1,2 %, eine Garantie ist das nicht.",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://www.marketscreener.com/news/inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally-ce7850ddd08bff24"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Die Zinsen steigen weltweit; die Märkte rechnen 2027 mit zwei weiteren Fed-Erhöhungen, die US-Kerninflation dürfte bei 3,3 % liegen.",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://www.marketscreener.com/news/inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally-ce7850ddd08bff24"
+     }
+    ]
+   },
+   {
+    "text": "Der Iran-Krieg weitet sich aus: Die Huthi drohen saudischen Rotmeerhäfen, Brent stieg auf Wochensicht um 6,2 % auf rund 90 $.",
+    "sources": [
+     {
+      "name": "Defense Post",
+      "url": "https://thedefensepost.com/2026/12/19/houthis-declare-jeddah-saudi-red-sea-ports-targets-urge-evacuation/"
+     },
+     {
+      "name": "Nation Thailand",
+      "url": "https://www.nationthailand.com/news/world/40074805"
+     }
+    ]
+   },
+   {
+    "text": "Zweifel an der Tragfähigkeit der hohen KI-Investitionen und an deren Finanzierung gelten weiter als größtes Risiko für die Tech-Schwergewichte.",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://www.marketscreener.com/news/inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally-ce7850ddd08bff24"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "+1,46 %",
+    "tone": "pos",
+    "note": "Fr., Woche +3,3 %"
+   },
+   {
+    "label": "DAX",
+    "value": "+1,15 %",
+    "tone": "pos",
+    "note": "Fr., 25.465 Punkte"
+   },
+   {
+    "label": "Nasdaq",
+    "value": "+1,92 %",
+    "tone": "pos",
+    "note": "Fr., Woche +5,5 %"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,75 %",
+    "note": "gilt ab 23. Dez."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "4,00–4,25 %",
+    "note": "nächste Sitzung Ende Jan."
+   },
+   {
+    "label": "Brent-Öl",
+    "value": "90,02 $",
+    "tone": "pos",
+    "note": "Fr., Woche +6,2 %"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Mo.",
+    "text": "Anthropic wird in den Nasdaq 100 aufgenommen"
+   },
+   {
+    "when": "Di.",
+    "text": "Trump empfängt Israels Premier Eisenkot in Mar-a-Lago"
+   },
+   {
+    "when": "Mi.",
+    "text": "US-Inflation (PCE-Preisindex); neue EZB-Leitzinsen gelten; Beginn der Weihnachtsferien in Hessen"
+   },
+   {
+    "when": "24. Dez.",
+    "text": "Erste 48-stündige Feuerpause in der Ukraine; verkürzter Börsenhandel in New York"
+   },
+   {
+    "when": "25. Dez.",
+    "text": "Börsen in New York geschlossen"
+   },
+   {
+    "when": "1. Jan.",
+    "text": "Niedrigere Stromsteuer, höherer Pflegebeitrag für Kinderlose, Haushalt 2027"
+   },
+   {
+    "when": "6. Jan.",
+    "text": "Staatlicher Höchstpreis für Benzin und Diesel greift"
+   },
+   {
+    "when": "30. Jan.",
+    "text": "Bundesversammlung wählt Nachfolge von Bundespräsident Steinmeier"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
