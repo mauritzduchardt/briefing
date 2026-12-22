@@ -1,0 +1,545 @@
+{
+ "date": "2026-12-22",
+ "meta": {
+  "note": "Dienstag: US- und DAX-Schluss vom Montag, Asien und US-Futures vom Dienstagmorgen. MSCI-World-Schlusswert nicht ermittelbar, ersatzweise S&P 500. NZZ, Reuters und Tagesschau nicht direkt abrufbar; mehrere Meldungen stützen sich auf Agenturtexte bei Partnerportalen. Keine Anlageberatung.",
+  "generated": "2026-12-22T07:00+01:00"
+ },
+ "glance": [
+  {
+   "text": "Iran hat nach eigenen Angaben eine US-Flugabwehrstellung in Kuwait mit Raketen angegriffen; in einem saudischen Hafen starb ein Arbeiter.",
+   "story": "s1"
+  },
+  {
+   "text": "Israels Premier Eisenkot trifft Trump heute in Florida; Trump will dabei über das weitere Vorgehen gegen Iran entscheiden.",
+   "story": "s2"
+  },
+  {
+   "text": "Kanzler Merz lehnt die vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots ab.",
+   "story": "s5"
+  },
+  {
+   "text": "Der US-Kongress hat einstimmig schärfere Exportkontrollen für KI-Chips beschlossen; Chipwerte in Asien gaben nach.",
+   "story": "s12"
+  },
+  {
+   "text": "DAX steigt um 1,3 % auf 25.787 Punkte, Wall Street legt den vierten Tag zu – die US-Zehnjahresrendite liegt über 5 %.",
+   "story": "s9"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Iran-Krieg",
+   "title": "Iran feuert Raketen auf US-Stützpunkt in Kuwait – Toter in saudischem Hafen",
+   "summary": "Irans Revolutionsgarden haben nach eigenen Angaben in der Nacht zum Dienstag eine US-Patriot-Flugabwehrstellung auf dem kuwaitischen Stützpunkt Ali Al Salem mit Raketen angegriffen. Im saudischen Hafen Dschasan tötete ein Geschoss einen Arbeiter.",
+   "details": [
+    "Kuwaits Armee meldete die Abwehr „feindlicher Raketen- und Drohnenbedrohungen“, im ganzen Land heulten Sirenen. Angaben zu Schäden oder Opfern gibt es nicht, das US-Zentralkommando äußerte sich zunächst nicht. Iran begründet den Angriff mit einem gescheiterten US-Vorstoß in den iranischen Luftraum bei Jask im Süden des Landes; unabhängig belegt ist das nicht.",
+    "Im Hafen von Dschasan, wo auch eine Raffinerie mit 400.000 Barrel Tageskapazität steht, starb ein philippinischer Arbeiter, zwei wurden verletzt. Die jemenitischen Huthi-Milizen greifen seit Tagen saudische Anlagen an; die saudisch geführte Koalition bombardierte am Montag Huthi-Depots in der Provinz Taiz. In der Straße von Hormus gerieten zwei Schiffe nach Treffern in Brand.",
+    "Der Krieg begann Ende Februar mit Angriffen der USA und Israels auf Iran. Iran greift seither US-Stützpunkte, Energieanlagen und Schiffe am Golf an, in der vergangenen Woche laut Washington Institute 14 Handelsschiffe. Versicherungen für Fahrten durch Hormus kosten bis zum 40-Fachen des Vorkriegsniveaus."
+   ],
+   "why": "Die Angriffe auf US-Truppen und Energieanlagen halten den Ölpreis bei rund 90 $ je Barrel, was Inflation und Zinsen nach oben treibt. Ob die USA erneut angreifen, könnte sich nach dem Treffen Trump–Eisenkot heute Abend abzeichnen.",
+   "sources": [
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/2026/12/22/kuwait-attack-iran-drones/"
+    },
+    {
+     "name": "Iran International",
+     "url": "https://www.iranintl.com/en/202612215343"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Israel / USA",
+   "title": "Eisenkot trifft Trump heute in Mar-a-Lago – Entscheidung über Iran-Kurs erwartet",
+   "summary": "Israels neuer Premier Gadi Eisenkot trifft US-Präsident Trump heute erstmals persönlich in Florida. Trump will dabei nach eigenen Worten über das weitere Vorgehen gegen Iran entscheiden; auch Gaza, Libanon, Syrien und das Westjordanland stehen auf der Agenda.",
+   "details": [
+    "Das Treffen beginnt um 16 Uhr Ortszeit (22 Uhr deutscher Zeit), Eisenkot fliegt direkt danach zurück. Trump hat signalisiert, eine größere neue Offensive gegen Iran erst nach dem Jahreswechsel zu wollen. Eisenkots Büro kündigte an, über Irans Atomprogramm und militärische Optionen zu sprechen; das Regime lasse sich aber nicht aus der Luft stürzen.",
+    "Eisenkot ist seit 10. Dezember im Amt und stützt sich auch auf arabische Parteien. Sein Vorgänger Netanjahu wirft ihm vor, Angriffsvorbereitungen gegen Iran aufgegeben zu haben; Eisenkots Lager bestreitet das. Der Koalitionsvertrag verpflichtet Israel, eine iranische Atombombe zu verhindern, nicht aber zu einem Regimewechsel.",
+    "Die USA dringen zudem auf Fortschritte bei Trumps stockendem 20-Punkte-Plan für Gaza, auf einen Rückzug Israels aus Pufferzonen in Libanon und Syrien sowie auf Schritte gegen die täglichen Gewalttaten radikaler Siedler im Westjordanland."
+   ],
+   "why": "Das Gespräch gilt als Weichenstellung dafür, ob der Iran-Krieg Anfang 2027 wieder voll aufflammt – mit direkten Folgen für Ölpreis, Inflation und Sicherheitslage in Europa.",
+   "sources": [
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
+    },
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-trump-meeting-will-focus-on-irans-nuclear-program-options-for-action-but-regime-cant-be-toppled-from-the-air-pms-office/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Russland verstärkt Angriffe auf Saporischschja – Selenskyj billigt neue Fernschläge",
+   "summary": "Kurz vor der vereinbarten Weihnachts-Feuerpause haben russische Angriffe auf die Großstadt Saporischschja am Samstag vier Menschen getötet und 65 verletzt. Präsident Selenskyj kündigte mehr Luftabwehr an und genehmigte neue Angriffe tief in Russland.",
+   "details": [
+    "In Krankenhäusern der Region werden 142 Verletzte behandelt, darunter 13 Kinder; im gesamten Gebiet starben binnen eines Tages sechs Menschen. Selenskyj schickte Sicherheitsratschef Ihor Klymenko in die Stadt und will zusätzliche Teams mit Abfangdrohnen stationieren. Russland flog nach ukrainischen Angaben in der vergangenen Woche 180 Angriffe auf das Energienetz.",
+    "Nach einem Treffen mit der Militärführung genehmigte Selenskyj am Montag weitere Langstreckenangriffe, vor allem auf Rüstungsfabriken, Raketenstellungen und die Ölindustrie. Laut Oberbefehlshaber Drapatyj haben solche Angriffe Russlands Raffineriekapazität um 57 % verringert. Am Wochenende hatte die Ukraine erneut die Krim-Brücke angegriffen.",
+    "Vereinbart sind drei kurze Feuerpausen: 24.–25. Dezember, 31. Dezember–1. Januar und 5.–7. Januar. Kiew möchte sie über den 8. Januar hinaus verlängern; ob Moskau zustimmt, ist offen. Papst Leo XIV. rief beide Seiten auf, ihre Zusagen einzuhalten."
+   ],
+   "why": "Ob die Feuerpausen halten, gilt als Test für weitere Verhandlungen; eine 32-stündige Waffenruhe zu Ostern wurde nach ukrainischen Angaben über 10.000-mal gebrochen.",
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/zelensky-pledges-to-bolster-air-defenses-in-zaporizhzhia-amid-intensifying-russian-strikes/"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/zelensky-approves-new-long-range-strikes-against-russia/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s4",
+   "section": "welt",
+   "kicker": "Vereinte Nationen",
+   "title": "Kein Nachfolger für Guterres – Catherine Pollard soll UN übergangsweise führen",
+   "summary": "Nach elf erfolglosen Abstimmungsrunden hat der UN-Sicherheitsrat die Diplomatin Catherine Pollard aus Guyana als kommissarische Generalsekretärin empfohlen. Sie soll die UN vom 1. Januar bis 28. Februar führen; Guterres scheidet Ende Dezember aus.",
+   "details": [
+    "Im Rennen waren die Costa-Ricanerin Rebeca Grynspan und Lana Nusseibeh aus den Vereinigten Arabischen Emiraten. Uneinigkeit unter den fünf Vetomächten verhinderte eine Empfehlung; Berichten zufolge lehnte Großbritannien die emiratische Kandidatin wegen der mutmaßlichen Rolle Abu Dhabis im Sudan-Krieg ab.",
+    "Pollard arbeitet seit 37 Jahren bei den UN und verantwortet derzeit Management und Haushalt. Die per Akklamation beschlossene Resolution schließt aus, dass sie selbst Generalsekretärin wird. Die Generalversammlung muss noch zustimmen, was als sicher gilt; die Vetomächte haben damit zwei Monate mehr Zeit für eine Einigung."
+   ],
+   "why": "Die Vereinten Nationen gehen ohne gewählte Spitze in ein Jahr mit Kriegen in Nahost, der Ukraine und im Sudan; die Blockade zeigt, wie tief die Gräben zwischen den Vetomächten sind.",
+   "sources": [
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://business-standard.com/amp/world-news/security-council-names-catherine-pollard-as-un-s-interim-secretary-general-126122200063_1.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "AfD",
+   "title": "Merz lehnt Bund-Länder-Arbeitsgruppe zum AfD-Verbot ab",
+   "summary": "Bundeskanzler Friedrich Merz (CDU) hat der vom Bundesrat geforderten Arbeitsgruppe zur Prüfung eines AfD-Verbotsantrags eine Absage erteilt: „Es wird eine solche Arbeitsgruppe zwischen den Ländern und dem Bund nicht geben.“",
+   "details": [
+    "Merz sagte im Podcast „Machtwechsel“, die Länder könnten selbst handeln und der Bundesrat eigenständig einen Verbotsantrag beim Bundesverfassungsgericht stellen; es gebe kein Defizit an Erkenntnissen. Die Bundesregierung werde das jetzt nicht tun, im Bundestag gebe es dafür keine Mehrheit. Ein Verbot gewinne zudem keine Wähler zurück.",
+    "Der Bundesrat hatte am Freitag mit zwölf von 16 Ländern die Arbeitsgruppe gefordert, darunter fünf CDU-geführte. Innenminister Dobrindt (CSU) schlägt stattdessen ein Gremium aus sechs Richtern vor, das extremistische Parteien allgemein begutachtet. Die SPD wirbt für einen Kompromiss, bei dem das AfD-regierte Sachsen-Anhalt nicht mitwirken müsste.",
+    "Einen Verbotsantrag können Bundestag, Bundesrat oder Bundesregierung stellen. Beim NPD-Verfahren ging der Bundesrat 2013 allein vor; das Gericht stufte die Partei 2017 als verfassungsfeindlich ein, verbot sie aber wegen ihrer geringen Bedeutung nicht."
+   ],
+   "why": "Ob es ein Verbotsverfahren gibt, hängt damit vorerst an den Ländern im Bundesrat; Union und SPD sind in der Frage uneins.",
+   "sources": [
+    {
+     "name": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/bund-laender-arbeitsgruppe-afd-verbotsverfahren-merz-100.html"
+    },
+    {
+     "name": "Der Standard",
+     "url": "https://derstandard.de/story/3000000355456/merz-erteilt-bund-l228nder-arbeitsgruppe-zur-afd-eine-absage"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s6",
+   "section": "deutschland",
+   "kicker": "Energie",
+   "title": "Gasspeicher nur zu 45 % voll – Netzagentur sieht keinen Engpass, DGB warnt",
+   "summary": "Die deutschen Gasspeicher sind im Schnitt nur zu 45 % gefüllt, einige in Süddeutschland zu weniger als 30 %. Bundesnetzagentur-Chef Klaus Müller hält einen Engpass in diesem Winter dennoch derzeit nicht für wahrscheinlich.",
+   "details": [
+    "Müller sagte, auf den Weltmärkten sei genug Gas verfügbar, es sei aber teuer geworden. Dank milder Wochen wurde am Sonntag sogar wieder netto eingespeichert. Auch der Gasverband und Wirtschaftsministerin Katherina Reiche (CDU) äußerten sich beruhigend.",
+    "DGB-Vize Stefan Körzell warnt dagegen: Bei sehr kaltem Winter drohe eine „Triage“, also die Entscheidung, wer zuerst vom Netz muss – zuerst die energieintensive Industrie. Er macht Reiche für die Lage verantwortlich.",
+    "Um vor allem den Süden abzusichern, reserviert der Marktgebietsverantwortliche Trading Hub Europe Gas im Voraus über sogenannte Long Term Options; Ergebnisse einer zweiten Auktion werden für Mittwoch erwartet. Der Großhandelspreis fiel von Rekordwerten um 100 € je Megawattstunde Anfang November auf knapp unter 70 €."
+   ],
+   "why": "Private Haushalte wären bei einem Mangel besonders geschützt, die Industrie zuerst betroffen. Entscheidend ist das Wetter im Januar und Februar; die hohen Preise halten Heiz- und Stromkosten hoch.",
+   "sources": [
+    {
+     "name": "Börsen-Zeitung",
+     "url": "https://www.boersen-zeitung.de/konjunktur-politik/netzagentur-tritt-sorgen-ueber-deutsche-gasversorgung-entgegen"
+    },
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ariva.de/news/roundup-netzagentur-sieht-bei-gasversorgung-keinen-grund-12248392"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "hessen",
+   "kicker": "Frankfurt",
+   "title": "Eintracht will neues Stadion mit bis zu 80.000 Plätzen – Stadt fühlt sich übergangen",
+   "summary": "Eintracht-Vorstandschef Axel Hellmann wirbt für einen kompletten Stadionneubau im Frankfurter Stadtwald mit 70.000 bis 80.000 Plätzen statt heute 60.000. Die Stadt als Eigentümerin sagt, mit ihr sei darüber nicht gesprochen worden.",
+   "details": [
+    "Hellmann will das Stadion Tribüne für Tribüne bei laufendem Spielbetrieb neu bauen, währenddessen fänden rund 30.000 Zuschauer Platz. Einen dritten Rang auf der bestehenden Arena lehnt er ab: Kosten von bis zu einer halben Milliarde Euro und FIFA-Regeln zu Sichtlinien sprächen dagegen. Die Eintracht würde den größten Teil der Kosten tragen; eine Summe nannte er nicht.",
+    "Das Stadion gehört vollständig der Stadt, die Eintracht ist Mieterin. Das Büro von Oberbürgermeister Mike Josef (SPD) verweist auf den Verkehr im Frankfurter Süden und die bereits beschlossene Multifunktionshalle. CDU und AfD zeigen sich offen, verlangen aber zuerst Gespräche; Grüne und Linke sind skeptisch und verweisen auf den Stadtwald.",
+    "Als Zieljahre nennt Hellmann 2038 oder 2042, verbunden mit einer möglichen deutschen WM-Bewerbung. Die Grünen wollen sich im Januar im Sportausschuss informieren lassen."
+   ],
+   "why": "Ein Neubau wäre eines der größten Bauprojekte der Stadt; wer die Kosten trägt und ob die Stadt mitzieht, ist völlig offen.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.sportschau.de/regional/hr/hr-frankfurt-knatsch-wegen-eintracht-vorstoss-zu-stadion-neubau-102.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s8",
+   "section": "hessen",
+   "kicker": "Mittelhessen",
+   "title": "Hauseinsturz in Homberg (Ohm): Haftbefehl gegen 71-jährigen Bewohner",
+   "summary": "Nach der Explosion eines Wohnhauses im Vogelsbergkreis am Sonntag sitzt der 71-jährige Bewohner in Untersuchungshaft. Ihm wird versuchter Mord vorgeworfen; er soll die Explosion vorsätzlich herbeigeführt haben.",
+   "details": [
+    "Der Mann und eine mit ihm verwandte 85-jährige Mitbewohnerin wurden verletzt aus den Trümmern geborgen, Lebensgefahr bestand nicht. Staatsanwaltschaft Gießen und Kripo ermitteln zudem wegen gefährlicher Körperverletzung und Herbeiführens einer Sprengstoffexplosion; zu den Hintergründen schweigen die Ermittler.",
+    "Feuerwehr, THW und Bauhof waren fast zwölf Stunden im Einsatz, das Haus wurde noch am Sonntag teilweise abgerissen. Der Schaden liegt bei rund 200.000 €; die 85-Jährige hat laut Bürgermeisterin ihr gesamtes Hab und Gut verloren."
+   ],
+   "why": "Was zunächst nach einem Unglück aussah, wird nun als mutmaßliche Gewalttat verfolgt; weitere Einzelheiten wollen die Ermittler vorerst nicht nennen.",
+   "sources": [
+    {
+     "name": "dpa",
+     "url": "https://www.volksstimme.de/panorama/verdacht-auf-mordversuch-nach-einsturz-von-wohnhaus-4377729"
+    },
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/panorama/hausexplosion-in-homberg-ohm-bewohner-unter-verdacht-des-versuchten-mordes-v10,haus-eingestuerzt-100.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s9",
+   "section": "wirtschaft",
+   "kicker": "Börse",
+   "title": "DAX steigt um 1,3 %, Wall Street viertes Plus in Folge – US-Zinsen über 5 %",
+   "summary": "Der DAX schloss am Montag 1,26 % höher bei 25.787 Punkten, der S&P 500 stieg um 0,66 % auf 7.349 Punkte und legte den vierten Tag in Folge zu. Zugleich kletterte die Rendite zehnjähriger US-Staatsanleihen erstmals seit 8. Dezember über 5 %.",
+   "details": [
+    "Im DAX waren Auto-, Industrie- und Rüstungswerte wie MTU, Daimler Truck und Traton gefragt; Immobilienaktien litten unter der auf 3,20 % gestiegenen Rendite zehnjähriger Bundesanleihen. In New York war GM mit plus 7,4 % bester Wert im S&P 500. Anthropic fiel am ersten Tag im Nasdaq 100 um 4,2 %, nach sechs Gewinntagen.",
+    "In Asien gaben am Dienstag vor allem Chipwerte nach, weil der US-Kongress schärfere Exportkontrollen beschlossen hat: Südkoreas Kospi fiel um 1,7 %, SK Hynix um 4,5 %, Taiwans Börse um 1,1 %. Die US-Futures zeigten ein gemischtes Bild, Nasdaq-Futures lagen leicht im Minus.",
+    "Am Mittwoch folgen der PCE-Preisindex, das bevorzugte Inflationsmaß der US-Notenbank, und das US-Wachstum im dritten Quartal (erwartet: 4,3 % auf das Jahr hochgerechnet). Am Terminmarkt ist eine Fed-Zinserhöhung im Januar zu rund 85 % eingepreist."
+   ],
+   "why": "Die Erholung stützt Welt-ETFs, doch steigende Anleiherenditen und erwartete Zinserhöhungen begrenzen den Spielraum, besonders für hoch bewertete Tech-Aktien.",
+   "sources": [
+    {
+     "name": "ad-hoc-news",
+     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-1-26-prozent-hoeher-dank-weihnachtsrally/70693477"
+    },
+    {
+     "name": "AP",
+     "url": "https://www.news4jax.com/business/2026/12/22/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s10",
+   "section": "wirtschaft",
+   "kicker": "Konjunktur",
+   "title": "DIW-Konjunkturbarometer fällt deutlich – Unternehmen stellen kaum ein",
+   "summary": "Das Konjunkturbarometer des DIW ist im Dezember von 99,7 auf 95,1 Punkte gefallen; 100 entspricht durchschnittlichem Wachstum. Das Institut rechnet für 2027 nur noch mit 0,9 % Wachstum, nach 1,3 % in diesem Jahr.",
+   "details": [
+    "Hohe Energiepreise belasten laut DIW den privaten Konsum, Unternehmen halten sich wegen Unsicherheit und hoher Finanzierungskosten mit Investitionen zurück. Gestützt wird die Wirtschaft vor allem von Staatsausgaben für Infrastruktur und Verteidigung. Das Jahresplus 2026 werde durch ein außergewöhnlich starkes erstes Halbjahr geschönt, sagte DIW-Konjunkturchefin Geraldine Dany-Knedlik.",
+    "Auch das Ifo-Beschäftigungsbarometer sank im Dezember zum zweiten Mal in Folge, auf 93,4 Punkte. Zwar ist die Stimmung in den Firmen so gut wie seit Frühjahr 2023 nicht mehr, doch sie wollen erst vorhandene Kapazitäten auslasten, bevor sie Personal einstellen. Für 2028 erwartet das DIW nur noch 0,4 % Wachstum."
+   ],
+   "why": "Die Daten deuten auf eine schwächere Erholung, als die Jahreszahl 2026 nahelegt; ein schwacher Arbeitsmarkt würde den Konsum weiter bremsen.",
+   "sources": [
+    {
+     "name": "WiWo",
+     "url": "https://wiwo.de/politik/konjunktur/konjunktur-deutsche-konjunktur-kuehlt-sich-vor-jahreswechsel-merklich-ab/100279421.html"
+    },
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/arbeitsmarkt-kaum-neue-jobs-bei-deutschen-unternehmen/100278749.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s11",
+   "section": "wirtschaft",
+   "kicker": "Volkswagen",
+   "title": "VW-Tarifstreit: IG Metall kündigt Warnstreiks für Januar an",
+   "summary": "Die Tarifkommission der IG Metall hat einstimmig beschlossen, nach dem Jahreswechsel bei Volkswagen zu Warnstreiks aufzurufen. Es geht um den Haustarif für gut 120.000 Beschäftigte an neun Standorten, darunter Wolfsburg, Hannover und Zwickau.",
+   "details": [
+    "Die Gewerkschaft fordert 5 % mehr Geld, Perspektiven für drei betroffene Werke und die Einhaltung der Vereinbarung von 2024: Abbau von über 35.000 Stellen, im Gegenzug keine betriebsbedingten Kündigungen und Werkschließungen. Wann und in welchem Umfang gestreikt wird, will sie im neuen Jahr mitteilen.",
+    "VW will Nullrunden für 2027 und 2028, den Wegfall von Zulagen und eine Lockerung der 35-Stunden-Woche. Als Gründe nennt der Konzern hohe Kosten, Zölle, den schrumpfenden China-Markt und den Wettbewerb in Europa. Die Friedenspflicht endet am 31. Dezember, die dritte Verhandlungsrunde ist am 7. Januar in Hannover."
+   ],
+   "why": "Warnstreiks würden Europas größten Autobauer in einer ohnehin schwierigen Lage treffen; zuletzt legten Ende 2024 Zehntausende VW-Beschäftigte die Arbeit nieder.",
+   "sources": [
+    {
+     "name": "dpa",
+     "url": "https://de.nachrichten.yahoo.com/ig-metall-macht-weg-f%C3%BCr-141418075.html"
+    },
+    {
+     "name": "heise",
+     "url": "https://www.heise.de/news/Tarifkonflikt-bei-Volkswagen-Gewerkschaft-stimmt-fuer-Arbeitsniederlegungen-11568514.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s12",
+   "section": "tech",
+   "kicker": "Chips",
+   "title": "US-Kongress beschließt schärfere Exportkontrollen für KI-Chips – EU und China üben Kritik",
+   "summary": "Nach dem Senat hat auch das US-Repräsentantenhaus einstimmig, mit 331 zu 0 Stimmen, ein Gesetz beschlossen, das den Export moderner KI-Chips nach China erschweren soll. Ob Präsident Trump es unterschreibt, ist offen.",
+   "details": [
+    "Das Gesetz gibt dem Kongress Mitsprache bei Exporten fortgeschrittener Chips und verpflichtet Firmen, den Verbleib ihrer Chips nachzuverfolgen, um Schmuggel zu verhindern. Anlass waren Anhörungen dazu, wie moderne Nvidia-Chips trotz Verbots nach China gelangten.",
+    "Ein Teil, der sogenannte Match Act, verlangt von Verbündeten, den Verkauf von Chip-Fertigungsanlagen nach China ebenfalls einzuschränken. Das trifft vor allem den niederländischen Konzern ASML und japanische Hersteller. Die EU lehnt das ab: Kontrollen unter Verbündeten müssten „vereinbart, nicht auferlegt“ werden, so Handelskommissar Šefčovič. China forderte die USA auf, Handelsfragen nicht zu politisieren."
+   ],
+   "why": "Das schafft Unsicherheit für Chipkonzerne wie Nvidia und ASML, die in Welt-ETFs stark gewichtet sind; Frankreich schloss EU-Gegenmaßnahmen für den Fall eines Inkrafttretens zuletzt nicht aus.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.cp24.com/news/world/2026/12/21/us-senate-house-approve-chips-export-control-legislation-send-bill-to-trump/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/11/30/eu-tells-washington-not-to-impose-its-china-chip-restrictions-on-europe"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Frankfurt: Der Weihnachtsmarkt hat erstmals mehr als 2,4 Millionen Besucher gezählt, rund 100.000 mehr als im Vorjahr.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/wirtschaft/frankfurter-weihnachtsmarkt-zaehlt-24-millionen-besucher-v1,weihnachtsmarkt-ffm-bilanz-100.html"
+    }
+   ]
+  },
+  {
+   "text": "Eurozone: Das Verbrauchervertrauen stieg im Dezember um 0,8 auf −16,1 Punkte und damit stärker als erwartet (−16,6).",
+   "sources": [
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.onvista.de/news/2026/12-21-dpa-afx-ueberblick-konjunktur-vom-21-12-2026-17-00-uhr-0-10-26595612"
+    }
+   ]
+  },
+  {
+   "text": "EZB: Die Zahl der an die Europäische Zentralbank gemeldeten Cybervorfälle hat sich 2026 auf 90 verdoppelt, nach 45 im Vorjahr.",
+   "sources": [
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.onvista.de/news/2026/12-21-dpa-afx-ueberblick-konjunktur-vom-21-12-2026-17-00-uhr-0-10-26595612"
+    }
+   ]
+  },
+  {
+   "text": "Gold: Der Goldpreis fiel am Montag um rund 1 % auf etwa 3.620 $ je Feinunze, Brent-Öl schloss bei knapp 91 $ je Barrel.",
+   "sources": [
+    {
+     "name": "ATFX",
+     "url": "https://www.atfxcapital.com/en/analysis/market-news/20261222-daily-market-highlight"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neu",
+    "label": "Kaum verändert",
+    "text": "Nach dem kräftigen Montag geben Chipwerte in Asien wegen der US-Exportkontrollen nach; die US-Futures sind gemischt, Nasdaq-Futures leicht im Minus.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Kurze Feiertagswoche mit dünnen Umsätzen; US-Inflation (PCE) am Mittwoch, die Iran-Lage und das Treffen Trump–Eisenkot können Ausschläge auslösen.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "pos",
+   "label": "Erholung hält an",
+   "text": "Der S&P 500 stieg vier Tage in Folge, vergangene Woche um 3,3 % und am Montag um 0,66 %; der DAX legte am Montag 1,26 % auf 25.787 Punkte zu. Vom Rekordhoch ist der S&P 500 aber noch knapp 6 % entfernt.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.news4jax.com/business/2026/12/22/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china/"
+    },
+    {
+     "name": "ad-hoc-news",
+     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-1-26-prozent-hoeher-dank-weihnachtsrally/70693477"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Die US-Zehnjahresrendite liegt über 5 %, eine Fed-Zinserhöhung im Januar ist weitgehend eingepreist; teures Öl hält den Inflationsdruck hoch.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Gewinne der KI- und Chipbranche stützen; dem stehen steigende Zinsen, neue Exportkontrollen und eine mögliche Ausweitung des Iran-Kriegs gegenüber.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Die Weihnachtsrally setzt sich fort: Wall Street steigt den vierten Tag in Folge, der DAX legte am Montag 1,26 % zu.",
+    "sources": [
+     {
+      "name": "ad-hoc-news",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-1-26-prozent-hoeher-dank-weihnachtsrally/70693477"
+     }
+    ]
+   },
+   {
+    "text": "Der Euro gab leicht auf rund 1,069 $ nach; das hebt den Euro-Wert der US-Aktien im Portfolio geringfügig.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.news4jax.com/business/2026/12/22/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china/"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Die Rendite zehnjähriger US-Anleihen stieg auf über 5 %; Händler sehen eine Fed-Zinserhöhung im Januar zu rund 85 %.",
+    "sources": [
+     {
+      "name": "ATFX",
+      "url": "https://www.atfxcapital.com/en/analysis/market-news/20261222-daily-market-highlight"
+     }
+    ]
+   },
+   {
+    "text": "Die neuen US-Exportkontrollen belasten Chipwerte: SK Hynix fiel in Seoul um 4,5 %, Samsung um 3,3 %.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.news4jax.com/business/2026/12/22/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china/"
+     }
+    ]
+   },
+   {
+    "text": "Irans Angriff auf einen US-Stützpunkt in Kuwait verschärft die Lage am Golf; Brent kostet rund 90 $ je Barrel.",
+    "sources": [
+     {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/news/2026/12/22/kuwait-attack-iran-drones/"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "+0,66 %",
+    "tone": "pos",
+    "note": "Mo., 7.349 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "+1,26 %",
+    "tone": "pos",
+    "note": "Mo., 25.787 Punkte"
+   },
+   {
+    "label": "Nasdaq-100-Futures",
+    "value": "−0,4 %",
+    "tone": "neg",
+    "note": "vorbörslich, ca. 6 Uhr"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,75 %",
+    "note": "gilt ab 23. Dez."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "4,00–4,25 %",
+    "note": "nächste Sitzung 27. Jan."
+   },
+   {
+    "label": "Brent-Öl",
+    "value": "≈ 90,2 $",
+    "tone": "neg",
+    "note": "Di. früh, −0,5 %"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "US-Verbrauchervertrauen (16 Uhr); Trump empfängt Israels Premier Eisenkot (abends deutscher Zeit)"
+   },
+   {
+    "when": "Mi.",
+    "text": "US-Inflation (PCE) und US-BIP Q3; neue EZB-Zinsen gelten; letzter Xetra-Tag vor Weihnachten; Ferienbeginn Hessen"
+   },
+   {
+    "when": "24. Dez.",
+    "text": "Feiertags-Feuerpause in der Ukraine beginnt; Xetra geschlossen, New York verkürzt"
+   },
+   {
+    "when": "25. Dez.",
+    "text": "Börsen in Frankfurt und New York geschlossen"
+   },
+   {
+    "when": "30. Dez.",
+    "text": "Letzter Xetra-Handelstag des Jahres"
+   },
+   {
+    "when": "1. Jan.",
+    "text": "Pollard übernimmt die UN kommissarisch; Stromsteuer sinkt; VW-Friedenspflicht ist abgelaufen"
+   },
+   {
+    "when": "7. Jan.",
+    "text": "Dritte VW-Tarifrunde in Hannover"
+   },
+   {
+    "when": "26. Jan.",
+    "text": "Zweitägige Sitzung der US-Notenbank beginnt"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
