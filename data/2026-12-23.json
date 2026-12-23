@@ -1,0 +1,537 @@
+{
+ "date": "2026-12-23",
+ "meta": {
+  "note": "Mittwoch: US- und DAX-Schluss vom Dienstag, Asien vom Mittwochmorgen. MSCI World nicht ermittelbar, ersatzweise S&P 500; US-Futures-Angaben widersprüchlich, daher ohne Kachel. NZZ, Reuters und Tagesschau nicht direkt abrufbar. Keine Anlageberatung.",
+  "generated": "2026-12-23T07:07+01:00"
+ },
+ "glance": [
+  {
+   "text": "Nach dem ersten Treffen mit Israels Premier Eisenkot sagt Trump, es gebe keinen unmittelbaren Plan für neue Angriffe auf Iran; die Angriffe am Golf gehen weiter.",
+   "story": "s1"
+  },
+  {
+   "text": "Einen Tag vor der Weihnachts-Feuerpause greift Russland Kiew und Saporischschja an: mindestens sieben Tote, Strom und Heizung fallen teils aus.",
+   "story": "s2"
+  },
+  {
+   "text": "Die Ratingagentur S&P stuft Nvidia herab; Chipwerte fallen um 4,6 %, die Nasdaq verliert 1,1 %, während der DAX den vierten Tag in Folge steigt.",
+   "story": "s10"
+  },
+  {
+   "text": "Ab 1. Januar gibt es an deutschen Grenzen weniger feste Kontrollen, dafür mehr mobile Fahndung; Zurückweisungen bleiben.",
+   "story": "s4"
+  },
+  {
+   "text": "Das US-Verbrauchervertrauen fällt überraschend stark; heute um 14:30 Uhr folgen die Inflationsdaten, auf die die US-Notenbank am meisten achtet.",
+   "story": "s9"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Iran-Krieg",
+   "title": "Trump nach Treffen mit Eisenkot: Kein unmittelbarer Plan für Iran-Angriffe",
+   "summary": "US-Präsident Trump hat nach seinem ersten Treffen mit Israels Premier Gadi Eisenkot in Mar-a-Lago gesagt, es gebe „überhaupt keinen unmittelbaren Plan“ für neue schwere Angriffe auf Iran. Er setzt vorerst auf wirtschaftlichen Druck.",
+   "details": [
+    "Eisenkot sagte Trump laut Berichten, er unterstütze keinen israelischen Alleingang gegen Iran, lehne beim Atomprogramm aber jeden Kompromiss ab. Weitere Themen waren Gaza, Hisbollah und Syrien: Trump hält eine Entwaffnung der Hamas für „real möglich“ und würde ein israelisches Eingreifen unterstützen, falls sie ausbleibt. Saudi-Arabien sei „sehr nah“ an einer Normalisierung mit Israel. Eisenkot flog ohne Übernachtung zurück und beantwortete keine Fragen.",
+    "Am Golf gehen die Angriffe weiter: Irans Revolutionsgarden meldeten am Dienstag vier brennende Tanker rund um die Straße von Hormus, die Huthi im Jemen reklamierten Angriffe auf den Hafen Dschasan, eine Gasanlage und Aramco-Anlagen in Riad. Im irakischen Basra traf ein Geschoss einen Tanker. Die USA setzen eine Seeblockade gegen Iran durch; große US-Luftangriffe ruhen seit September.",
+    "Der Krieg begann Ende Februar mit Angriffen der USA und Israels auf Iran. Netanjahu, den Eisenkot am 10. Dezember als Premier ablöste, behauptet, er habe am 9. Dezember einen Angriff auf Iran angeordnet, den Eisenkot gestoppt habe; dessen Partei bestreitet das."
+   ],
+   "why": "Eine vorerst ausbleibende US-Offensive senkt das Risiko einer neuen Eskalation; der Ölpreis gab am Mittwochmorgen leicht nach. Die anhaltenden Angriffe auf Tanker halten ihn aber über 90 $ je Barrel.",
+   "sources": [
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Russland greift Kiew und Saporischschja an – Feuerpause beginnt in der Nacht",
+   "summary": "Kurz vor der vereinbarten Weihnachts-Feuerpause hat Russland Kiew und Saporischschja angegriffen; mindestens sieben Menschen wurden getötet. Die erste von drei Waffenruhen beginnt heute um 22:01 Uhr deutscher Zeit (Mitternacht Moskauer Zeit) und dauert drei Tage.",
+   "details": [
+    "In Kiew starb ein Mensch, 14 wurden verletzt; eine Schule wurde getroffen, Strom, Heizung und Wasser fielen in mehreren Bezirken aus. Saporischschja stand fast drei Stunden unter Beschuss, mindestens sechs Menschen starben. Russland greift dort gezielt Brücken an; Selenskyj sagte, Moskau wolle „alle Brücken ausschalten“.",
+    "Die Ukraine griff ihrerseits Verbindungen zur besetzten Krim an, am Dienstag eine Brücke auf der Arabat-Nehrung. Selenskyj meldete den ersten Treffer der selbst entwickelten ballistischen Rakete FP-7 auf ein russisches Militärziel; unabhängig prüfen lässt sich das nicht. Russland will Bahnreisende zur Krim nach den Angriffen auf die Kertsch-Brücke per Fähre befördern.",
+    "Die Feuerpausen folgen getrennten Telefonaten Trumps mit Selenskyj und Putin; weitere gelten über Neujahr und vom 6. bis 8. Januar zum orthodoxen Weihnachtsfest. Der Kreml bekräftigte seine Zusage. Selenskyj erwartet zudem die Rückkehr von 700 weiteren Kriegsgefangenen."
+   ],
+   "why": "Ob die Feuerpausen halten, gilt als Test für weitere Verhandlungen. Nato-Generalsekretär Rutte begrüßte sie, verlangt aber einen dauerhaften Frieden.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://de.euronews.com/2026/12/22/selenskyj-ukraine-fp-7-treffer-russisches-militarziel"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Spanien",
+   "title": "Spaniens neues Parlament tritt zusammen – PP und Vox teilen Präsidien auf",
+   "summary": "Nach der Parlamentswahl vom 29. November konstituieren sich heute Kongress und Senat in Madrid. Die konservative PP und die rechtspopulistische Vox haben sich darauf geeinigt, dass die PP beide Kammern leitet und Vox Sitze in deren Präsidien erhält.",
+   "details": [
+    "Die PP wurde stärkste Kraft vor den Sozialisten von Pedro Sánchez; Vox steigerte sich auf 16,1 % und 52 Sitze. Gemeinsam haben PP und Vox mehr als die absolute Mehrheit von 176 der 350 Sitze im Kongress. Als Kongresspräsidentin gilt Cuca Gamarra als gesetzt.",
+    "Ein Regierungsprogramm gibt es noch nicht, offen ist auch, ob Vox Ministerien übernimmt. König Felipe VI. will in der letzten Dezemberwoche mit den Parteien sprechen; eine Wahl des Regierungschefs ist für die Woche ab 11. Januar im Gespräch. Im ersten Wahlgang sind 176 Stimmen nötig, im zweiten reicht eine einfache Mehrheit."
+   ],
+   "why": "Mit einer PP-Regierung, die auf Vox angewiesen ist, würde Spanien in der EU voraussichtlich einen härteren Kurs etwa in der Migrationspolitik vertreten; wie weit Vox mitregiert, ist noch offen.",
+   "sources": [
+    {
+     "name": "Spain in English",
+     "url": "https://www.spainenglish.com/2026/12/21/pp-to-lead-both-houses-of-spains-parliament-after-deal-with-vox/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-21/spains-pp-to-lead-both-houses-of-parliament-after-agreement-with-far-right-vox"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s4",
+   "section": "deutschland",
+   "kicker": "Migration",
+   "title": "Ab Januar weniger feste Kontrollen an deutschen Grenzen",
+   "summary": "Das Bundesinnenministerium fährt die stationären Kontrollen an den deutschen Landgrenzen ab 1. Januar zurück und setzt stärker auf mobile Fahndung. Rund 12.000 Bundespolizisten bleiben im Einsatz, Zurückweisungen an der Grenze gehen weiter.",
+   "details": [
+    "Kontrolliert werden soll künftig flexibler, vor allem in einem Streifen von etwa 30 Kilometern hinter der Grenze; Pendler und Reisende sollen kürzer warten. Als Grund nennt das Ministerium von Alexander Dobrindt (CSU) die gesunkene Zahl der Asylanträge.",
+    "Eigentlich sind Kontrollen an den Binnengrenzen des Schengen-Raums, in dem Reisende normalerweise ohne Passkontrolle unterwegs sind, nur vorübergehend erlaubt. An der Grenze zu Österreich wird seit 2015 kontrolliert, an allen Landgrenzen seit September 2024. Das Verwaltungsgericht Dresden gab im November zwei Klägern gegen Kontrollen an der tschechischen und polnischen Grenze recht; das Ministerium geht in Berufung.",
+    "Die aktuellen Kontrollen sind bei der EU-Kommission bis 15. März angemeldet; bis dahin will die Regierung über das weitere Vorgehen entscheiden. EU-Migrationskommissar Magnus Brunner nannte den Schritt wichtig."
+   ],
+   "why": "Für Pendler in Grenzregionen dürfte es weniger Staus geben. Politisch signalisiert die Regierung, dass sie die Lage an den Grenzen für entspannter hält, ohne die Zurückweisungen aufzugeben.",
+   "sources": [
+    {
+     "name": "dpa / t-online",
+     "url": "https://www.t-online.de/nachrichten/deutschland/id_101589628/ab-januar-weniger-feste-kontrollen-an-deutschen-grenzen.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Steuern",
+   "title": "Merz schließt höhere Mehrwertsteuer im kommenden Jahr nicht aus",
+   "summary": "Bundeskanzler Friedrich Merz (CDU) hat in einem Podcast-Interview eine Erhöhung der Mehrwertsteuer 2027 nicht ausgeschlossen und sich nicht auf „keine Steuererhöhungen“ für die Wahlperiode festgelegt.",
+   "details": [
+    "Im Podcast „Machtwechsel“ sagte Merz laut Berichten, er wisse nicht, was im nächsten Jahr noch komme; selbst aus dem Mittelstand höre er, man könne „ruhig ein bisschen mehr Steuern“ erheben. Die Staatsquote, also der Anteil der Staatsausgaben an der Wirtschaftsleistung, von rund 52 % nannte er zu hoch; vorrangig setze er auf Wachstum.",
+    "In der Koalition wird seit Wochen über Mehreinnahmen gestritten, um Lücken im Haushalt der kommenden Jahre zu schließen. Diskutiert wurde laut Berichten unter anderem eine Anhebung des regulären Mehrwertsteuersatzes von 19 auf 20 %. Merz bekannte sich im selben Interview zur Koalition mit der SPD; im Sommer hatte sich die Koalition bereits auf eine höhere Reichensteuer geeinigt."
+   ],
+   "why": "Eine höhere Mehrwertsteuer würde die meisten Waren und Dienstleistungen verteuern und die ohnehin schwache Konsumlust weiter belasten. Entschieden ist nichts; die Steuerfrage bleibt ein Hauptstreitpunkt für 2027.",
+   "sources": [
+    {
+     "name": "Machtwechsel",
+     "url": "https://machtwechsel.podigee.io/314-ich-haue-nicht-ab-der-kanzler-im-interview"
+    },
+    {
+     "name": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/merz-interview-mehrwertsteuer-offen-staatsquote-52-prozent-dax"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s6",
+   "section": "hessen",
+   "kicker": "Verkehr",
+   "title": "Bahnbrücke am Frankfurter Stadion wird ersetzt – Fantreff muss schließen",
+   "summary": "Die Deutsche Bahn ersetzt ab Januar die fast 70 Jahre alte Eisenbahnbrücke über die Mörfelder Landstraße am Frankfurter Stadion. Für den Tausch der Brücken wird die Strecke zwischen Stadion und Südbahnhof im Herbst 2027 rund zehn Wochen voll gesperrt.",
+   "details": [
+    "Die neue, 43 Meter lange Brücke entsteht zunächst neben der alten; getauscht wird vom 1. Oktober bis 10. Dezember 2027. Der Gehweg unter der Brücke ist ab Januar gesperrt, eine Unterführung rund 20 Meter westlich wird zum Hauptzugang zur Straßenbahnhaltestelle. Heimspiele sollen bei der Planung berücksichtigt werden.",
+    "Der „Fantreff Waldstadion“ schließt ab dem Heimspiel gegen Schalke 04 am 9. Januar und soll Mitte 2028 in neuen Räumen wiedereröffnen. Die Brücke gehört zum Projekt „Knoten Frankfurt-Stadion“, das S-Bahnen zwischen Hauptbahnhof und Flughafen vom Fern- und Regionalverkehr trennen soll."
+   ],
+   "why": "Wer mit der Bahn zum Stadion oder Richtung Flughafen fährt, muss sich auf längere Wege und 2027 auf Ersatzverkehr einstellen. Langfristig soll der Knoten Verspätungen im Rhein-Main-Netz verringern.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/wirtschaft/frankfurt-eisenbahnbruecke-am-stadion-wird-erneuert--aus-fuer-fantreff-v1,bahnknoten-frankfurt-stadion-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "hessen",
+   "kicker": "AWO-Affäre",
+   "title": "Großer AWO-Betrugsprozess in Frankfurt soll am 20. April beginnen",
+   "summary": "Der Strafprozess gegen die früheren AWO-Spitzen Hannelore und Jürgen Richter soll am 20. April 2027 vor dem Landgericht Frankfurt beginnen. Es geht um mutmaßlich überhöhte Abrechnungen für zwei Flüchtlingsunterkünfte.",
+   "details": [
+    "Die Arbeiterwohlfahrt (AWO) soll der Stadt Frankfurt von 2016 bis 2018 Leistungen berechnet haben, die nicht oder nur teilweise erbracht wurden, etwa für Scheinbeschäftigte. Die Stadt fordert in einem Zivilverfahren 2,6 Mio. € zurück. Bei Jürgen Richter (70) wird wegen gesundheitlicher Probleme geprüft, ob er verhandlungsfähig ist.",
+    "Die Anklage stammt aus dem Jahr 2022 und wurde vom Gericht zunächst abgelehnt; die Affäre hatte 2022 auch zur Abwahl von Oberbürgermeister Peter Feldmann beigetragen. Ein Ausschlussverfahren gegen das Ehepaar Richter bei der AWO soll Anfang 2027 abgeschlossen werden."
+   ],
+   "why": "Der Prozess ist das Kernstück der juristischen Aufarbeitung des größten Skandals der Frankfurter Kommunalpolitik der vergangenen Jahre.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/hessen-am-abend/hessen-am-abend-grosser-awo-strafprozess-steht-an---und-frankfurter-fantreff-muss-baustelle-weichen-v1,hessen-am-abend-dienstag-304.html"
+    },
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/gesellschaft/landgericht-frankfurt-der-grosse-awo-betrugsprozess-kommt-v2,awo-betrugsprozess-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s8",
+   "section": "wirtschaft",
+   "kicker": "Börse",
+   "title": "Chipwerte ziehen Nasdaq 1,1 % nach unten – DAX steigt den vierten Tag",
+   "summary": "Der S&P 500 fiel am Dienstag um 0,42 % auf 7.318 Punkte und beendete eine Serie von vier Gewinntagen; die Nasdaq verlor 1,08 %. Der DAX schloss dagegen 0,59 % höher bei 25.940 Punkten, Brent-Öl verteuerte sich um 3,6 % auf 93,90 $.",
+   "details": [
+    "Der Halbleiterindex der Philadelphia-Börse brach um 4,6 % ein, Nvidia fiel um 4,6 %, AMD um 5,8 %. Auslöser waren das vom US-Kongress beschlossene Gesetz gegen Exporte moderner Chips nach China und eine Herabstufung von Nvidia durch die Ratingagentur S&P. Die meisten Werte im S&P 500 stiegen dennoch.",
+    "In Frankfurt führten Bayer und die Autowerte die Gewinner an, Infineon verlor als schwächster DAX-Wert 2,3 %. Seit Jahresbeginn liegt der DAX knapp 6 % im Plus. In Asien fiel am Mittwoch Taiwans Börse um 3 %, Tokio um 0,9 %, Hongkong stieg um 2,2 %.",
+    "Den Ölpreis trieben neue Angriffe auf Tanker und saudische Anlagen; es war der höchste Schlusskurs seit fast drei Wochen. Am Mittwochmorgen gab Brent nach Trumps Iran-Aussagen leicht auf rund 93,40 $ nach. Die Rendite zehnjähriger US-Anleihen lag bei 5,02 %."
+   ],
+   "why": "Der hohe Tech-Anteil der Welt-ETFs macht das Portfolio empfindlich für Rückschläge bei Chipwerten; der Nasdaq liegt gut 10 % unter seinem Hoch vom Oktober. Teureres Öl erschwert zudem den Kampf gegen die Inflation.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.wsbtv.com/news/business/asian-shares-are/UZFLWEGNG442JKO6Z3WVDJVPGM/"
+    },
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-geht-12249767"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s9",
+   "section": "wirtschaft",
+   "kicker": "USA",
+   "title": "US-Verbrauchervertrauen fällt deutlich – heute kommen die Inflationsdaten",
+   "summary": "Das Verbrauchervertrauen des Conference Board fiel im Dezember um 10,2 auf 92,2 Punkte; erwartet worden waren 102,0. Heute um 14:30 Uhr deutscher Zeit folgen der PCE-Preisindex für November und die dritte Schätzung des US-Wachstums im dritten Quartal.",
+   "details": [
+    "Die Verbraucher nannten Kursverluste an der Börse, höhere Zinsen, die anhaltende Inflation und einen schwächeren Arbeitsmarkt. Nur noch 26,3 % halten Jobs für reichlich vorhanden, nach 30,1 %. Die Inflationserwartung für zwölf Monate sank leicht auf 5,4 %.",
+    "Der PCE-Preisindex misst die Preisentwicklung der Konsumausgaben und ist das bevorzugte Inflationsmaß der US-Notenbank Fed. Im Oktober lag die Kernrate ohne Energie und Lebensmittel bei 3,3 %; Banken rechnen für November mit einem ähnlichen Wert. Das Wachstum im dritten Quartal war zuletzt auf 4,3 % (aufs Jahr hochgerechnet) geschätzt worden."
+   ],
+   "why": "Händler sehen eine Zinserhöhung der Fed im Januar zu rund 85 % als sicher an. Fällt die Inflation höher aus, steigt der Druck auf Anleihen und teure Tech-Aktien weiter.",
+   "sources": [
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226"
+    },
+    {
+     "name": "Admiral Markets",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/us-pce-and-gdp-preview-23-december-2026"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s10",
+   "section": "tech",
+   "kicker": "Nvidia",
+   "title": "Ratingagentur S&P stuft Nvidia herab – Huang stellt Notfallteam vor",
+   "summary": "S&P Global hat die Kreditwürdigkeit von Nvidia, dem wertvollsten Chipkonzern der Welt, von AA auf AA− gesenkt und weitere Abstufungen nicht ausgeschlossen. Als Gründe nennt die Agentur mangelnde Kontrolle der Führung und Ermittlungen wegen möglicher Verstöße gegen US-Exportregeln.",
+   "details": [
+    "Behörden in Bund und Ländern prüfen, ob Nvidia-Chips trotz Verbots nach China gelangt sind; ein Verstoß ist bislang nicht festgestellt. Nvidia hatte Schwächen in seinen internen Kontrollen eingeräumt. Chef Jensen Huang war im November zurückgetreten und elf Tage später wieder eingesetzt worden. Finanzstärke und Marktstellung bewertet S&P weiter als sehr stark.",
+    "Huang sagte in einem Podcast, er habe mit dem Aufsichtsrat ein Übergangsteam geschaffen, das den Konzern führen würde, falls er ausfällt. Einen designierten Nachfolger zu benennen, schaffe nur Unruhe; sein Abschied liege Jahre entfernt."
+   ],
+   "why": "Unmittelbar ändert die Abstufung an Nvidias Finanzierung wenig. Nvidia ist aber einer der größten Einzelwerte in Welt-ETFs; Unsicherheit um den Konzern wirkt direkt auf das Portfolio.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827"
+    },
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/jensen-huang-nvidia-interim-team-succession-122226"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s11",
+   "section": "tech",
+   "kicker": "Raumfahrt",
+   "title": "SpaceX fängt erstmals beide Stufen seiner Starship-Rakete wieder auf",
+   "summary": "Beim 16. Testflug sind erstmals beide Teile der Riesenrakete Starship planmäßig zurückgekehrt und vom Startturm in Texas aufgefangen worden. Damit ist SpaceX einer vollständig wiederverwendbaren Rakete einen großen Schritt näher.",
+   "details": [
+    "Die Unterstufe Super Heavy wurde am Montag etwa sechs Minuten nach dem Start von den Greifarmen des Turms gefangen. Das Raumschiff umkreiste die Erde 14-mal in rund 22 Stunden und wurde am Dienstag ebenfalls gefangen. Beim vorigen Flug im November war die Unterstufe ins Meer gestürzt.",
+    "Bisherige Raketen verlieren zumindest ihre Oberstufe bei jedem Start. Volle Wiederverwendung soll Starts deutlich billiger und häufiger machen; die Nasa will Starship für Mondlandungen nutzen."
+   ],
+   "why": "Gelingt das regelmäßig, könnten Satelliten- und Raumfahrtmissionen deutlich günstiger werden; SpaceX würde seinen Vorsprung im Startgeschäft nach Einschätzung von Beobachtern weiter ausbauen.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/wirtschaft/unternehmen/spacex-starship-rakete-102.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s12",
+   "section": "tech",
+   "kicker": "Autos",
+   "title": "Teslas Fahrassistent darf in Deutschland genutzt werden",
+   "summary": "Das Bundesverkehrsministerium hat Teslas Assistenzsystem „Tesla Assisted Driving“ zugelassen, indem es eine niederländische Genehmigung anerkennt. Die Freischaltung per Software-Update soll stufenweise in den nächsten Tagen erfolgen.",
+   "details": [
+    "Das System gilt als Vorstufe zum selbstfahrenden Auto; der Mensch am Steuer bleibt verantwortlich und muss jederzeit die Kontrolle übernehmen können. In den Niederlanden ist es seit April zugelassen. Ein Fachausschuss der EU-Kommission hatte vergangene Woche zugestimmt, die formale EU-Entscheidung steht noch aus; Deutschland wartet sie nicht ab."
+   ],
+   "why": "Deutschland geht damit schneller vor als die EU insgesamt und will nach eigenen Worten innovative Technik schneller auf die Straße bringen.",
+   "sources": [
+    {
+     "name": "dpa / Volksstimme",
+     "url": "https://www.volksstimme.de/panorama/teslas-durfen-in-deutschland-fahrassistenzsystem-nutzen-4378589"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Kino: Clint Eastwood ist im Alter von 96 Jahren auf seiner Ranch in Carmel (Kalifornien) eines natürlichen Todes gestorben; er gewann vier Oscars, unter anderem für „Erbarmungslos“ und „Million Dollar Baby“.",
+   "sources": [
+    {
+     "name": "CBS",
+     "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
+    }
+   ]
+  },
+  {
+   "text": "USA: Verteidigungsminister Pete Hegseth muss am 12. Januar vor dem Streitkräfteausschuss des Senats zum Iran-Krieg aussagen, weitere Regierungsvertreter am 14. Januar.",
+   "sources": [
+    {
+     "name": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/world/5355492-russia-hits-bridge-ukraine%E2%80%99s-zaporizhzhia-cargo-ships-defense-ministry-says"
+    }
+   ]
+  },
+  {
+   "text": "US-Handel: Das Weihnachtsgeschäft war nach Daten von Mastercard und Visa das stärkste seit 2022.",
+   "sources": [
+    {
+     "name": "Stocktwits",
+     "url": "https://www.tradingview.com/news/stocktwits:1ac1a2031094b:0-s-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/"
+    }
+   ]
+  },
+  {
+   "text": "US-Kongress: Das Repräsentantenhaus hat ein Gesetz beschlossen, das Prognosemärkten Wetten auf Terroranschläge, Kriege und US-Militäreinsätze verbietet.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/legal/government/us-house-adopts-ban-prediction-markets-war-terrorism-2026-12-21/"
+    }
+   ]
+  },
+  {
+   "text": "Frankfurt: Das Urteil gegen einen früheren Pfarrer der Waldorfschule wegen Vergewaltigung einer minderjährigen Schülerin in den Jahren 2009 und 2010 ist rechtskräftig; er muss vier Jahre und zwei Monate in Haft.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/panorama/urteil-aus-frankfurt-jetzt-rechtskraeftig-ex-pfarrer-muss-wegen-vergewaltigung-in-haft-v1,urteil-pfarrer-rechtskraeftig-100.html"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Chipwerte bleiben unter Druck, Taiwan fiel um 3 %, die US-Futures sind kaum verändert; um 14:30 Uhr können die US-Inflationsdaten für Ausschläge sorgen.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, dünner Handel",
+    "text": "Wegen der Feiertage wird kaum gehandelt (Xetra am 24. und 25. Dezember geschlossen); Zinssorgen und die Lage am Golf stehen gegen die übliche Jahresend-Rally.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "neu",
+   "label": "Erholung stockt",
+   "text": "Nach vier Gewinntagen fiel der S&P 500 am Dienstag um 0,42 %, seit Freitag vor einer Woche liegt er nur 0,2 % im Plus; Chipwerte brachen ein. Der DAX stieg dagegen den vierten Tag in Folge auf 25.940 Punkte.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.wsbtv.com/news/business/asian-shares-are/UZFLWEGNG442JKO6Z3WVDJVPGM/"
+    },
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-geht-12249767"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neg",
+    "label": "Eher Gegenwind",
+    "text": "Die US-Zehnjahresrendite liegt über 5 %, eine Fed-Zinserhöhung im Januar ist weitgehend eingepreist, und Öl über 90 $ hält den Inflationsdruck hoch.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Gewinne der KI-Branche stützen; dem stehen steigende Zinsen, die neuen US-Exportkontrollen für Chips und ein möglicherweise länger andauernder Iran-Krieg gegenüber.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Trump plant vorerst keine neuen Angriffe auf Iran; das senkt das Risiko einer Eskalation, Öl gab am Mittwochmorgen leicht nach.",
+    "sources": [
+     {
+      "name": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran"
+     }
+    ]
+   },
+   {
+    "text": "Das US-Weihnachtsgeschäft war laut Kartendaten das stärkste seit 2022, ein Zeichen, dass die Verbraucher trotz Stimmungstief noch ausgeben.",
+    "sources": [
+     {
+      "name": "Stocktwits",
+      "url": "https://www.tradingview.com/news/stocktwits:1ac1a2031094b:0-s-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/"
+     }
+    ]
+   },
+   {
+    "text": "Der Euro gab auf rund 1,068 $ nach; das hebt den Euro-Wert der US-Aktien im Portfolio leicht.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.wsbtv.com/news/business/asian-shares-are/UZFLWEGNG442JKO6Z3WVDJVPGM/"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Chipwerte stehen unter Druck: Der Halbleiterindex fiel um 4,6 %, Nvidia wurde von S&P herabgestuft.",
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827"
+     }
+    ]
+   },
+   {
+    "text": "Brent stieg um 3,6 % auf 93,90 $ nach Angriffen auf Tanker und saudische Anlagen.",
+    "sources": [
+     {
+      "name": "Nation Thailand",
+      "url": "https://www.nationthailand.com/news/world/40074950"
+     }
+    ]
+   },
+   {
+    "text": "Das US-Verbrauchervertrauen fiel auf 92,2 Punkte; die Zehnjahresrendite liegt bei 5,02 %.",
+    "sources": [
+     {
+      "name": "Quartz",
+      "url": "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "−0,42 %",
+    "tone": "neg",
+    "note": "Di., 7.318 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "+0,59 %",
+    "tone": "pos",
+    "note": "Di., 25.940 Punkte"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,75 %",
+    "note": "gilt seit heute"
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "4,00–4,25 %",
+    "note": "nächste Sitzung 27. Jan."
+   },
+   {
+    "label": "Brent-Öl",
+    "value": "93,90 $",
+    "tone": "pos",
+    "note": "Di.-Schluss, +3,6 %"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "US-Inflation (PCE) und BIP Q3 (14:30 Uhr); neue EZB-Zinsen gelten; Spaniens Parlament tagt; Feuerpause ab 22:01 Uhr"
+   },
+   {
+    "when": "24. Dez.",
+    "text": "Xetra geschlossen, New York verkürzt"
+   },
+   {
+    "when": "25. Dez.",
+    "text": "Börsen in Frankfurt und New York geschlossen"
+   },
+   {
+    "when": "30. Dez.",
+    "text": "Letzter Xetra-Handelstag des Jahres"
+   },
+   {
+    "when": "1. Jan.",
+    "text": "Weniger feste Grenzkontrollen; Pollard übernimmt die UN kommissarisch; VW-Friedenspflicht abgelaufen"
+   },
+   {
+    "when": "12. Jan.",
+    "text": "Hegseth sagt im Senat zum Iran-Krieg aus"
+   },
+   {
+    "when": "26. Jan.",
+    "text": "Zweitägige Sitzung der US-Notenbank beginnt"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
