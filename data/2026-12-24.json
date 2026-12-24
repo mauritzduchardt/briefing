@@ -1,0 +1,527 @@
+{
+ "date": "2026-12-24",
+ "meta": {
+  "note": "Heiligabend: US- und DAX-Schluss vom Mittwoch, Asien vom Donnerstagmorgen. MSCI World nicht ermittelbar, ersatzweise S&P 500; für die US-Futures lag keine verlässliche Zahl vor, daher ohne Kachel. NZZ, Reuters und Tagesschau nicht direkt abrufbar. Keine Anlageberatung.",
+  "generated": "2026-12-24T07:04+01:00"
+ },
+ "glance": [
+  {
+   "text": "In der Ukraine gilt seit Mittwoch 22:01 Uhr die erste von drei 48-stündigen Feuerpausen; zuvor töteten russische Angriffe mindestens zwölf Menschen.",
+   "story": "s1"
+  },
+  {
+   "text": "Der DAX stieg zum fünften Mal in Folge um 1,4 % auf 26.306 Punkte und nähert sich dem Rekordhoch; die US-Inflation (PCE) stieg auf 3,8 %.",
+   "story": "s8"
+  },
+  {
+   "text": "USA und China verlängern ihren Zollfrieden um sechs Monate bis zum 10. Juli 2027; Peking hat die Verlängerung bestätigt.",
+   "story": "s9"
+  },
+  {
+   "text": "Trump denkt nach eigenen Worten über neue Angriffe auf Iran nach, sieht aber keine Eile; die USA und Israel bilden ein gemeinsames Iran-Team.",
+   "story": "s2"
+  },
+  {
+   "text": "Trump lässt offen, ob er das KI-Chip-Gesetz unterschreibt; China erwägt laut Reuters ein Exportverbot für Seltene Erden als Antwort.",
+   "story": "s10"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Weihnachts-Feuerpause in der Ukraine in Kraft – zuvor schwere Angriffe",
+   "summary": "Seit Mittwoch 22:01 Uhr deutscher Zeit gilt in der Ukraine die erste von drei von den USA vermittelten Feuerpausen über je 48 Stunden. In den ersten Stunden blieb es nach Angaben der ukrainischen Warn-App weitgehend ruhig.",
+   "details": [
+    "Neu seit gestern: Die Waffenruhe hat begonnen und läuft bis Freitag, 22:01 Uhr deutscher Zeit. In der Nacht gab es nur kurzzeitig Luftalarm in den besetzten Gebieten Donezk, Luhansk und auf der Krim; von der Front gab es unbestätigte Berichte über Drohnen. Die beiden weiteren Pausen sind für den 31. Dezember/1. Januar und für das orthodoxe Weihnachtsfest am 6./7. Januar geplant.",
+    "In den rund 24 Stunden vor Beginn griff Russland Kiew, Saporischschja, Odessa, Dnipro und weitere Städte mit Raketen und Drohnen an. Mindestens zwölf Menschen wurden getötet, sechs davon in Kiew und vier in Saporischschja, darunter eine Mutter mit ihren beiden Töchtern. In Kiew beschädigte eine Drohne die Vertretung des Internationalen Roten Kreuzes.",
+    "Beide Seiten drohen für den Fall von Verstößen: Selenskyj kündigte eine „spiegelbildliche“ Antwort an, Kremlsprecher Peskow eine „sofortige und massive“. Die Ukraine wollte statt dreier kurzer Pausen eine längere Waffenruhe als Einstieg in Friedensgespräche; Moskau lehnte das ab."
+   ],
+   "why": "Die Feuerpausen sind ein Test, ob die US-Vermittlung zwischen Kiew und Moskau trägt. Für Verhandlungen über ein Kriegsende ist damit nach Einschätzung von Beobachtern noch nichts entschieden; frühere befristete Waffenruhen endeten meist mit gegenseitigen Vorwürfen.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html"
+    },
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/international/die-lage-im-ueberblick-48-stunden-schweigen-die-waffen-zwischen-moskau-und-kiew/100280087.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Iran-Krieg",
+   "title": "Trump erwägt neue Iran-Angriffe „ohne Eile“ – Israel zu Gesprächen über Syrien bereit",
+   "summary": "US-Präsident Trump sagte der Nachrichtenseite Axios, er denke über eine Wiederaufnahme großer Militäroperationen gegen Iran nach, aber „nichts Dringendes, nichts Schnelles“. Die USA und Israel wollen ihre Iran-Strategie künftig in einem gemeinsamen Team abstimmen.",
+   "details": [
+    "Neu seit gestern: Nach dem Treffen mit Israels Premier Gadi Eisenkot am Dienstag sagte Trump, er werde über sein weiteres Vorgehen entscheiden, falls Iran sich nicht „praktisch ergibt“. Eisenkot erklärte, beide Länder würden Iran keine Chemiewaffen erlauben; eine unmittelbare Gefahr sehe er aber nicht. Iran bestreitet, Atom- oder Chemiewaffen anzustreben. Israels Sicherheitsberater Nitzan Alon soll in den kommenden Wochen nach Washington reisen.",
+    "Eisenkot sagte zudem, Israel habe einem Dialog über Syrien zugestimmt; die Form sei offen. Israel erhebe keine Gebietsansprüche, ziehe seine Truppen aber nur bei ausreichenden Sicherheitsgarantien ab. Israel hält seit dem Sturz Assads 2024 zusätzliche Gebiete in Syrien besetzt, darunter die von der UN überwachte Pufferzone; Syriens Präsident al-Scharaa fordert den Abzug.",
+    "Am Golf gehen die Angriffe auf Schiffe weiter: Nahe Basra im Irak wurden am Mittwoch zwei Tanker angegriffen, einer leicht beschädigt. Die USA setzen eine Seeblockade iranischer Häfen durch und machten nach eigenen Angaben ein Frachtschiff unter panamaischer Flagge im Golf von Oman manövrierunfähig, das die Blockade durchbrechen wollte."
+   ],
+   "why": "Dass Trump keine schnelle Entscheidung anstrebt, dämpft das Risiko einer neuen Eskalation; der Ölpreis fiel am Mittwoch deutlich. Ein Syrien-Dialog könnte eine der Konfliktlinien in der Region entschärfen, Ergebnisse gibt es aber noch keine.",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/23/israel-agrees-to-syria-dialogue-eisenkot-says-after-meeting-trump"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Brasilien",
+   "title": "Brasilien: Polizei deckt mutmaßliche Anschlagspläne vor Lulas Amtseinführung auf",
+   "summary": "Brasilianische Ermittler haben nach eigenen Angaben Pläne einer extremistischen Gruppe für Gewalt rund um die Vereidigung von Präsident Lula am 5. Januar aufgedeckt. Es gab zwei Festnahmen und 15 Durchsuchungen in mehreren Bundesstaaten.",
+   "details": [
+    "Ziele sollen der Nationalkongress, der Präsidentenpalast, Flughäfen und die U-Bahn von Brasília gewesen sein; rund 15 Verdächtige sollen sich in Chatgruppen abgesprochen haben. Laut CNN Brasil plante die Gruppe auch einen Brandanschlag auf das Oberste Gericht und Morde an Richtern. Die Polizei wollte alle 15 Verdächtigen festnehmen, die Staatsanwaltschaft war dagegen; das Gericht genehmigte nur Durchsuchungen.",
+    "Lula hatte die Stichwahl Ende Oktober knapp gegen Flávio Bolsonaro gewonnen, der kurz danach trotz Ausreiseverbots in die USA floh. Nach Lulas Amtseinführung 2023 hatten Anhänger seines Vaters Jair Bolsonaro das Regierungsviertel in Brasília gestürmt; Jair Bolsonaro wurde später wegen eines Putschversuchs zu 27 Jahren Haft verurteilt."
+   ],
+   "why": "Der Fall zeigt, wie gespalten Brasilien nach der knappen Wahl ist. Für die Vereidigung am 5. Januar dürften die Sicherheitsvorkehrungen deutlich verschärft werden.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/international/ermittlungen-gegen-extremisten-brasilien-anschlaege-um-lulas-amtseinfuehrung-geplant/100280057.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s4",
+   "section": "deutschland",
+   "kicker": "Pflege",
+   "title": "Verfassungsgericht: 100.000-Euro-Grenze beim Elternunterhalt bleibt",
+   "summary": "Das Bundesverfassungsgericht hat eine Beschwerde von Kommunen aus Nordrhein-Westfalen gegen das Angehörigen-Entlastungsgesetz zurückgewiesen. Damit müssen Kinder weiterhin erst ab einem Jahresbruttoeinkommen von 100.000 € für die Pflege ihrer Eltern zahlen.",
+   "details": [
+    "Seit 2020 springt bei Pflegekosten, die die Pflegeversicherung und das Vermögen der Betroffenen nicht decken, unterhalb dieser Grenze die Sozialhilfe ein („Hilfe zur Pflege“), die die Kommunen tragen. Geklagt hatten unter anderem Bochum, Bonn, Düsseldorf und Köln. Sie sahen das sogenannte Durchgriffsverbot verletzt: Das Grundgesetz verbietet dem Bund, Gemeinden direkt neue Aufgaben zu übertragen.",
+    "Das Gericht urteilte, die Hilfe zur Pflege sei den Kommunen durch Landesrecht übertragen worden, nicht durch den Bund; ein Verstoß liege daher nicht vor (Az. 2 BvR 31/21). Städte- und Landkreistag akzeptieren die Entscheidung, sehen aber eine Lücke bei der Finanzierung neuer Bundesaufgaben."
+   ],
+   "why": "Für Familien mit pflegebedürftigen Angehörigen ändert sich nichts: Die meisten Kinder bleiben vom Elternunterhalt befreit. Die Kosten bleiben bei den ohnehin knappen Kommunen; der Streit verlagert sich nun zwischen Ländern und Kommunen.",
+   "sources": [
+    {
+     "name": "LTO",
+     "url": "https://www.lto.de/recht/nachrichten/n/2bvr3121-bverfg-angehoerigen-entlastungsgesetz-kommunen-nrw-sozialrecht?r=rss"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Bundespräsident",
+   "title": "Steinmeier hält seine letzte Weihnachtsansprache – Appell zur Dankbarkeit",
+   "summary": "Bundespräsident Frank-Walter Steinmeier ruft in seiner letzten Weihnachtsansprache dazu auf, Dankbarkeit als „Gegenmittel“ gegen Hass, Wut und Dauerempörung zu verstehen. Die Rede wird am ersten Weihnachtsfeiertag ausgestrahlt.",
+   "details": [
+    "Steinmeier dankt Lehrkräften, Polizei, Feuerwehr, Ärztinnen und Pflegekräften, die auch an den Feiertagen arbeiten. Engagement brauche „keine Erlaubnis von oben“; die Demokratie sei stark, weil viele sie trügen, und Vielfalt sei eine Stärke.",
+    "Seine zweite Amtszeit endet im März 2027, eine dritte ist nicht möglich. Als wahrscheinliche Nachfolgerin gilt Bayerns Landtagspräsidentin Ilse Aigner (CSU), die von CDU, CSU, SPD und Grünen unterstützt wird. Gewählt wird das Staatsoberhaupt von der Bundesversammlung."
+   ],
+   "why": "Die Ansprache ist eine der letzten großen Reden Steinmeiers im Amt. Mit der absehbaren Wahl Aigners würde erstmals eine Frau Bundespräsidentin.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/weihnachtsansprache-steinmeier-wuerdigt-vielfalt-und-ermutigt-zur-dankbarkeit/100280073.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s6",
+   "section": "hessen",
+   "kicker": "Frankfurt",
+   "title": "Vorwürfe gegen 1. Polizeirevier: Zeugin wegen Falschaussage angeklagt",
+   "summary": "Die Frankfurter Staatsanwaltschaft hat eine frühere Rechtsreferendarin angeklagt, die Polizisten des 1. Reviers schwere Gewalt gegen einen Festgenommenen vorgeworfen hatte. Ihre Angaben seien unwahr gewesen; die Verfahren gegen zwei Polizisten und einen Staatsanwalt wurden eingestellt.",
+   "details": [
+    "Die Frau hatte im Dezember 2025 in der Hessenschau geschildert, ein Beamter habe den Kopf eines Festgenommenen gegen eine Autoscheibe geschlagen, der Fahrer habe den Gefesselten durch Bremsen herumgeschleudert, und ihm sei der Mund zugeklebt worden. Laut Staatsanwaltschaft wurde der Mann nur gegen die Scheibe gedrückt, um ihn am Spucken zu hindern; es habe kein wiederholtes Bremsen gegeben, und statt Klebeband sei es ein Haftzettel gewesen.",
+    "Angeklagt ist sie wegen falscher Verdächtigung und Verletzung von Dienstgeheimnissen; das Amtsgericht entscheidet, ob es die Anklage zulässt. Unabhängig davon sind acht Beamte desselben Reviers seit Dezember 2025 unter anderem wegen Körperverletzung im Amt angeklagt. Innenminister Roman Poseck (CDU) mahnte zur Zurückhaltung mit Vorwürfen und will das Revier an Silvester besuchen."
+   ],
+   "why": "Der Fall berührt das Vertrauen in die Frankfurter Polizei von zwei Seiten: Ein Teil der Vorwürfe gilt der Staatsanwaltschaft nun als widerlegt, die Anklagen gegen andere Beamte des Reviers bleiben bestehen.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/gesellschaft/staatsanwaltschaft-klagt-zeugin-wegen-falschaussage-zu-polizeigewalt-in-frankfurt-an-v1,erstes-pp-ermittlungen-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "hessen",
+   "kicker": "Kassel",
+   "title": "Bundeswehr bestellt 75 Leopard-2-Panzer – Türme kommen aus Kassel",
+   "summary": "Der Bund hat beim Panzerbauer KNDS weitere 75 Kampfpanzer vom Typ Leopard 2 A8 bestellt, nach Medienberichten für rund 2 Mrd. €. Die Türme werden in Kassel gefertigt.",
+   "details": [
+    "Die Panzer werden aus einem bestehenden Rahmenvertrag abgerufen; der Haushaltsausschuss des Bundestags hat das Geld freigegeben. Kassel teilt sich den Auftrag mit dem Standort München. Der A8 ist die neueste Version des Leopard 2 und hat ein Schutzsystem, das anfliegende Raketen und Granaten vor dem Einschlag zerstören soll.",
+    "KNDS entstand aus Krauss-Maffei Wegmann und dem französischen Konzern Nexter und beschäftigt in Nordhessen nach eigenen Angaben mehr als 2.000 Menschen; in fünf Jahren kamen über 1.000 hinzu. In Kassel werden auch der Schützenpanzer Puma und die Panzerhaubitze 2000 gebaut. Am 18. Dezember hat sich der Bund die Hälfte der KNDS-Anteile gesichert, laut Berichten für mehr als 6 Mrd. €."
+   ],
+   "why": "Die Aufrüstung der Bundeswehr sichert Arbeitsplätze in der nordhessischen Rüstungsindustrie, zu der auch Werke von Rheinmetall und Airbus Helicopters gehören.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/wirtschaft/leopard-2-panzer-knds-erhaelt-weiteren-milliardenauftrag-der-bundeswehr-v1,bundeswehr-leopard-knds-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s8",
+   "section": "wirtschaft",
+   "kicker": "Börse",
+   "title": "DAX steigt fünften Tag in Folge auf 26.306 Punkte – US-Inflation zieht an",
+   "summary": "Der DAX schloss am Mittwoch, seinem letzten Handelstag vor Weihnachten, 1,41 % höher bei 26.305,62 Punkten; bis zum Rekordhoch von Mitte November fehlen weniger als 700 Punkte. In New York stieg der S&P 500 um 0,82 %, obwohl die US-Inflation stärker als erwartet zulegte.",
+   "details": [
+    "Neu seit gestern: Der DAX hat seit seinem Tief am 16. Dezember um 6,2 % zugelegt. Gefragt waren Banken, Bau- und Autowerte; Rheinmetall stieg um 3,6 %, liegt seit Jahresbeginn aber noch rund 47 % im Minus. In New York legte die Nasdaq um 1,14 % zu, der Dow Jones schloss über 50.000 Punkten. Chipwerte erholten sich, Nvidia gewann 4,4 %.",
+    "Der PCE-Preisindex, das bevorzugte Inflationsmaß der US-Notenbank, stieg im November auf 3,8 % zum Vorjahr (erwartet: 3,7 %); ohne Energie und Lebensmittel waren es 3,4 %, der höchste Wert seit November 2023. Das US-Wachstum im dritten Quartal wurde mit aufs Jahr hochgerechnet 4,3 % bestätigt. Die Rendite zehnjähriger US-Staatsanleihen liegt bei gut 5 %.",
+    "Brent-Öl verbilligte sich deutlich und kostete am Donnerstagmorgen knapp 88 $ je Barrel, nach fast 94 $ am Dienstag. Heute ist Xetra geschlossen, die Wall Street handelt nur bis 19 Uhr deutscher Zeit; am 25. Dezember ruht der Handel in Frankfurt und New York."
+   ],
+   "why": "Die Jahresend-Rally hat Fahrt aufgenommen und stützt auch Mauritz' Welt-ETFs. Die hohe Inflation macht Zinssenkungen der Fed aber unwahrscheinlicher und hält die Anleiherenditen hoch.",
+   "sources": [
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s9",
+   "section": "wirtschaft",
+   "kicker": "Welthandel",
+   "title": "USA und China verlängern Zollfrieden bis Juli 2027",
+   "summary": "Die USA und China haben ihren Handelsfrieden um sechs Monate bis zum 10. Juli 2027 verlängert; er wäre sonst am 10. Januar ausgelaufen. Chinas Handelsministerium bestätigte die Einigung am Donnerstag.",
+   "details": [
+    "Unter dem Abkommen sanken die US-Zölle auf chinesische Waren insgesamt von 145 % auf 30 %, Chinas Zölle auf US-Waren von 125 % auf 10 %. Trump und Xi hatten den einjährigen Waffenstillstand im Oktober 2025 am Rande des Apec-Gipfels in Südkorea vereinbart. Beim G20-Gipfel in Florida vergangene Woche hatten sie sich noch nicht auf eine Verlängerung geeinigt.",
+    "US-Finanzminister Scott Bessent und Handelsbeauftragter Jamieson Greer erklärten, die Verlängerung vermeide unnötige Störungen der Wirtschaft. Streit bleibt vor allem um Hochtechnologie, insbesondere um ein vom Kongress beschlossenes Gesetz gegen KI-Chip-Exporte nach China (siehe Tech & KI)."
+   ],
+   "why": "Ein drohender Rückfall in Zölle von über 100 % ist damit vorerst vom Tisch, was Lieferketten und Börsen entlastet. Das Chip-Gesetz bleibt aber ein Risiko für einen neuen Handelskonflikt.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://krmg.com/2026/12/23/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s10",
+   "section": "tech",
+   "kicker": "KI-Chips",
+   "title": "Trump zögert bei KI-Chip-Gesetz – China erwägt Exportstopp für Seltene Erden",
+   "summary": "Trump lässt offen, ob er das vom Kongress einstimmig beschlossene Gesetz gegen KI-Chip-Exporte nach China unterschreibt, und warnt vor einem „ernsten Handelskrieg“. China erwägt laut Reuters als Antwort weitreichende Exportbeschränkungen für Seltene Erden bis hin zu einem Verbot.",
+   "details": [
+    "Das Gesetz würde den Verkauf der leistungsstärksten KI-Chips an China praktisch verbieten und für etwas schwächere Chips strenge Genehmigungen und Mengengrenzen vorschreiben; auch Anlagen zur Chipherstellung wären betroffen. Senat und Repräsentantenhaus (331 zu 0) stimmten zu. Trump sagte, es könne die Aktienkurse „sehr erheblich“ drücken; manche Republikaner fürchten ein Veto. Je nach Vorlagezeitpunkt könnte es ohne Unterschrift verfallen, da die Sitzungsperiode am 3. Januar endet.",
+    "Seltene Erden sind Metalle, die für Elektromotoren, Elektronik und Rüstung unverzichtbar sind; China dominiert Förderung und Verarbeitung. Mögliche Beschränkungen könnten laut Reuters auch im Ausland gebaute Chip-Maschinen mit chinesischen Rohstoffen treffen; europäische Ausrüster wurden bereits gewarnt. Ob Peking entschieden hat, ist offen."
+   ],
+   "why": "Ein Exportstopp für Seltene Erden würde Industrie in Europa und Deutschland direkt treffen. Für Tech-Aktien, die in Mauritz' ETFs stark gewichtet sind, ist das Gesetz ein Schwankungsrisiko.",
+   "sources": [
+    {
+     "name": "Forbes",
+     "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.ctvnews.ca/sci-tech/article/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s11",
+   "section": "tech",
+   "kicker": "Jugendschutz",
+   "title": "US-Behörde verklagt Roblox wegen mangelnden Schutzes von Kindern",
+   "summary": "Die US-Verbraucherschutzbehörde FTC hat die Spieleplattform Roblox und ihren Chef David Baszucki verklagt. Roblox soll Eltern darüber getäuscht haben, wie gut sie den Kontakt ihrer Kinder zu Erwachsenen einschränken können.",
+   "details": [
+    "Laut Klage ist der Text-Chat vielerorts ungefiltert, der Sprach-Chat gar nicht; Eltern könnten ihn nicht abschalten und würden nicht gefragt, bevor jüngere Jugendliche ihn nutzen. FTC-Chef Andrew Ferguson wirft Roblox vor, seit Jahren gewusst zu haben, dass Kinder so Sexualstraftätern ausgesetzt seien. Pennsylvania und Utah klagen mit.",
+    "Roblox weist die Vorwürfe zurück und verweist auf eine Altersprüfung vor dem Chat. Zuvor hatten bereits die Bundesstaaten Texas und Louisiana geklagt."
+   ],
+   "why": "Roblox ist auch in Deutschland bei Kindern sehr beliebt; die Klage dürfte die Debatte über Jugendschutz auf Spieleplattformen verstärken.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Frankfurt: Die Açaí-Bar an der Berger Straße im Nordend schließt endgültig, nachdem dort im September und Anfang Dezember Sprengsätze explodiert waren; die Polizei vermutet organisierte Kriminalität.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/hessen-am-morgen/bar-in-frankfurt-schliesst-nach-explosion-zweistellige-temperaturen-an-weihnachten--hessen-am-morgen,hessen-am-morgen-mittwoch-1092.html"
+    }
+   ]
+  },
+  {
+   "text": "Argentinien: Im Prozess um den Tod von Diego Maradona sind alle sechs Angeklagten wegen fahrlässiger Tötung verurteilt worden.",
+   "sources": [
+    {
+     "name": "LTO",
+     "url": "https://lto.de/recht/presseschau/p/presseschau-23-12-2026-pruefung-afd-verbot-entlastungsgesetz-pflege-bverfg-maradona-tod-urteil"
+    }
+   ]
+  },
+  {
+   "text": "Philippinen: Der Kongress hat Vicente Sotto als neuen Vizepräsidenten bestätigt, sechs Tage nach der Amtsenthebung von Sara Duterte.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.devdiscourse.com/article/international/4025136-reuters-world-news-summary"
+    }
+   ]
+  },
+  {
+   "text": "Peru: Die Zahl der Toten nach einem Erdrutsch in der Region Puno ist auf 34 gestiegen; ausgelöst wurde er durch Starkregen infolge des stärksten je gemessenen El Niño.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.devdiscourse.com/article/international/4025136-reuters-world-news-summary"
+    }
+   ]
+  },
+  {
+   "text": "Gesundheit: In Basel stehen nach einem Masernausbruch mit drei bestätigten Fällen 73 Menschen unter Quarantäne.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.devdiscourse.com/article/international/4025136-reuters-world-news-summary"
+    }
+   ]
+  },
+  {
+   "text": "Börse: Die Aktie des KI-Unternehmens Anthropic stieg am Mittwoch um 10,9 %, nachdem die Banken Jefferies und Citi ihre Kaufempfehlungen bekräftigt hatten.",
+   "sources": [
+    {
+     "name": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/23/why-anthropic-stock-surged-today/"
+    }
+   ]
+  },
+  {
+   "text": "Kultur: Spanien nimmt aus Protest gegen die Teilnahme Israels auch am Eurovision Song Contest 2027 nicht teil.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.devdiscourse.com/article/international/4025136-reuters-world-news-summary"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neu",
+    "label": "Ruhig, leicht freundlich",
+    "text": "Xetra ist geschlossen, die Wall Street handelt nur bis 19 Uhr; die US-Futures und Asien (Taiwan +1,9 %, Tokio +0,5 %) liegen leicht im Plus, bei sehr dünnem Handel.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "pos",
+    "label": "Leicht freundlich",
+    "text": "Der verlängerte Zollfrieden und die Erholung der Tech-Werte stützen die Jahresend-Rally; hohe Inflation, US-Renditen über 5 % und Trumps offene Entscheidung zum Chip-Gesetz bremsen.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "pos",
+   "label": "Erholung setzt sich fort",
+   "text": "Der DAX stieg fünf Tage in Folge um zusammen 6,2 % auf 26.306 Punkte und liegt nahe am Rekord. Der S&P 500 machte den Rückgang vom Dienstag am Mittwoch mit +0,82 % auf 7.378 Punkte mehr als wett, getragen von Chip- und KI-Werten.",
+   "sources": [
+    {
+     "name": "dpa-AFX",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Die Kerninflation von 3,4 % spricht gegen baldige Zinssenkungen der Fed (Sitzung 27. Januar); dazu kommen das Chip-Gesetz und die Lage am Golf.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Gemischt",
+    "text": "Robustes US-Wachstum und KI-Gewinne stützen, hohe Zinsen und das Risiko neuer Handelskonflikte belasten; der Zollfrieden mit China gilt bis Juli.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Die USA und China verlängern ihren Zollfrieden bis zum 10. Juli 2027; das nimmt das Risiko stark steigender Zölle vorerst vom Markt.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://krmg.com/2026/12/23/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"
+     }
+    ]
+   },
+   {
+    "text": "Chip- und KI-Werte erholen sich, Nvidia stieg am Mittwoch um 4,4 %; das US-Wachstum von 4,3 % im dritten Quartal wurde bestätigt.",
+    "sources": [
+     {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+     }
+    ]
+   },
+   {
+    "text": "Der Ölpreis fiel deutlich, Brent kostet knapp 88 $ nach fast 94 $ am Dienstag; das dämpft Inflationssorgen.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://krmg.com/2026/12/23/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"
+     }
+    ]
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Die US-Inflation (PCE) stieg auf 3,8 %, die Kernrate auf den höchsten Stand seit November 2023; zehnjährige US-Anleihen rentieren über 5 %.",
+    "sources": [
+     {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+     }
+    ]
+   },
+   {
+    "text": "Das KI-Chip-Gesetz und Chinas mögliche Gegenmaßnahmen bei Seltenen Erden sind ein Risiko für die stark gewichteten Tech-Werte.",
+    "sources": [
+     {
+      "name": "Forbes",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
+     }
+    ]
+   },
+   {
+    "text": "Der Euro stieg leicht auf 1,069 $; ein stärkerer Euro schmälert in Euro gerechnet die Erträge aus US-Aktien.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://krmg.com/2026/12/23/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "+0,82 %",
+    "tone": "pos",
+    "note": "Mi., 7.378 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "+1,41 %",
+    "tone": "pos",
+    "note": "Mi., 26.306 Punkte"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,75 %",
+    "note": "nächste Sitzung 4. Feb."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "4,00–4,25 %",
+    "note": "nächste Sitzung 27. Jan."
+   },
+   {
+    "label": "Brent-Öl",
+    "value": "≈ 87,9 $",
+    "note": "Do. früh, −0,6 %"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "Xetra geschlossen, New York handelt bis 19 Uhr; Feuerpause in der Ukraine bis Fr., 22:01 Uhr"
+   },
+   {
+    "when": "25. Dez.",
+    "text": "Börsen in Frankfurt und New York geschlossen; Steinmeiers letzte Weihnachtsansprache"
+   },
+   {
+    "when": "30. Dez.",
+    "text": "Letzter Xetra-Handelstag des Jahres"
+   },
+   {
+    "when": "31. Dez.",
+    "text": "Zweite 48-Stunden-Feuerpause in der Ukraine (Neujahr)"
+   },
+   {
+    "when": "1. Jan.",
+    "text": "Mindestlohn steigt auf 14,60 €, Tankrabatt endet; Pollard übernimmt die UN kommissarisch"
+   },
+   {
+    "when": "3. Jan.",
+    "text": "Sitzungsperiode des US-Kongresses endet – wichtig für das Schicksal des Chip-Gesetzes"
+   },
+   {
+    "when": "5. Jan.",
+    "text": "Lula wird in Brasília für seine neue Amtszeit vereidigt"
+   },
+   {
+    "when": "27. Jan.",
+    "text": "Zinsentscheid der US-Notenbank"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
