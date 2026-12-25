@@ -1,0 +1,466 @@
+{
+ "date": "2026-12-25",
+ "meta": {
+  "note": "1. Weihnachtstag: US-Schluss vom Donnerstag, Xetra seit Mittwoch geschlossen, Asien vom Freitagmorgen. MSCI World nicht ermittelbar, ersatzweise S&P 500. NZZ, Reuters und Tagesschau nicht direkt abrufbar; einige Meldungen beruhen auf Agenturtexten bei Partnerportalen. Keine Anlageberatung.",
+  "generated": "2026-12-25T07:11+01:00"
+ },
+ "glance": [
+  {
+   "text": "Die Weihnachts-Feuerpause in der Ukraine hält weitgehend; Putin lehnt die von Kiew und Europa geforderte Verlängerung bis 8. Januar aber ab.",
+   "story": "s1"
+  },
+  {
+   "text": "Trump will das Gesetz gegen KI-Chip-Exporte nach China nun doch unterschreiben; Peking droht mit „entschlossenen Gegenmaßnahmen“.",
+   "story": "s9"
+  },
+  {
+   "text": "Iran meldet elf Schiffe, die binnen zwei Tagen in der Straße von Hormus auf Minen gelaufen seien; die Huthi greifen saudische Raffinerien an.",
+   "story": "s2"
+  },
+  {
+   "text": "Wall Street legt an Heiligabend um 0,7 % zu und beendet die zweite Gewinnwoche in Folge; Europas Börsen sind bis Montag geschlossen.",
+   "story": "s7"
+  },
+  {
+   "text": "Sachsen-Anhalts AfD-Justizminister macht einen verurteilten Straftäter zum Büroleiter; der Richterbund verlangt eine Erklärung.",
+   "story": "s4"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Feuerpause hält weitgehend – Putin lehnt Verlängerung bis Januar ab",
+   "summary": "Die erste der drei von den USA vermittelten 48-Stunden-Feuerpausen in der Ukraine hält nach Angaben beider Seiten weitgehend. Eine Verlängerung bis zum orthodoxen Weihnachtsfest am 8. Januar, wie sie Kiew und europäische Regierungen fordern, lehnt Präsident Putin ab.",
+   "details": [
+    "Neu seit gestern: Selenskyj nannte die Lage an den meisten Frontabschnitten ruhig; Raketen, Gleitbomben oder massive Drohnenangriffe gab es nicht. Der ukrainische Generalstab zählte am 24. Dezember dennoch mehr als 100 russische Verstöße, vor allem Artillerie- und Drohnenbeschuss im Gebiet Donezk; in Kramatorsk fielen nach Beschuss Strom, Wasser und Gas aus. Russland wirft der Ukraine 346 Verstöße vor. Unabhängig überprüfen lässt sich das nicht.",
+    "Putin sprach im Staatsfernsehen von „einigen kleineren Verstößen“. Eine Verlängerung sei nicht Teil seiner Absprachen mit Trump; Kremlsprecher Peskow sagte, zuerst müssten die bestehenden Vereinbarungen eingehalten werden. Deutschland, Frankreich, Großbritannien, Italien, Polen und die EU-Spitzen hatten eine durchgehende Waffenruhe vom 24. Dezember bis 8. Januar gefordert. Putin hält zudem am Ziel fest, den gesamten Donbass einzunehmen.",
+    "Am Heiligabend tauschten beide Seiten in Belarus Gefallene aus: Die Ukraine erhielt 251 Leichen, Russland 22. Ein Gefangenenaustausch von je 700 Menschen wird verhandelt. Die laufende Pause endet heute um 22:01 Uhr deutscher Zeit; die nächsten sind für den 31. Dezember/1. Januar und den 6./7. Januar geplant."
+   ],
+   "why": "Die Feuerpausen gelten als Test für die US-Vermittlung. Dass Moskau eine längere Waffenruhe ablehnt und am Gebietsanspruch festhält, spricht nach Einschätzung von Beobachtern gegen baldige Friedensverhandlungen.",
+   "sources": [
+    {
+     "name": "Tagesspiegel",
+     "url": "https://www.tagesspiegel.de/internationales/liveblog/vwaffenruhe-halt-zunachst-putin-reagiert-zuruckhaltend-auf-forderungen-nach-verlangerung-16206302.html"
+    },
+    {
+     "name": "t-online",
+     "url": "https://www.t-online.de/nachrichten/ukraine/id_101591976/krieg-in-der-ukraine-putin-bremst-weihnachtshoffnung.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Golf",
+   "title": "Iran meldet elf Minentreffer bei Hormus – Huthi greifen saudische Raffinerien an",
+   "summary": "Nach Angaben der iranischen Armee sind in zwei Tagen elf Tanker und andere Schiffe östlich der Straße von Hormus auf Seeminen gelaufen und in Brand geraten, vier davon in der Nacht zu Donnerstag. Zugleich reklamieren die Huthi im Jemen Angriffe auf Raffinerien und ein Kraftwerk in Saudi-Arabien.",
+   "details": [
+    "Iran erklärt die südliche Route durch die Meerenge zur Sperrzone und nennt die getroffenen Schiffe „irreguläre Tanker“, die ihre Ortung abgeschaltet hätten; Namen und Flaggen nannte Teheran nicht. Die Revolutionsgarden gaben an, eine vierte unbemannte US-Drohne zerstört zu haben, mit der die US-Marine Handelsschiffe lotse. Fachleute und US-Militärs bezweifeln Irans Minen-Darstellung und führen viele Schäden auf Raketen- und Drohnenangriffe zurück.",
+    "Die Huthi beanspruchen Angriffe auf das Kraftwerk Nr. 10 und die Raffinerie in Riad, die Raffinerie Yanbu und die Gasanlage Shedgum. Die saudisch geführte Koalition meldete den Abschuss einer Rakete und von vier Drohnen, Verletzte gab es nach ihren Angaben nicht. Kuwait wehrte am Abend ebenfalls Drohnen ab; in irakischen Gewässern vor Basra wurden Tanker angegriffen.",
+    "Hintergrund: Seit dem Krieg zwischen den USA, Israel und Iran ist die Meerenge, durch die ein großer Teil des weltweit gehandelten Öls fließt, nur eingeschränkt passierbar; die USA blockieren iranische Häfen. Der Ölpreis reagierte auf die neuen Meldungen kaum, weil die Exporte vom Golf laut Reuters fast wieder Vorkriegsniveau erreicht haben."
+   ],
+   "why": "Jeder neue Zwischenfall erhöht Versicherungs- und Frachtkosten und hält das Risiko eines Ölpreissprungs am Leben – mit Folgen für Inflation und Zinsen auch in Europa.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://de.nachrichten.yahoo.com/vier-tanker-flammen-iran-meldet-093552611.html"
+    },
+    {
+     "name": "Defense Post",
+     "url": "https://thedefensepost.com/2026/12/24/houthis-strikes-saudi-refineries/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Bangladesch",
+   "title": "Hasina kündigt Rückkehr ab heute an – Regierung droht mit Festnahme",
+   "summary": "Bangladeschs frühere Regierungschefin Sheikh Hasina will nach eigener Ankündigung zwischen dem 25. und 27. Dezember aus dem indischen Exil zurückkehren. Die Regierung in Dhaka sagt, sie könne nicht einreisen, und droht verurteilten Funktionären ihrer verbotenen Awami-Liga mit sofortiger Festnahme.",
+   "details": [
+    "Hasina war 2024 nach Massenprotesten gestürzt worden und nach Indien geflohen; in Bangladesch wurde sie in Abwesenheit zum Tode verurteilt. Ihre Partei, die Awami-Liga, ist verboten. Ein Berater von Premierminister Tarique Rahman sagte, eine verurteilte Flüchtige erhalte keine Reisedokumente; Dhaka verlangt von Indien ihre Auslieferung.",
+    "Nach Angaben aus ihrem Umfeld wollen sich mehr als 2.000 Funktionäre anschließen, einige haben Flüge für den 27. Dezember gebucht. Indiens Außenministerium erklärte, Hasina brauche für die Rückkehr Dokumente aus Bangladesch. Lokale Berichte sprechen von mindestens neun Toten bei Unruhen in Gopalganj und Madaripur; an der Grenze gelten erhöhte Sicherheitsvorkehrungen."
+   ],
+   "why": "Ein Rückkehrversuch könnte das Land mit rund 170 Millionen Einwohnern erneut destabilisieren und das Verhältnis zwischen Bangladesch und Indien weiter belasten.",
+   "sources": [
+    {
+     "name": "Daily Jagran",
+     "url": "https://www.thedailyjagran.com/world/news/bangladesh-rules-out-sheikh-hasinas-voluntary-return-warns-convicted-awami-league-leaders-of-arrest-upon-entry-10341025"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/world-news/sheikh-hasina-announces-possible-return-to-bangladesh-between-dec-25-and-27-126122201037_1.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s4",
+   "section": "deutschland",
+   "kicker": "Sachsen-Anhalt",
+   "title": "AfD-Justizminister macht verurteilten Straftäter zum Büroleiter",
+   "summary": "Sachsen-Anhalts Justizminister Bennet Brämer (AfD) hat einen verurteilten früheren Landeschef der AfD-Jugend Junge Alternative in NRW zum Leiter seines Ministerbüros gemacht. Der Deutsche Richterbund verlangt eine Erklärung, ob der Minister die Bestenauslese bei Richterstellen achtet.",
+   "details": [
+    "Der Mann wurde 2024 vom Landgericht Köln zu sieben Monaten Haft auf Bewährung verurteilt, unter anderem wegen gefährlicher Körperverletzung und Fahrerflucht: Er hatte 2019 in Köln einen linken Gegendemonstranten mit dem Auto angefahren, der sich nur durch einen Sprung auf die Motorhaube rettete. Zuerst berichteten Spiegel und MDR. Das Ministerium bestätigte die Einstellung und erklärte, die rechtlichen Vorgaben seien eingehalten worden.",
+    "Die von Ministerpräsident Ulrich Siegmund geführte AfD-Regierung ist seit gut zwei Wochen im Amt; es ist die erste von der AfD geführte Landesregierung. Richterbund-Geschäftsführer Sven Rebehn warnte vor parteipolitisch gesteuerten Ernennungen in der Justiz. Zu einem Spiegel-Bericht über frühere Kontakte Brämers in die Neonazi-Szene äußerte sich der Minister nicht; sein Anwalt sagte, er distanziere sich von extremistischen Ideologien."
+   ],
+   "why": "Die Personalie gilt als erster Test, wie die AfD-Regierung mit der Unabhängigkeit der Justiz umgeht; SPD und weitere Oppositionsparteien im Landtag kritisieren sie scharf.",
+   "sources": [
+    {
+     "name": "Tagesspiegel",
+     "url": "https://www.tagesspiegel.de/politik/dpa-richterbund-fordert-erklarung-von-sachsen-anhalts-afd-justizminister-bramer-16451223.html"
+    },
+    {
+     "name": "t-online",
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101589744/sachsen-anhalt-afd-justizminister-braemer-heuert-wohl-gewalttaeter-an.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Spritpreise",
+   "title": "Wirtschaftsweise erwartet kräftig steigende Spritpreise nach Silvester",
+   "summary": "Die Vorsitzende der Wirtschaftsweisen, Monika Schnitzer, rechnet nach Neujahr mit deutlich höheren Preisen an der Tankstelle. Zum 1. Januar läuft der Tankrabatt von rund 17 Cent je Liter aus, zugleich steigt die Pflicht zur Beimischung von Biokraftstoffen.",
+   "details": [
+    "Die sogenannte THG-Quote, die Ölkonzerne zur Minderung von Treibhausgasen verpflichtet, steigt von 12 auf 17,5 %; das verteuert den Liter nach Schätzungen um weitere rund 5 Cent. Zusammen mit dem Ende des Tankrabatts ergibt sich ein Plus von etwa 22 Cent je Liter. Zum Jahreswechsel entfällt auch die 12-Uhr-Regel, nach der Tankstellen Preise nur einmal am Tag erhöhen durften.",
+    "Ab 6. Januar soll ein Preisdeckel gelten: Die Markttransparenzstelle beim Bundeskartellamt legt täglich einen bundesweiten Höchstpreis für E5, E10 und Diesel fest. Schnitzer warnt, ein zu hoher Deckel treibe die Preise eher nach oben, ein zu niedriger könne regional zu Engpässen führen. Das RWI schätzt die Ersparnis auf nur rund 1 Cent je Liter."
+   ],
+   "why": "Für Autofahrer bedeutet das im Januar spürbare Mehrkosten; wer kann, tankt nach Einschätzung von Fachleuten noch vor dem Jahreswechsel.",
+   "sources": [
+    {
+     "name": "t-online",
+     "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101591586/benzin-und-diesel-an-der-tankstelle-wirtschaftsweise-warnt-vor-preisschock.html"
+    },
+    {
+     "name": "Biallo",
+     "url": "https://www.biallo.de/verbraucherschutz/news/das-aendert-sich-ab-januar-2027-alle-geld-neuerungen-im-ueberblick/"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s6",
+   "section": "hessen",
+   "kicker": "Verkehr",
+   "title": "Rückreisewelle ab Samstag – Flughafen mit 10 % weniger Fluggästen",
+   "summary": "Nach den ruhigen Feiertagen erwartet der ADAC Hessen ab dem 2. Weihnachtstag wieder volle Autobahnen, vor allem auf A3, A5 und A7. Die Bahn rechnet mit dem stärksten Rückreiseverkehr am Sonntag, 27. Dezember.",
+   "details": [
+    "Unterwegs sind dann Heimkehrer von Familienbesuchen und Winterurlauber auf dem Weg in die Skigebiete. Im Fernverkehr reisen nach Angaben der Bahn rund 5 % mehr Menschen als 2025; in Hessen ist die Strecke Frankfurt–Köln besonders gefragt. Die Bahn rät zu Sitzplatzreservierungen.",
+    "Der Frankfurter Flughafen rechnet in den hessischen Weihnachtsferien mit rund 3 Millionen Passagieren, etwa 10 % weniger als im Vorjahr. Fraport empfiehlt, bei Flügen außerhalb des Schengen-Raums 2,5 bis 3 Stunden vor Abflug da zu sein."
+   ],
+   "why": "Wer Fahrten verschieben kann, meidet nach Rat des ADAC den Samstag und Sonntag; am Flughafen sollte man mehr Zeit für Kontrollen einplanen.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/panorama/verkehr-vor-weihnachten-bahn-erwartet-volle-zuege-adac-warnt-vor-staus-v1,reiseverkehr-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "wirtschaft",
+   "kicker": "Börse",
+   "title": "Wall Street steigt an Heiligabend – zweite Gewinnwoche in Folge",
+   "summary": "Im verkürzten Handel am Donnerstag stieg der S&P 500 um 0,7 % auf rund 7.431 Punkte, der Dow Jones um 0,9 % auf 50.539 und die Nasdaq um 0,6 %. Der S&P 500 liegt damit wieder weniger als 5 % unter seinem Rekordhoch.",
+   "details": [
+    "Gestützt wurden die Kurse vom verlängerten Zollfrieden zwischen den USA und China und der Erholung von KI-Werten; Energiewerte legten am stärksten zu. Chipwerte wie ASML, AMD und Micron gaben dagegen nach, nachdem Trump angekündigt hatte, das Gesetz gegen Chip-Exporte nach China zu unterschreiben. Die Rendite zehnjähriger US-Staatsanleihen blieb bei 5,03 %, Gold stieg um 0,8 % auf 3.647 $ je Feinunze.",
+    "Vergangene Woche hatte der S&P 500 zeitweise fast 12 % unter seinem Rekord gelegen, belastet von hohen Zinsen und der Sorge vor strengeren Regeln. In Asien, wo heute nur wenige Börsen öffnen, fiel der Nikkei in Tokio um 0,6 %; die Kerninflation in Tokio stieg im Dezember auf 3,1 %, den höchsten Wert seit rund anderthalb Jahren. Frankfurt und New York bleiben heute geschlossen, Xetra handelt wieder ab Montag."
+   ],
+   "why": "Für Welt-ETFs mit hohem US- und Tech-Anteil war die Woche positiv; der Euro blieb mit 1,070 $ stabil, sodass der Gewinn auch in Euro weitgehend ankommt.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+    },
+    {
+     "name": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s8",
+   "section": "wirtschaft",
+   "kicker": "Rüstung",
+   "title": "NRW wirbt um Lockheed Martin und Rafael – Kölner Ford-Werk als möglicher Standort",
+   "summary": "Die nordrhein-westfälische Landesregierung spricht mit dem US-Rüstungskonzern Lockheed Martin und dem israelischen Hersteller Rafael über Investitionen. Als möglicher Standort gilt das Ford-Werk in Köln-Niehl, wo die Autoproduktion 2028 endet.",
+   "details": [
+    "Staatskanzleichef Nathanael Liminski (CDU) sagte der Rheinischen Post, Lockheed-Chef Jim Taiclet wolle das Europageschäft ausbauen und sehe NRW als aussichtsreichen Standort; Rheinmetall fertigt bereits in Weeze Rumpfteile für den Kampfjet F-35. Mit Rafael, dem Hersteller hinter Israels Raketenabwehr Iron Dome, spricht das Land seit September. Zusagen, Produktionspläne oder Jobzahlen gibt es noch nicht.",
+    "Ford hatte am 1. Dezember angekündigt, die Fahrzeugfertigung in Köln bis Juni 2028 einzustellen; rund 2.300 Stellen fallen weg. Die IG Metall kämpft weiter für die Autoproduktion und steht einer Rüstungsnutzung zurückhaltend gegenüber; die Stadt Köln will das Gelände als Industriefläche sichern."
+   ],
+   "why": "Der Fall zeigt, wie Bund und Länder versuchen, Arbeitsplätze aus der kriselnden Autoindustrie in die wachsende Rüstungsbranche zu überführen.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.newsbreak.com/reuters-555486/5088118274106-germany-s-north-rhine-westphalia-discussed-defence-investments-with-lockheed-rafael"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s9",
+   "section": "tech",
+   "kicker": "KI-Chips",
+   "title": "Trump will Gesetz gegen KI-Chip-Exporte doch unterschreiben – China droht",
+   "summary": "US-Präsident Trump hat angekündigt, das vom Kongress einstimmig beschlossene Gesetz zur Verschärfung der Exportregeln für KI-Chips zu unterschreiben, obwohl es „viele Probleme“ verursachen könne. China kündigte für diesen Fall „entschlossene Gegenmaßnahmen“ an.",
+   "details": [
+    "Neu seit gestern: Am Dienstag hatte Trump noch offengelassen, ob er das Gesetz unterschreibt, und vor einem Handelskrieg gewarnt. Nun sagte er dem Sender NBC, er werde es unterzeichnen und kein Veto einlegen; ein Veto wäre wegen der einstimmigen Mehrheiten wohl ohnehin überstimmt worden. Das Gesetz begrenzt den Verkauf moderner KI-Chips ins Ausland und gibt dem Kongress mehr Kontrolle über Exportgenehmigungen des Handelsministeriums.",
+    "Chinas Außenministerium nannte das Gesetz schädlich für die Beziehungen. Laut Reuters erwägt Peking als Antwort Exportbeschränkungen für Seltene Erden bis hin zu einem Verbot; diese Rohstoffe sind für Elektronik, Elektroautos und Rüstung unverzichtbar. Chiphersteller und Verbündete der USA kritisieren, dass US-Exportregeln damit auch für andere Länder gelten würden."
+   ],
+   "why": "Ein Streit um Chips und Seltene Erden könnte den gerade bis Juli verlängerten Zollfrieden gefährden und trifft die im Portfolio stark gewichteten Tech-Konzerne direkt.",
+   "sources": [
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/trump-sign-ai-chip-export-controls-bill-122426"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-says-sign-bill-cracking-183054559.html"
+    }
+   ],
+   "ongoing": true
+  }
+ ],
+ "brief": [
+  {
+   "text": "Vatikan: Papst Leo XIV. rief in der Christmette im Petersdom dazu auf, den Frieden von Weihnachten in der ganzen Welt auszubreiten; heute folgt nach der Messe um 10 Uhr der Segen „Urbi et Orbi“.",
+   "sources": [
+    {
+     "name": "Volksstimme",
+     "url": "https://www.volksstimme.de/deutschland-und-welt/politik/papst-friede-von-weihnachten-soll-sich-in-welt-ausbreiten-4379545"
+    }
+   ]
+  },
+  {
+   "text": "Myanmar: Das Militär stellt vom 24. bis 26. Dezember alle Offensiven gegen Rebellengruppen ein, damit christliche Volksgruppen Weihnachten feiern können; „Selbstverteidigung“ ist ausgenommen.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.devdiscourse.com/article/international/4025142-myanmar-military-to-stop-offensive-for-two-days-for-christmas-army-backed-leader-says"
+    }
+   ]
+  },
+  {
+   "text": "Rüstung: Europäische Rüstungsfirmen verschärfen wegen mutmaßlich russischer Sabotage ihre Sicherheit; das IISS zählte bis September 16 % mehr Verdachtsfälle in Europa als ein Jahr zuvor.",
+   "sources": [
+    {
+     "name": "Tagesspiegel",
+     "url": "https://www.tagesspiegel.de/wirtschaft/rustungsbranche-in-angst-firmen-wappnen-sich-gegen-russische-anschlagsplane-16440582.html"
+    }
+   ]
+  },
+  {
+   "text": "Peru: Die Zahl der Toten nach dem Erdrutsch in San Gabán (Region Puno) ist auf 54 gestiegen, 60 Menschen werden noch vermisst.",
+   "sources": [
+    {
+     "name": "Rio Times",
+     "url": "https://www.riotimesonline.com/peru-san-gaban-mudslide-toll-54-missing-2026/"
+    }
+   ]
+  },
+  {
+   "text": "Hessen: Statt Schnee gibt es an den Feiertagen Regen und Nieselregen bei bis zu 14 Grad; ab Montag wird es mit 0 bis 5 Grad in der Nacht kühler.",
+   "sources": [
+    {
+     "name": "Wetterauer Zeitung",
+     "url": "https://www.wetterauer-zeitung.de/hessen/wetter-in-hessen-dwd-kuendigt-regen-und-bis-14-grad-an-zr-94653887.html"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neu",
+    "label": "Börsenruhe",
+    "text": "Frankfurt und New York sind geschlossen; in Asien handeln nur wenige Börsen, Tokio verliert 0,6 %. Für das Portfolio ändert sich heute kaum etwas.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "pos",
+    "label": "Leicht freundlich",
+    "text": "Zollfrieden und Erholung der KI-Werte stützen die Jahresend-Rally bei dünnem Handel; Chip-Gesetz, Chinas mögliche Antwort und US-Renditen über 5 % bremsen.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "pos",
+   "label": "Erholung setzt sich fort",
+   "text": "Der S&P 500 stieg in der verkürzten Woche rechnerisch um rund 1,8 % auf etwa 7.431 Punkte und liegt wieder weniger als 5 % unter seinem Rekord. Der DAX legte bis Mittwoch fünf Tage in Folge zu, zusammen um 6,2 % auf 26.306 Punkte.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Die hohe US-Kerninflation spricht gegen baldige Zinssenkungen der Fed (Sitzung 27. Januar); dazu kommen das Chip-Gesetz, Chinas mögliche Gegenmaßnahmen und die Lage am Golf.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Gemischt",
+    "text": "Robustes US-Wachstum und KI-Gewinne stützen, hohe Zinsen und das Risiko neuer Handelskonflikte belasten; der Zollfrieden mit China gilt bis Juli.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Der bis 10. Juli 2027 verlängerte Zollfrieden zwischen den USA und China trieb die Kurse an Heiligabend weiter an.",
+    "sources": [
+     {
+      "name": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+     }
+    ]
+   },
+   {
+    "text": "KI-Werte haben sich erholt; der S&P 500 machte den Großteil seines Rückgangs von fast 12 % binnen einer Woche wett.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+     }
+    ]
+   },
+   {
+    "text": "Der Ölpreis bleibt trotz neuer Tankerangriffe am Golf stabil, weil die Exporte aus der Region fast wieder Vorkriegsniveau erreichen."
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Trump will das Chip-Exportgesetz unterschreiben; China droht mit Gegenmaßnahmen, Chipwerte wie ASML und AMD gaben nach.",
+    "sources": [
+     {
+      "name": "Quartz",
+      "url": "https://qz.com/trump-sign-ai-chip-export-controls-bill-122426"
+     }
+    ]
+   },
+   {
+    "text": "Zehnjährige US-Staatsanleihen rentieren mit 5,03 % weiter hoch; das belastet die Bewertung von Wachstumsaktien.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+     }
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "+0,7 %",
+    "tone": "pos",
+    "note": "Do., ≈ 7.431 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "+1,41 %",
+    "tone": "pos",
+    "note": "Mi., Xetra bis Mo. zu"
+   },
+   {
+    "label": "Nasdaq",
+    "value": "+0,6 %",
+    "tone": "pos",
+    "note": "Do., verkürzter Handel"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,75 %",
+    "note": "nächste Sitzung 4. Feb."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "4,00–4,25 %",
+    "note": "nächste Sitzung 27. Jan."
+   },
+   {
+    "label": "Gold",
+    "value": "+0,8 %",
+    "tone": "pos",
+    "note": "Do., 3.647 $/Unze"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Heute",
+    "text": "Börsen in Frankfurt und New York geschlossen; Urbi et Orbi; Feuerpause in der Ukraine endet 22:01 Uhr"
+   },
+   {
+    "when": "27. Dez.",
+    "text": "Stärkster Rückreisetag bei der Bahn; Hasinas angekündigtes Rückkehrfenster endet"
+   },
+   {
+    "when": "28. Dez.",
+    "text": "Xetra und Wall Street handeln wieder"
+   },
+   {
+    "when": "30. Dez.",
+    "text": "Letzter Xetra-Handelstag des Jahres"
+   },
+   {
+    "when": "1. Jan.",
+    "text": "Tankrabatt und 12-Uhr-Regel enden, Mindestlohn 14,60 €; zweite Feuerpause in der Ukraine (31.12./1.1.)"
+   },
+   {
+    "when": "3. Jan.",
+    "text": "Neuer US-Kongress tritt zusammen"
+   },
+   {
+    "when": "6. Jan.",
+    "text": "Spritpreisdeckel startet; dritte Feuerpause zum orthodoxen Weihnachtsfest (6./7. Jan.)"
+   },
+   {
+    "when": "27. Jan.",
+    "text": "Zinsentscheid der US-Notenbank"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
