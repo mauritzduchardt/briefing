@@ -1,0 +1,488 @@
+{
+ "date": "2026-12-26",
+ "meta": {
+  "note": "2. Weihnachtstag (Samstag): Börsen in Frankfurt und New York seit Donnerstag bzw. Mittwoch geschlossen; letzte Kurse vom Donnerstag, Asien vom Freitag. MSCI World nicht ermittelbar, ersatzweise S&P 500. NZZ, Reuters und Tagesschau nicht direkt abrufbar. Keine Anlageberatung.",
+  "generated": "2026-12-26T06:52+01:00"
+ },
+ "glance": [
+  {
+   "text": "Eine Stunde nach Ende der Weihnachts-Feuerpause hat Russland Kiew mit ballistischen Raketen angegriffen; mindestens elf Verletzte, Strom und Wasser fielen teils aus.",
+   "story": "s1"
+  },
+  {
+   "text": "Finnland hat nach eigenen Angaben einen bewaffneten russischen Marschflugkörper abgeschossen – der erste Abschuss dieser Art im Norden Europas seit Kriegsbeginn.",
+   "story": "s2"
+  },
+  {
+   "text": "Iran meldet inzwischen 14 Schiffe, die bei Hormus auf Minen gelaufen sind; Trump sagt, die USA kontrollierten Irans Öl und die Meerenge.",
+   "story": "s3"
+  },
+  {
+   "text": "Bangladeschs frühere Regierungschefin Hasina will am Montag aus dem indischen Exil zurückkehren, obwohl ihr dort Festnahme und ein Todesurteil drohen.",
+   "story": "s4"
+  },
+  {
+   "text": "Die deutsche Industrieproduktion sinkt 2026 nach BDI-Prognose um 1,5 % – das fünfte Minusjahr in Folge.",
+   "story": "s9"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "section": "welt",
+   "kicker": "Ukraine",
+   "title": "Feuerpause vorbei – Russland greift Kiew kurz danach mit Raketen an",
+   "summary": "Rund eine Stunde nach Ablauf der 48-stündigen Weihnachts-Feuerpause hat Russland in der Nacht zu Samstag Kiew mit ballistischen Raketen angegriffen. Mindestens elf Menschen wurden verletzt, Teile der Stadt waren ohne Strom und Wasser.",
+   "details": [
+    "Die von den USA vermittelte Waffenruhe endete am Freitag um 22:01 Uhr deutscher Zeit. Ab kurz nach Mitternacht Ortszeit meldete Bürgermeister Klitschko Explosionen, eine zweite Welle folgte gegen 2:15 Uhr. Getroffen wurden laut Stadtverwaltung eine Infrastrukturanlage und ein Wohnhaus im Bezirk Desnjanskyj.",
+    "Im Hinterland blieb es während der Feuerpause weitgehend ruhig, an der Front gab es aber Verstöße: Kiew zählte über 100 russische Angriffe, an Weihnachten starben nach offiziellen Angaben mindestens vier Zivilisten. Moskau wirft der Ukraine über 3.000 Verstöße vor, vor allem mit Drohnen. Unabhängig prüfen lassen sich die Zahlen nicht.",
+    "Putin bekräftigte in einem Fernsehinterview, Russland werde auch die noch ukrainisch kontrollierten Teile des Donbas sowie der Regionen Saporischschja und Cherson einnehmen. Trump kündigte zugleich neue Patriot-Abfangraketen für Kiew an, bezahlt von Nato-Staaten. Die nächsten 48-Stunden-Feuerpausen beginnen am 30. Dezember und am 5. Januar, jeweils um 22:01 Uhr."
+   ],
+   "why": "Der sofortige Angriff nach Ende der Waffenruhe dämpft die Hoffnung, dass die Feuerpausen in echte Verhandlungen münden; Europa hatte sie als Chance für einen dauerhaften Frieden bezeichnet.",
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    },
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s2",
+   "section": "welt",
+   "kicker": "Finnland",
+   "title": "Finnland schießt mutmaßlich russischen Marschflugkörper ab",
+   "summary": "Das am Mittwoch über Mittelfinnland abgeschossene Objekt war laut Präsident Stubb „sehr wahrscheinlich“ ein mit Sprengstoff bestückter russischer Marschflugkörper. Am Freitagabend meldete Helsinki zudem eine mutmaßliche Luftraumverletzung durch ein russisches Militärflugzeug.",
+   "details": [
+    "Der Flugkörper war von Russland aus eingeflogen und rund 35 Minuten im finnischen Luftraum, ehe Kampfjets ihn über einem Waldgebiet nahe Pihtipudas abschossen – etwa 30 km von einem Munitionsdepot entfernt. Verletzt wurde niemand. Ein Marschflugkörper ist eine tief fliegende, gelenkte Rakete; die Ch-101 wird von Flugzeugen abgefeuert und von Russland gegen die Ukraine eingesetzt.",
+    "Stubb sieht keine Hinweise auf einen gezielten Angriff auf Finnland und keine direkte militärische Bedrohung, nannte den Vorfall aber äußerst ernst. Finnland bestellte den russischen Botschafter ein; der Kreml will die Untersuchung abwarten. Es wäre der erste militärische Einsatz Finnlands gegen ein feindliches Ziel auf eigenem Gebiet seit dem Zweiten Weltkrieg.",
+    "Nato-Generalsekretär Rutte und die EU sicherten Finnland Unterstützung zu; acht nordische und baltische Staaten machen allein Russland verantwortlich. Russische Marschflugkörper waren bereits im Juli und November in Polen abgestürzt."
+   ],
+   "why": "Der Vorfall zeigt, wie nah der Ukraine-Krieg an Nato-Gebiet heranreicht; Finnland schließt sich ab Anfang 2027 der integrierten Luftverteidigung der Nato an.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+    },
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s3",
+   "section": "welt",
+   "kicker": "Iran-Krieg",
+   "title": "Iran meldet 14 Minentreffer bei Hormus – Trump: „Wir kontrollieren die Meerenge“",
+   "summary": "Nach Angaben der iranischen Armee sind binnen zwei Tagen 14 Schiffe nahe der Straße von Hormus auf Minen gelaufen, am Vortag waren es noch 11. US-Präsident Trump sagte an Weihnachten, die USA kontrollierten Irans Öl und die Meerenge.",
+   "details": [
+    "Die Revolutionsgarden behaupten, einige der getroffenen Tanker hätten Öl geschmuggelt; außerdem wollen sie drei US-Drohnen abgeschossen oder beschädigt haben. Die USA bestätigten das nicht, die Zahlen sind unabhängig nicht geprüft. Finanzminister Bessent erklärte, die Meerenge sei für alle Schiffe ohne Verbindung zu den Revolutionsgarden offen.",
+    "Vor der saudischen Küste nordöstlich von Dschubail wurde nach Angaben der britischen Seefahrtsbehörde UKMTO ein Tanker von einem Geschoss getroffen; das Feuer wurde gelöscht. Saudi-Arabien fing eine Huthi-Drohne Richtung Riad ab, Kuwait meldete Drohnenangriffe aus dem Irak.",
+    "Trump warnte, Iran werde „nicht mehr lange da sein“, wenn es sich nicht füge. Die Revolutionsgarden drohten, neue Angriffe könnten die Öl- und Gasförderung der Region für Jahre lahmlegen. Durch Hormus läuft normalerweise rund ein Fünftel der weltweiten Öl- und Flüssiggasexporte."
+   ],
+   "why": "Die Lage am Golf bleibt der größte Unsicherheitsfaktor für den Ölpreis; der Brent-Preis lag vor Weihnachten bei rund 90 $ je Barrel.",
+   "sources": [
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s4",
+   "section": "welt",
+   "kicker": "Bangladesch",
+   "title": "Hasina will am Montag über Landgrenze nach Bangladesch zurückkehren",
+   "summary": "Die 2024 gestürzte Regierungschefin Sheikh Hasina will nach Angaben ihrer Partei Awami-Liga am Montag über den Grenzübergang Petrapole–Benapole aus Indien zurückkehren. Die Regierung in Dhaka will sie festnehmen; Hasina ist in Abwesenheit zum Tode verurteilt.",
+   "details": [
+    "Ursprünglich hatte ein Berater die Rückkehr für Samstag angekündigt. Bangladesch hat die Sicherheitskräfte an der rund 4.000 km langen Grenze verstärkt, in 32 Bezirken gilt Alarm; Flüge aus Indien werden bis 31. Dezember streng überwacht.",
+    "Hasina, 79, war im August 2024 nach Massenprotesten nach Indien geflohen. Ein Sondertribunal verurteilte sie wegen Verbrechen gegen die Menschlichkeit beim Niederschlagen der Proteste zum Tode; sie nennt das Verfahren eine Farce. Ihre Partei ist verboten. Seit Februar regiert der gewählte Premier Tarique Rahman.",
+    "Seit Hasinas Ankündigung im November starben bei Zusammenstößen mindestens 26 Menschen. Indien lehnt eine Auslieferung ab, was die Beziehungen beider Länder belastet."
+   ],
+   "why": "Eine Rückkehr könnte die Gewalt in dem Land mit rund 170 Mio. Einwohnern weiter anheizen und den Konflikt zwischen Bangladesch und Indien verschärfen.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://wral.com/news/ap/5cd12-bangladeshs-ousted-leader-hasina-to-return-home-monday-as-tensions-rise-in-the-country"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return"
+    }
+   ],
+   "ongoing": true
+  },
+  {
+   "id": "s5",
+   "section": "deutschland",
+   "kicker": "Rente",
+   "title": "Rentenreform verzögert sich bis Frühjahr – Merz räumt Versäumnis ein",
+   "summary": "Den Gesetzentwurf zur großen Rentenreform will die Bundesregierung nun erst im Frühjahr vorlegen, nicht wie angekündigt vor Weihnachten. Kanzler Merz (CDU) nannte es ein Versäumnis, dass die Koalition den Sommer nicht für einen Entwurf genutzt habe.",
+   "details": [
+    "Kern der Pläne ist eine kapitalgedeckte „Kapitalrente“ ab 1. Januar 2028: Ein Teil der gesetzlichen Rentengelder soll am Kapitalmarkt angelegt werden. Grundlage sind Vorschläge der Rentenkommission. Arbeitsminister Alexander Schweitzer (SPD) hat bisher nur Eckpunkte vorgestellt.",
+    "Merz will steigende Beiträge und sinkendes Rentenniveau bremsen und den Trend zur Frühverrentung stoppen; als Vorbild nennt er Schweden. Streitpunkt ist die „Rente mit 63“, die die designierte SPD-Vorsitzende Manuela Schwesig erhalten will. Hessens Ministerpräsident Rhein kritisierte, Schweitzer habe einen Entwurf ohne Abstimmung mit der Union präsentiert."
+   ],
+   "why": "Die Reform entscheidet über Beitragshöhe und Rentenniveau künftiger Rentner; für Jüngere wäre die Kapitalrente eine zusätzliche Säule ähnlich einem staatlichen Fonds.",
+   "sources": [
+    {
+     "name": "WiWo",
+     "url": "https://www.wiwo.de/politik/deutschland/rente-2027-rentenreform-verzoegert-friedrich-merz-raeumt-versaeumnisse-ein/100279753.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s6",
+   "section": "deutschland",
+   "kicker": "Sicherheit",
+   "title": "Verteidigungsausschuss-Chef fordert Klartext über russische Bedrohung",
+   "summary": "Der Vorsitzende des Bundestags-Verteidigungsausschusses, Thomas Röwekamp (CDU), verlangt, offener über die Bedrohung durch Russland zu sprechen. Nur so akzeptierten Bürger nötige Änderungen wie Umschichtungen im Haushalt oder private Vorräte für einen Stromausfall.",
+   "details": [
+    "Es habe keinen Sinn, die Bedrohung zu relativieren, sagte Röwekamp der „Welt am Sonntag“. Seine Aufgabe sei es, die reale Gefahr zu zeigen, ohne Panik zu verbreiten. Politische Zurückhaltung beim Thema hält er für einen Fehler.",
+    "Hintergrund sind eine Reihe mutmaßlich russischer Sabotageakte in Europa und Luftraumverletzungen an der Nato-Ostflanke, zuletzt der Marschflugkörper über Finnland. Außenminister Wadephul lobte Finnlands Reaktion als Zeichen einer wachsamen Nato."
+   ],
+   "why": "Die Äußerung steht für eine Debatte darüber, wie stark die Regierung Bürger auf Krisenvorsorge einstellen soll; konkrete Maßnahmen sind damit nicht verbunden.",
+   "sources": [
+    {
+     "name": "Nordkurier / dpa",
+     "url": "https://www.nordkurier.de/politik/reale-bedrohung-aus-russland-cdu-politiker-will-nicht-um-heissen-brei-herumreden-5110255"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s7",
+   "section": "hessen",
+   "kicker": "Landespolitik",
+   "title": "Rhein verlangt von Berliner Koalition weniger öffentlichen Streit",
+   "summary": "Hessens Ministerpräsident Boris Rhein (CDU) fordert von allen drei Koalitionspartnern im Bund einen anderen Umgang miteinander. Statt Probleme öffentlich auszutragen, solle die Regierung sich um Alltagssorgen wie Lebenshaltungskosten und Spritpreise kümmern.",
+   "details": [
+    "Gute Zusammenarbeit sei „keine Raketenwissenschaft“, sagte Rhein der Deutschen Presse-Agentur. In Hessen würden Streitfragen intern geklärt und erst gemeinsame Ergebnisse vorgestellt. Die Verantwortung liege nicht nur bei Kanzler Merz; er nehme auch die Union nicht von Kritik aus.",
+    "Rhein hält es für falsch, dass die Spritpreise nach Auslaufen des Tankrabatts zum 1. Januar wieder steigen dürften; der geplante Tankdeckel helfe vermutlich nicht genug. Die Regierung hätte einem vorübergehenden Aussetzen der CO2-Bepreisung zustimmen sollen."
+   ],
+   "why": "Rhein gehört zu den einflussreichen CDU-Länderchefs; seine Kritik erhöht den Druck auf die Koalition vor den anstehenden Reformen bei Rente und Haushalt.",
+   "sources": [
+    {
+     "name": "Tagesspiegel / dpa",
+     "url": "https://de.nachrichten.yahoo.com/keine-raketenwissenschaft-rhein-fordert-bessere-125524850.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s8",
+   "section": "hessen",
+   "kicker": "Rhein-Main",
+   "title": "Mutmaßlicher Brandanschlag auf Laden in Hattersheim an Heiligabend",
+   "summary": "In der Weihnachtsnacht haben Unbekannte nach Polizeiangaben einen brennenden Gegenstand in einen Lebensmittelladen in Hattersheim (Main-Taunus-Kreis) geworfen. Verletzt wurde niemand; die Kriminalpolizei ermittelt.",
+   "details": [
+    "Das Feuer brach kurz nach 2 Uhr aus, zwei Personen flohen. Die Wohnung über dem Geschäft ist stark verraucht, aber bewohnbar. Eine Schadenshöhe ist noch nicht bekannt.",
+    "Weitere Brände an Heiligabend: In Frankfurt-Dornbusch brannte ein Reihenhaus, drei Menschen wurden leicht verletzt. In der Altstadt von Groß-Umstadt ist ein Mehrfamilienhaus nach einem Feuer unbewohnbar. In beiden Fällen ist die Ursache unklar."
+   ],
+   "why": "Nach den Sprengstoffanschlägen auf eine Bar in der Berger Straße ist es ein weiterer mutmaßlich gezielter Angriff auf ein Geschäft in der Region; ein Zusammenhang ist nicht bekannt.",
+   "sources": [
+    {
+     "name": "Hessenschau",
+     "url": "https://www.hessenschau.de/panorama/gross-umstadt-und-hattersheim-wohnhaus-und-lebensmittelladen-brennen-in-der-weihnachtsnacht-v1,heiligabend-braende-100.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s9",
+   "section": "wirtschaft",
+   "kicker": "Industrie",
+   "title": "BDI: Industrieproduktion sinkt 2026 das fünfte Jahr in Folge",
+   "summary": "Der Industrieverband BDI erwartet für 2026 einen Rückgang der deutschen Industrieproduktion um 1,5 % – das fünfte Minusjahr in Folge. Nach früheren BDI-Zahlen gehen in der Industrie jeden Monat rund 15.000 Arbeitsplätze verloren.",
+   "details": [
+    "„Die Lage spitzt sich zu“, sagte BDI-Hauptgeschäftsführerin Tanja Gönner. Viele Produktionslinien liefen nur auf niedrigem Niveau, kleine und mittlere Firmen schlössen, damit drohten ganze Lieferketten wegzubrechen. Verlorene Produktion komme nicht zurück.",
+    "Als Hauptgrund nennt Gönner die Kosten: Der Standort sei zu teuer geworden, neue Investitionen flössen vor allem in andere europäische Länder. Chancen sieht sie bei „Physical AI“ – KI, die über Sensoren und Roboter direkt in Produktionsprozesse eingreift."
+   ],
+   "why": "Die Industrie trägt rund ein Fünftel zur deutschen Wirtschaftsleistung bei; ihr Schrumpfen belastet Arbeitsmarkt und Steuereinnahmen. Für das Welt-ETF-Portfolio spielt Deutschland mit einem Anteil von rund 2 % kaum eine Rolle.",
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/industrie-industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280280.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s10",
+   "section": "wirtschaft",
+   "kicker": "Bayer",
+   "title": "Kläger fechten Bayers 7,25-Mrd.-$-Glyphosat-Vergleich an",
+   "summary": "Gegen den im November genehmigten Vergleich, mit dem Bayer die US-Klagen wegen seines Unkrautvernichters Roundup beilegen will, haben zwei Klägergruppen Berufung eingelegt. Bayer will die Gerichtsentscheidung verteidigen.",
+   "details": [
+    "Eine Gruppe von rund 50 Klägern wendet sich gegen den Kern des Deals, insbesondere dagegen, dass alle Ansprüche landesweit über eine einzige Sammelklage geregelt werden. Eine zweite Gruppe greift die Anwaltshonorare von 600 Mio. $ an. Zuständig ist ein Berufungsgericht in Missouri.",
+    "Der Vergleich soll bestehende und künftige Klagen von Menschen abdecken, die Roundup mit dem Wirkstoff Glyphosat verwendet haben und an Lymphdrüsenkrebs (Non-Hodgkin-Lymphom) erkranken. Die durchschnittlichen Zahlungen liegen zwischen 10.000 und 165.000 $; Bayer sah sich rund 65.000 Klagen gegenüber."
+   ],
+   "why": "Der Vergleich gilt als zentral, um Bayers jahrelangen Rechtsstreit zu beenden; die Berufungen verzögern die Entlastung und halten die Unsicherheit für die Aktie aufrecht.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://finance.yahoo.com/healthcare/articles/bayers-7-25-billion-roundup-162115166.html"
+    }
+   ],
+   "ongoing": false
+  },
+  {
+   "id": "s11",
+   "section": "tech",
+   "kicker": "Datenschutz",
+   "title": "Niederländisches Gericht verbietet Verkauf von Metas Kamerabrillen",
+   "summary": "Ein Gericht in Amsterdam hat Meta mit sofortiger Wirkung untersagt, seine smarten Brillen mit eingebauter Kamera in den Niederlanden zu verkaufen. Die Niederlande sind damit das erste Land mit einem solchen Verbot; Meta will Berufung einlegen.",
+   "details": [
+    "Geklagt hatten Datenschutz- und Verbraucherorganisationen. Das Gericht hält es für plausibel, dass mit den Brillen Menschen unbemerkt gefilmt werden – und dass sich niemand mehr unbefangen bewegen könne, weil jede normale Brille eine Meta-Brille sein könnte. Betroffen sind etwa die Modelle mit Ray-Ban und Oakley.",
+    "Meta darf zudem Aufnahmen von in den Niederlanden lebenden Menschen nicht zum Training von KI nutzen. Bei Verstößen drohen ab 18. Januar 100.000 € Zwangsgeld pro Tag, höchstens 10 Mio. €. Meta hält das Urteil für falsch und verweist auf eingebaute Schutzfunktionen und die Einhaltung der DSGVO."
+   ],
+   "why": "Das Urteil könnte Vorbild für Klagen in anderen EU-Staaten werden und betrifft eine Produktsparte, auf die Meta für seine KI-Pläne setzt.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+    }
+   ],
+   "ongoing": false
+  }
+ ],
+ "brief": [
+  {
+   "text": "Vatikan: Papst Leo XIV. beklagte in seiner Weihnachtsbotschaft „Urbi et Orbi“ das Leid von Kindern in der Ukraine, in Gaza und im Sudan; rund 25.000 Menschen kamen auf den Petersplatz.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.pbs.org/newshour/world/pope-leo-xivs-christmas-message-decries-suffering-of-children-in-ukraine-gaza-and-sudan"
+    }
+   ]
+  },
+  {
+   "text": "Israel: Premier Eisenkot hat Oppositionsführer Netanjahu getroffen und regelmäßige Unterrichtungen angekündigt; für Samstagabend sind erneut Proteste von Netanjahu-Anhängern geplant.",
+   "sources": [
+    {
+     "name": "ZDF",
+     "url": "https://www.zdfheute.de/politik/ausland/israel-eisenkot-netanjahu-treffen-100.html"
+    }
+   ]
+  },
+  {
+   "text": "Paraguay: Bei Überschwemmungen nach El-Niño-Regenfällen sind mindestens 25 Menschen gestorben; der Paraguay-Fluss steigt in Asunción auf Rekordniveau.",
+   "sources": [
+    {
+     "name": "La Nación",
+     "url": "https://lanacion.com.ar/el-mundo/emergencia-en-paraguay-las-inundaciones-dejan-25-muertos-y-el-rio-amenaza-con-superar-su-record-nid22122026"
+    }
+   ]
+  },
+  {
+   "text": "Vogelgrippe: In Groß Miltzow (Mecklenburg-Vorpommern) müssen nach einem H5N1-Ausbruch rund 250.000 Hühner getötet werden; im Umkreis gilt Stallpflicht.",
+   "sources": [
+    {
+     "name": "Nordkurier",
+     "url": "https://www.nordkurier.de/regional/mecklenburg-vorpommern/gefluegelpest-in-gross-miltzow-250000-tiere-muessen-sterben-5108282"
+    }
+   ]
+  },
+  {
+   "text": "Cybersicherheit: Beim südkoreanischen Zoll wurden bei einem mutmaßlich KI-gestützten Hackerangriff Daten von rund 860.000 Reisenden erbeutet; in Japan sind womöglich Daten von 300.000 Nutzern des Bürgerportals betroffen.",
+   "sources": [
+    {
+     "name": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/26/2003870136"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "forecast": [
+   {
+    "tone": "neu",
+    "label": "Wochenende",
+    "text": "Samstag ohne Börsenhandel; Xetra und Wall Street öffnen am Montag wieder. Für das Portfolio ändert sich heute nichts.",
+    "horizon": "Heute"
+   },
+   {
+    "tone": "neu",
+    "label": "Seitwärts, schwankend",
+    "text": "Kurze Jahresendwoche mit dünnem Handel: Die Jahresend-Rally stützt, das Ende der Feuerpause, die Lage bei Hormus und schwächere Chipwerte in Asien bremsen.",
+    "horizon": "Nächste 5 Tage"
+   }
+  ],
+  "status": {
+   "tone": "pos",
+   "label": "Erholung setzt sich fort",
+   "text": "Der S&P 500 schloss an Heiligabend 0,7 % höher bei 7.431 Punkten, zweite Gewinnwoche in Folge. Der DAX stieg bis Mittwoch fünf Tage in Folge auf 26.306 Punkte. In Tokio gab der Nikkei am Freitag 0,6 % nach.",
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    },
+    {
+     "name": "AP",
+     "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+    }
+   ]
+  },
+  "outlook": [
+   {
+    "tone": "neu",
+    "label": "Offen",
+    "text": "Das Fed-Protokoll am 30. Dezember zeigt, wie die Notenbank die hohe Kerninflation bewertet; dazu kommen das US-Chip-Gesetz, Chinas mögliche Antwort und die Lage am Golf.",
+    "horizon": "Nächste Wochen"
+   },
+   {
+    "tone": "neu",
+    "label": "Gemischt",
+    "text": "KI-Gewinne und robustes US-Wachstum stützen, Zehnjahresrenditen um 5 % und Handelsrisiken belasten; der Zollfrieden mit China gilt bis Juli.",
+    "horizon": "Nächste Monate"
+   }
+  ],
+  "tailwinds": [
+   {
+    "text": "Die Wall Street beendete die verkürzte Woche mit dem zweiten Wochengewinn in Folge; die Jahresend-Rally gilt traditionell bis Anfang Januar.",
+    "sources": [
+     {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+     }
+    ]
+   },
+   {
+    "text": "Der bis Juli 2027 verlängerte Zollfrieden zwischen den USA und China nimmt ein großes Handelsrisiko vorerst vom Tisch."
+   }
+  ],
+  "headwinds": [
+   {
+    "text": "Zehnjährige US-Staatsanleihen rentieren mit 5,03 % weiter hoch; das belastet die Bewertung von Tech-Aktien.",
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+     }
+    ]
+   },
+   {
+    "text": "Am Golf laufen weitere Schiffe auf Minen; neue Eskalation könnte den Ölpreis wieder treiben.",
+    "sources": [
+     {
+      "name": "Gulf News",
+      "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
+     }
+    ]
+   },
+   {
+    "text": "Der Euro notiert bei rund 1,07 $; ein stärkerer Euro würde die in Dollar erzielten Gewinne des Portfolios in Euro schmälern."
+   }
+  ],
+  "indicators": [
+   {
+    "label": "S&P 500",
+    "value": "+0,71 %",
+    "tone": "pos",
+    "note": "Do., 7.431 Punkte"
+   },
+   {
+    "label": "DAX",
+    "value": "+1,41 %",
+    "tone": "pos",
+    "note": "Mi., Xetra bis Mo. zu"
+   },
+   {
+    "label": "Nasdaq",
+    "value": "+0,63 %",
+    "tone": "pos",
+    "note": "Do., verkürzter Handel"
+   },
+   {
+    "label": "EZB-Einlagensatz",
+    "value": "2,75 %",
+    "note": "nächste Sitzung 4. Feb."
+   },
+   {
+    "label": "Fed Funds Rate",
+    "value": "4,00–4,25 %",
+    "note": "nächste Sitzung 27. Jan."
+   },
+   {
+    "label": "Nikkei 225",
+    "value": "−0,61 %",
+    "tone": "neg",
+    "note": "Fr., 60.245 Punkte"
+   }
+  ],
+  "calendar": [
+   {
+    "when": "Morgen",
+    "text": "Stärkster Rückreisetag bei der Bahn"
+   },
+   {
+    "when": "28. Dez.",
+    "text": "Xetra und Wall Street handeln wieder; Hasinas angekündigte Rückkehr nach Bangladesch"
+   },
+   {
+    "when": "30. Dez.",
+    "text": "Letzter Xetra-Handelstag; Fed-Protokoll (20 Uhr); zweite Feuerpause in der Ukraine ab 22:01 Uhr"
+   },
+   {
+    "when": "1. Jan.",
+    "text": "Tankrabatt endet, Mindestlohn 14,60 €; Börsen geschlossen"
+   },
+   {
+    "when": "5. Jan.",
+    "text": "Dritte Feuerpause in der Ukraine ab 22:01 Uhr; Amtseinführung Lulas in Brasilien"
+   },
+   {
+    "when": "27. Jan.",
+    "text": "Zinsentscheid der US-Notenbank"
+   },
+   {
+    "when": "4. Feb.",
+    "text": "Zinsentscheid der EZB"
+   }
+  ],
+  "portfolio": "Vanguard FTSE All-World + Amundi MSCI World",
+  "etfs": [
+   {
+    "name": "Vanguard FTSE All-World",
+    "isin": "IE00BK5BQT80"
+   },
+   {
+    "name": "Amundi MSCI World",
+    "isin": "IE000BI8OT95"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "welt",
+   "label": "Welt"
+  },
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "hessen",
+   "label": "Frankfurt & Hessen"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft"
+  },
+  {
+   "id": "tech",
+   "label": "Tech & KI"
+  }
+ ]
+}
